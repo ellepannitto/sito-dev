@@ -15,7 +15,8 @@ order: 1
 
   {% endif %}
 
-{% assign authors = pub.authors | join: ", " %}
+{% assign authors_plain = pub.authors | join: ", " %}
+{% capture authors %}{% include linkify.html text=authors_plain %}{% endcapture %}
 {% assign has_link = false %}
 <div class="publication-item">
   <div class="publication-row">

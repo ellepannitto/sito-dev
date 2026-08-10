@@ -5,4 +5,5 @@ order: 3
 ---
 
 {% capture education_content %}{% include education-content.md %}{% endcapture %}
-{{ education_content | markdownify }}
+{% capture linked_education %}{% include linkify.html text=education_content %}{% endcapture %}
+{{ linked_education | markdownify }}

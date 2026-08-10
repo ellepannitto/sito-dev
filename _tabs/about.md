@@ -6,4 +6,6 @@ permalink: /about/
 order: 8
 ---
 
-{% include about-content.md %}
+{% capture about_content %}{% include about-content.md %}{% endcapture %}
+{% capture linked_about %}{% include linkify.html text=about_content %}{% endcapture %}
+{{ linked_about }}

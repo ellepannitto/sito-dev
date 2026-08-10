@@ -11,10 +11,11 @@ order: 2
 ## {{ category.name }}
 
   {% for item in category.items %}
+  {% capture description %}{% include linkify.html text=item.description %}{% endcapture %}
   <div class="resource-item">
     <div class="resource-row">
       <div class="resource-entry">
-        <strong>{{ item.title }}</strong> ({{ item.year }}). {{ item.description }}
+        <strong>{{ item.title }}</strong> ({{ item.year }}). {{ description }}
       </div>
 
       <div class="resource-links">

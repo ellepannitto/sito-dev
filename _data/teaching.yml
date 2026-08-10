@@ -22,8 +22,28 @@
       url: "https://drive.google.com/drive/folders/1p0Ld9Bm1asUbrsUDGA5-bIegNCUjYDjS?usp=sharing"
 
 - title: "Informatica di Base"
-  year: 2024
-  description: "Teaching materials and code for an introductory computer science course."
+  year: 2026
+  description: "University course (9 CFU) held for the Bachelor course in \"Studi Diplomatici, Internazionali e sulla Sicurezza Globale\", University of Salerno."
   links:
     - label: "Repository"
       url: "https://github.com/ellepannitto/informatica-di-base"
+
+- title: "Hands-on Speech Corpus Processing: Standardization, Automation, and GitOps for Reproducibility"
+  year: 2026
+  description: "Hands-on tutorial on spoken language corpora pre-processing and management, held in Como, focusing on reproducibility, automation, and collaborative workflows, UD-compliant resource creation, GitOps methodologies, and FAIR data principles."
+  links: []
+
+- title: "Data Plumbers' Corner"
+  year: 2026
+  description: "Ideator and co-instructor (with Arianna Masciolini and Luca Rinaldi) for a recurring series on data processing and software tooling for research (2024-2026, Bologna), covering Bash scripting, UNIX shell, regular expressions, Python for data processing, Git, collaborative development on GitHub, documentation practices, and basic computer architecture."
+  links: []
+
+- title: "Semantics with Transformers: a case study of the NPN construction"
+  year: 2025
+  description: "Course held in collaboration with Greta Gorzoni: collective reading of a research paper, introduction to basic Python for reproducing a research pipeline, and hands-on dataset creation, data annotation, and inter-coder agreement with BERT and Scikit-Learn."
+  links: []
+
+- title: "Computational Tools for the Study of Meaning"
+  year: 2024
+  description: "Tutorial on text structure and corpus creation with SketchEngine, introduction to regular expressions, bash scripting and Python for data processing, and fundamentals of Distributional Semantics and evaluation of vector space models."
+  links: []

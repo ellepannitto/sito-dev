@@ -5,4 +5,76 @@ title: About
 
 {{ site.data.noop | default: '' }}
 {% capture about_content %}{% include about-content.md %}{% endcapture %}
-{{ about_content | markdownify }}
+{% capture linked_about %}{% include linkify.html text=about_content %}{% endcapture %}
+{{ linked_about | markdownify }}
+
+{% assign cur_year = site.time | date: "%Y" | plus: 0 %}
+{% assign cur_month = site.time | date: "%m" | plus: 0 %}
+{% assign next_month = cur_month | plus: 1 %}
+{% assign next_year = cur_year %}
+{% if next_month == 13 %}
+  {% assign next_month = 1 %}
+  {% assign next_year = cur_year | plus: 1 %}
+{% endif %}
+{% assign win_start = cur_year | times: 100 | plus: cur_month %}
+{% assign win_end = next_year | times: 100 | plus: next_month %}
+
+{% assign upcoming_items = "" | split: "" %}
+{% for item in site.data.activities %}
+  {% assign item_year = item.date_start | date: "%Y" | plus: 0 %}
+  {% assign item_month = item.date_start | date: "%m" | plus: 0 %}
+  {% assign item_ym = item_year | times: 100 | plus: item_month %}
+  {% if item_ym >= win_start and item_ym <= win_end %}
+    {% assign upcoming_items = upcoming_items | push: item %}
+  {% endif %}
+{% endfor %}
+{% assign upcoming_items = upcoming_items | sort: "date_start" %}
+
+{% if upcoming_items.size > 0 %}
+<div class="upcoming-activities">
+  <h2>Coming up</h2>
+  <ul>
+    {% for item in upcoming_items %}
+    <li>
+      <strong>{{ item.date_start | date: "%-d %b" }}{% if item.date_end %} – {{ item.date_end | date: "%-d %b" }}{% endif %}</strong>
+      {% capture item_text %}{% include linkify.html text=item.text %}{% endcapture %}
+      {{ item_text | markdownify | remove: "<p>" | remove: "</p>" }}
+    </li>
+    {% endfor %}
+  </ul>
+  <a href="/activities/" class="upcoming-activities-link">See all activities &rarr;</a>
+</div>
+
+<style>
+  .upcoming-activities {
+    margin-top: 1.5rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--main-border-color);
+    border-radius: 0.85rem;
+    background: var(--sage-light);
+  }
+
+  html[data-mode='dark'] .upcoming-activities {
+    background: rgba(122, 148, 113, 0.1);
+    border-color: rgba(122, 148, 113, 0.3);
+  }
+
+  .upcoming-activities h2 {
+    margin-top: 0;
+    font-size: 1.1rem;
+  }
+
+  .upcoming-activities ul {
+    margin-bottom: 0.75rem;
+    padding-left: 1.1rem;
+  }
+
+  .upcoming-activities li {
+    margin-bottom: 0.4rem;
+  }
+
+  .upcoming-activities-link {
+    font-size: 0.9rem;
+  }
+</style>
+{% endif %}

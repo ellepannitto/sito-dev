@@ -1,3 +1,132 @@
+- title: "Reuse by Design: A Pivot-Based Architecture for the KIParla Corpus of Spoken Italian"
+  year: 2026
+  type: "Journal article"
+  authors:
+    - "Ludovica Pannitto"
+    - "Caterina Mauri"
+  venue: "Journal of Open Humanities Data"
+  pdf: "https://doi.org/10.5334/johd.527"
+  bibtex: "/assets/bib/reuse_kiparla.bib"
+
+- title: "'Layer su Layer': Identifying and Disambiguating the Italian NPN Construction in BERT's family"
+  year: 2026
+  type: "Conference paper"
+  authors:
+    - "Greta Gorzoni"
+    - "Ludovica Pannitto"
+    - "Francesca Masini"
+  venue: "Proceedings of CMCL 2026 (15th Workshop on Cognitive Modeling and Computational Linguistics)"
+  pdf: "https://doi.org/10.63317/532xoam2mj8s"
+  bibtex: "/assets/bib/npn_bert.bib"
+
+- title: "Analyzing Environmental Discourse through Construction-Based Pattern Extraction"
+  year: 2026
+  type: "Conference paper"
+  authors:
+    - "Elisa Chierchiello"
+    - "Eliana Di Palma"
+    - "Ludovica Pannitto"
+    - "Cristina Bosco"
+  venue: "Proceedings of NLP4Ecology - Workshop at LREC 2026"
+  pdf: "https://doi.org/10.63317/3d7q5k2cavae"
+  bibtex: "/assets/bib/environmental_discourse.bib"
+
+- title: "Say Again? The Limits of Whisper with Conversation. A Case Study on the KIParla Corpus"
+  year: 2026
+  type: "Conference paper"
+  authors:
+    - "Martina Simonotti"
+    - "Ludovica Pannitto"
+    - "Caterina Mauri"
+    - "Adriano Ferraresi"
+    - "Gabriele Carioli"
+  venue: "Proceedings of SPEAKABLE (Speech Language Models in Low-Resource Settings - Workshop at LREC 2026)"
+  pdf: "https://doi.org/10.63317/2so5y449gb4w"
+  bibtex: "/assets/bib/whisper_kiparla.bib"
+
+- title: "Coconstructions in spoken data: UD annotation guidelines and first results"
+  year: 2026
+  type: "Conference paper"
+  authors:
+    - "Ludovica Pannitto"
+    - "Kaja Dobrovoljc"
+    - "Sylvain Kahane"
+    - "Elena Battaglia"
+    - "Bruno Guillaume"
+    - "Caterina Mauri"
+    - "Eleonora Zucchini"
+  venue: "Proceedings of the Ninth Workshop on Universal Dependencies (UDW 2026)"
+  pdf: "https://doi.org/10.63317/3kcohrckgnkz"
+  bibtex: "/assets/bib/coconstructions.bib"
+
+- title: "Temporal, aspectual, and modal evaluation in nominal reference: the case of Italian"
+  year: 2026
+  type: "Journal article"
+  authors:
+    - "Caterina Mauri"
+    - "Ludovica Pannitto"
+  venue: "Folia Linguistica (Accepted)"
+  pdf: "https://doi.org/10.1515/flin-2025-0142"
+  bibtex: "/assets/bib/temporal_nominal.bib"
+
+- title: "Is Semi-Automatic Transcription Useful in Corpus Creation? Preliminary Considerations on the KIParla Corpus"
+  year: 2026
+  type: "Conference paper"
+  authors:
+    - "Martina Simonotti"
+    - "Ludovica Pannitto"
+    - "Eleonora Zucchini"
+    - "Silvia Ballare"
+    - "Caterina Mauri"
+  venue: "Proceedings of the Language Resources and Evaluation Conference (LREC 2026)"
+  pdf: "https://doi.org/10.63317/3gw6i7cbs5rc"
+  bibtex: "/assets/bib/semiauto_transcription.bib"
+
+- title: "Survey of Tools for Manual Linguistic Annotation: Supporting Diversity through Interactive Exploration"
+  year: 2026
+  type: "Conference paper"
+  authors:
+    - "Ludovica Pannitto"
+    - "Kaja Dobrovoljc"
+    - "Bruno Guillaume"
+  venue: "Proceedings of the Language Resources and Evaluation Conference (LREC 2026)"
+  pdf: "https://doi.org/10.63317/4u4be6bbtj8e"
+  bibtex: "/assets/bib/survey_annotation_tools.bib"
+
+- title: "Shaping reference through temporality: The case of Italian nominals"
+  year: 2026
+  type: "Journal article"
+  authors:
+    - "Caterina Mauri"
+    - "Ludovica Pannitto"
+  venue: "Lingue e Linguaggio (Accepted)"
+  bibtex: "/assets/bib/shaping_reference.bib"
+
+- title: "Introducing KIParla Forest: seeds for a UD annotation of interactional syntax"
+  year: 2025
+  type: "Conference paper"
+  authors:
+    - "Ludovica Pannitto"
+    - "Eleonora Zucchini"
+    - "Silvia Ballare"
+    - "Cristina Bosco"
+    - "Caterina Mauri"
+    - "Manuela Sanguinetti"
+  venue: "Proceedings of the Eighth International Conference on Dependency Linguistics (Depling, SyntaxFest 2025)"
+  pdf: "https://aclanthology.org/2025.depling-1.5/"
+  bibtex: "/assets/bib/kiparla_forest.bib"
+
+- title: "Verbal and visual metaphors of an unfolding crisis: Emerging styles of representation in British and Italian front page news at the onset of the COVID-19 pandemic"
+  year: 2024
+  type: "Journal article"
+  authors:
+    - "Antonella Luporini"
+    - "Claudia R. Combei"
+    - "Ludovica Pannitto"
+  venue: "DIVE-IN: An International Journal on Diversity and Inclusion"
+  pdf: "https://doi.org/10.6092/issn.2785-3233/21623"
+  bibtex: "/assets/bib/metaphors_crisis.bib"
+
 - title: "Constraining constructions with WordNet: pros and cons for the semantic annotation of fillers in the Italian Constructicon"
   year: 2025
   type: "Conference paper"
