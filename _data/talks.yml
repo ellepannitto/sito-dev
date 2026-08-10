@@ -1,0 +1,43 @@
+- title: "Data annotation for AI-driven data analysis"
+  year: 2025
+  description: "Talk given together with Giorgia Troiani at the III Data Analysis Appetiser, an online seminar series organised by the PhD in English Linguistics at Universidad Complutense de Madrid."
+  links:
+    - label: "Slides"
+      url: "/assets/files/UCM_talk_2025.pdf"
+    - label: "Event flyer"
+      url: "/assets/img/appetiser_2025.png"
+
+- title: "BrownBag Meeting Presentation"
+  year: 2020
+  description: "Slides from the CIMeC BrownBag presentation on the state of my PhD work."
+  links:
+    - label: "Slides"
+      url: "/assets/files/BB_presentation_recbabbling.pdf"
+
+- title: "Master Thesis Presentation"
+  year: 2019
+  description: "Presentation of my master's thesis within the Computational Linguistics course."
+  links:
+    - label: "Slides"
+      url: "/assets/files/slides_CL.pdf"
+
+- title: "CLiC-it 2019 Master Thesis Prize Presentation"
+  year: 2019
+  description: "Slides from the CLiC-it presentation associated with the AILC Master Thesis Prize."
+  links:
+    - label: "Slides"
+      url: "/assets/files/slides_clic2019.pdf"
+
+- title: "MEDEA Presentation"
+  year: 2018
+  description: "Slides for the CLiC-it 2018 presentation of MEDEA."
+  links:
+    - label: "Slides"
+      url: "/assets/files/MEDEA_slides.pdf"
+
+- title: "AHyDA Presentation"
+  year: 2017
+  description: "Slides for the CLiC-it 2017 presentation of AHyDA."
+  links:
+    - label: "Slides"
+      url: "/assets/files/AHyDA_slides.pdf"
