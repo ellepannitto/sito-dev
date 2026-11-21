@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap");
 /* ===== Research pages styled after Sottsass' Olivetti ELEA 9003 ===== */
 /* ---- 1. Console (Publications): each year is a control-desk panel with a mosaic display,
    every entry has a round indicator light, links are round keys ---- */
@@ -96,3 +97,28 @@ body.style-cabinets .resource-links a, body.style-cabinets .resource-links a:nth
 }
 body.style-cabinets .resource-links a::before { display: none !important; }
 body.style-cabinets .resource-links a:hover { background: #ffe28a !important; transform: translateY(2px); box-shadow: 0 0 0 #9a98a3 !important; }
+
+/* ---- 3. Typewritten sheet (Activities): Olivetti Lettera, two-colour ribbon ---- */
+body.style-typed main.content { max-width: 50rem; }
+body.style-typed .quarto-title h1.title, body.style-typed h1 {
+  font-family: "Courier Prime", "Courier New", monospace !important; font-style: normal !important; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .14em; color: #c8302c; font-size: 1.6rem !important;
+}
+body.style-typed .typed-sheet {
+  font-family: "Courier Prime", "Courier New", monospace; font-size: 0.95rem; line-height: 1.55; color: #1c1c1c;
+  background: #fbf8f1; padding: 2.2rem 2.4rem 1.6rem 4.2rem; position: relative;
+  box-shadow: 0 1px 0 #e3dccd, 0 6px 18px rgba(43, 46, 71, .08);
+  background-image: linear-gradient(90deg, transparent 3.1rem, rgba(200, 48, 44, .35) 3.1rem, rgba(200, 48, 44, .35) calc(3.1rem + 1px), transparent calc(3.1rem + 1px));
+}
+body.style-typed .typed-entry { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); column-gap: 1.1rem; margin-bottom: 0.9rem; }
+body.style-typed .typed-entry p { margin: 0; }
+body.style-typed .typed-date { color: #c8302c; font-weight: 700; text-transform: uppercase; font-size: 0.82rem; letter-spacing: .04em; padding-top: .12rem; }
+body.style-typed .typed-sheet a { color: #1c1c1c; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+body.style-typed .typed-sheet a:hover { background: #ffe28a; }
+body.style-typed .typed-sheet em { color: #6b6a75; }
+.quarto-dark body.style-typed .typed-sheet, body.quarto-dark.style-typed .typed-sheet { background-color: #24263a; color: #e9e6df; }
+body.quarto-dark.style-typed .typed-sheet a { color: #e9e6df; }
+@media (max-width: 600px) {
+  body.style-typed .typed-sheet { padding: 1.4rem 1rem; background-image: none; }
+  body.style-typed .typed-entry { grid-template-columns: 1fr; }
+}

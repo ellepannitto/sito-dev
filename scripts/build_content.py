@@ -172,7 +172,9 @@ def publication_item(pub, prev=None):
 
 def build_activities():
     items = sorted(load("activities"), key=lambda i: str(i["date_start"]), reverse=True)
-    write("activities.md", "".join(f'**{i["display"]}**: {linkify(i["text"])}\n\n' for i in items))
+    write("activities.md", '::: {.typed-sheet}\n' + "".join(
+        f'::: {{.typed-entry}}\n::: {{.typed-date}}\n{i["display"]}\n:::\n\n{linkify(i["text"])}\n\n:::\n\n' for i in items
+    ) + ':::\n')
 
 
 if __name__ == "__main__":
