@@ -7,9 +7,10 @@ body.style-console .year-plate {
   background: #2b2e47; border-radius: 3px 3px 0 0;
 }
 .yp-bits { display: none; }
-body.style-console .yp-bits { display: grid; grid-auto-flow: column; grid-auto-columns: 11px; gap: 3px; flex: none; }
-body.style-console .yp-bits i { display: block; width: 11px; height: 22px; border-radius: 1px; background: #3d4160; }
-body.style-console .yp-bits i.b1 { background: #e2c565; box-shadow: 0 0 6px rgba(255, 210, 58, .55); }
+body.style-console .yp-bits { display: grid; grid-template-columns: repeat(11, 10px); grid-auto-rows: 10px; gap: 2px; flex: none; }
+body.style-console .yp-bits i { display: block; width: 10px; height: 10px; background: #3d4160; }
+body.style-console .yp-bits i.t1 { background: #e2c565; }
+body.style-console .yp-bits i.t2 { background: #d9784f; }
 body.style-console .yp-title { font-family: var(--bs-font-monospace, monospace); font-weight: 700; font-size: 1.35rem; color: #e2c565; letter-spacing: .08em; }
 body.style-console .yp-count { margin-left: auto; font-family: var(--bs-font-monospace, monospace); font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; color: #c9c8cc; }
 body.style-console .year-group {
