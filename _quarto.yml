@@ -51,7 +51,9 @@ format:
     theme:
       light: [flatly, assets/css/theme-light.scss]
       dark: [darkly, assets/css/theme-dark.scss]
-    css: assets/css/custom.css
+    css:
+      - assets/css/custom.css
+      - assets/css/index-lists.css
     include-in-header: assets/img/favicons/head.html
     include-after-body:
       - assets/js/lamps.html

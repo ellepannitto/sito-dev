@@ -41,11 +41,18 @@ def link_buttons(links, cls):
     return " ".join(f'[{l["label"]}]({l["url"]}){{.{cls}}}' for l in links or [])
 
 
-def resource_item(item):
+def year_cell(year, prev):
+    # index layout: the year sits in a narrow left margin, shown only on the first entry of each year
+    if year == prev:
+        return '::: {.idx-year .idx-same}\n:::\n'
+    return f'::: {{.idx-year}}\n{year}\n:::\n'
+
+
+def resource_item(item, prev=None):
     desc = linkify(item["description"])
     return (
-        '::: {.resource-item}\n::: {.resource-row}\n'
-        f'::: {{.resource-entry}}\n**{item["title"]}** ({item["year"]}). {desc}\n:::\n\n'
+        '::: {.resource-item}\n' + year_cell(item["year"], prev) + '::: {.resource-row}\n'
+        f'::: {{.resource-entry}}\n**{item["title"]}**. {desc}\n:::\n\n'
         f'::: {{.resource-links}}\n{link_buttons(item.get("links"), "resource-link")}\n:::\n'
         ':::\n:::\n\n'
     )
@@ -87,20 +94,26 @@ def build_resources():
     items = by_year_desc(load("resources"))
     for cat in dict.fromkeys(i["category"] for i in items):
         out.append(f"## {cat}\n\n")
-        out += [resource_item(i) for i in items if i["category"] == cat]
+        prev = None
+        for i in items:
+            if i["category"] == cat:
+                out.append(resource_item(i, prev))
+                prev = i["year"]
     write("resources.md", "".join(out))
 
 
 def build_simple_list(name):
-    write(f"{name}.md", "".join(resource_item(i) for i in by_year_desc(load(name))))
+    out, prev = [], None
+    for i in by_year_desc(load(name)):
+        out.append(resource_item(i, prev))
+        prev = i["year"]
+    write(f"{name}.md", "".join(out))
 
 
 def build_publications():
     out, current = [], None
     for pub in by_year_desc(load("publications")):
-        if pub["year"] != current:
-            current = pub["year"]
-            out.append(f"## {current}\n\n")
+        prev, current = current, pub["year"]
         authors = linkify(", ".join(pub["authors"]))
         if pub.get("venue"):
             where = f'. In *{pub["venue"]}*'
@@ -131,8 +144,8 @@ def build_publications():
                 'Loading BibTeX...</pre></div>\n```\n'
             )
         out.append(
-            '::: {.publication-item}\n::: {.publication-row}\n'
-            f'::: {{.publication-entry}}\n{authors} ({pub["year"]}). **{pub["title"]}**{where}.\n:::\n\n'
+            '::: {.publication-item}\n' + year_cell(pub["year"], prev) + '::: {.publication-row}\n'
+            f'::: {{.publication-entry}}\n{authors}. **{pub["title"]}**{where}.\n:::\n\n'
             f'::: {{.publication-links}}\n{links_md}\n{bib_toggle}:::\n:::\n{bib_panel}:::\n\n'
         )
     write("publications.md", "".join(out))
