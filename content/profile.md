@@ -13,20 +13,20 @@
 - **The Fate of Interaction after ASR Decoding Optimization** — Master thesis, 2025, co-supervision with Prof. Adriano Ferraresi, Prof. Caterina Mauri, Prof. Maja Miličević Petrović
 - **Categorizzazione ad-hoc e gestualità: una indagine corpus-based sul corpus gest-it** — Master thesis, 2025, co-supervision with Prof. Caterina Mauri
 
-## Academic Service
+## Community
 
-### Conference Organization
+### Organising
 
 - **International conference "Talking Data"**: Methodological and theoretical challenges raised by spoken interaction data — Organizing Committee, 2025, Bologna, Italy
 - **CLiC-it**: Eleventh Italian Conference on Computational Linguistics — Senior Program Committee, 2025, Cagliari, Italy
 - **SpLAn-UD**: UniDive Workshop on Spoken Language Annotation for Universal Dependencies — Organizing Committee, 2025, Bologna, Italy
 - **Doctoral Student Day** — Organizing Committee, 2021, online
 
-### Peer Reviewing
+### Reviewing
 
 I serve as reviewer for: ACL-IJCNLP, COLING, EACL, EMNLP, IWCS, LREC-COLING, CMCL, CLiC-it, LiNCR, DANKMEMES, PRSLLS, PACLIC, RANLP, GWC, [Constructions and Frames](https://benjamins.com/catalog/cf).
 
-## Academic Collaborations
+### Networks and projects
 
 - **UniDive COST Action CA21167**: Active member contributing to Working Group 1 (WG1) and Working Group 2 (WG2). Co-lead of *Task 1.5: Annotation of Spoken Data* (with Sylvain Kahane and Kaja Dobrovoljc) and *Task 2.5: Extensions of UD-PARSEME annotation for constructions* (with Francesca Masini).
 - **KIParla Project**: Data Manager for the [KIParla corpus](https://kiparla.it/), overseeing computational developments and annotation strategies for the first UD treebank of spoken Italian.
