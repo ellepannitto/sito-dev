@@ -23,12 +23,12 @@
 - date_start: 2026-12-31
   date_uncertain: true
   display: "2026"
-  text: "A paper is accepted at KONVENS 2026. *(title to be added)*"
+  text: "Our paper *Complexity in Joint Corpus Representations, Under-specified Simultaneity, and the Case of KIParla* is accepted at KONVENS 2026."
 
 - date_start: 2026-12-31
   date_uncertain: true
   display: "2026"
-  text: "A paper is accepted at the CLARIN Annual Conference 2026. *(title to be added)*"
+  text: "Our paper *Towards a new CLARIN Resource Family: Tools for Manual Linguistic Annotation* is accepted at the CLARIN Annual Conference 2026."
 
 - date_start: 2026-12-31
   date_uncertain: true
