@@ -16,13 +16,6 @@
     - label: "Slides and notebooks"
       url: "https://drive.google.com/drive/folders/1GPAQpJS-xNg9Xcj07KGCpqKSwN9pTtqS?usp=sharing"
 
-- title: "Computational Linguistics Applications in the Italian Landscape"
-  year: 2023
-  description: "Lecture materials for a bachelor course taught by Silvia Ballare."
-  links:
-    - label: "Materials"
-      url: "https://github.com/ellepannitto/gxg-tutorial"
-
 - title: "Python for Humanities"
   year: 2021
   description: "Introductory course materials prepared for the University of Bologna."

@@ -56,3 +56,10 @@
   links:
     - label: "Slides"
       url: "/assets/files/AHyDA_slides.pdf"
+
+- title: "Computational Linguistics Applications in the Italian Landscape"
+  year: 2023
+  description: "Lecture materials for a bachelor course taught by Silvia Ballare."
+  links:
+    - label: "Materials"
+      url: "https://github.com/ellepannitto/gxg-tutorial"
