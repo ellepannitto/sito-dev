@@ -37,8 +37,23 @@ def write(name, text):
     (OUT / name).write_text(text)
 
 
+# link buttons are coloured by what they point to, not by their position
+LINK_KIND = {
+    "paper": ["paper", "pdf", "html", "supplementary"],
+    "code": ["code", "github", "repository", "pypi", "dataset", "zenodo", "website"],
+    "materials": ["slides", "slides and notebooks", "materials", "course materials", "video"],
+    "event": ["event flyer"],
+    "ref": ["doi", "record", "bibtex"],
+}
+
+
+def link_kind(label):
+    l = label.strip().lower()
+    return next((k for k, labels in LINK_KIND.items() if l in labels), "ref")
+
+
 def link_buttons(links, cls):
-    return " ".join(f'[{l["label"]}]({l["url"]}){{.{cls}}}' for l in links or [])
+    return " ".join(f'[{l["label"]}]({l["url"]}){{.{cls} .lk-{link_kind(l["label"])}}}' for l in links or [])
 
 
 def resource_item(item):
@@ -55,13 +70,21 @@ def by_year_desc(items):
     return sorted(items, key=lambda i: i["year"], reverse=True)
 
 
+# drawer colour = area of the site (same colour, same meaning everywhere)
+DRAWER_AREA = {
+    "About me": "ink", "Education": "teaching", "Research Interests": "research",
+    "Supervision": "teaching", "Academic Service": "community",
+    "Academic Collaborations": "community", "Skills": "nav",
+}
+
+
 def drawers(text, open_first=False):
     # Turn each "## Section" of a markdown file into a collapsible drawer.
     parts = re.split(r"^## +(.+)$", text, flags=re.M)
     out = [parts[0]]
     for n, (title, body) in enumerate(zip(parts[1::2], parts[2::2])):
         out.append(
-            f'<details class="drawer drawer-{n % 5}"{" open" if open_first and n == 0 else ""}>\n'
+            f'<details class="drawer area-{DRAWER_AREA.get(title.strip(), "ink")} knob-{n % 2}"{" open" if open_first and n == 0 else ""}>\n'
             f'<summary><span class="drawer-label">{html.escape(title.strip())}</span>'
             '<span class="drawer-pull" aria-hidden="true"></span></summary>\n\n'
             f'::: {{.drawer-body}}\n{body.strip()}\n:::\n\n</details>\n\n'
@@ -120,7 +143,7 @@ def build_publications():
         if pub.get("bibtex"):
             bib_toggle = (
                 '\n```{=html}\n<details class="publication-bibtex">'
-                '<summary class="publication-link">BibTeX</summary></details>\n```\n'
+                '<summary class="publication-link lk-ref">BibTeX</summary></details>\n```\n'
             )
             bib_panel = (
                 '\n```{=html}\n<div class="publication-bibtex-panel">'

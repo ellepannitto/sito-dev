@@ -743,3 +743,31 @@ main section:has(> .resource-item) > :not(.resource-item) { column-span: all; }
    (it must stay in the sidebar contents, or Quarto drops the sidebar on the home page) */
 #quarto-sidebar .sidebar-item:has(> .sidebar-item-container a.sidebar-link[href$="index.html"]),
 #quarto-sidebar .sidebar-item:has(> .sidebar-item-container a.sidebar-link[data-original-href$="index.html"]) { display: none; }
+
+/* ---- One colour, one meaning ----
+   research = terracotta, teaching = sage, community = pink, navigation/links = cobalt,
+   light/highlight = mustard, structure = ink. */
+.resource-links a.lk-paper::before, .publication-links a.lk-paper::before { background: var(--o-red) !important; }
+.resource-links a.lk-code::before, .publication-links a.lk-code::before { background: var(--o-blue) !important; }
+.resource-links a.lk-materials::before, .publication-links a.lk-materials::before { background: var(--o-green) !important; }
+.resource-links a.lk-event::before, .publication-links a.lk-event::before { background: #e7a4a0 !important; }
+.resource-links a.lk-ref::before, .publication-links a.lk-ref::before,
+.publication-bibtex summary.publication-link.lk-ref::before { background: #fffdf6 !important; }
+.quarto-dark .resource-links a.lk-ref::before, .quarto-dark .publication-links a.lk-ref::before,
+.quarto-dark .publication-bibtex summary.publication-link.lk-ref::before { background: #2b2e47 !important; }
+
+/* section-heading half-moons take the colour of the page's area */
+body { --area: var(--o-ink); }
+body.area-research { --area: var(--o-red); }
+body.area-teaching { --area: var(--o-green); }
+body.area-community { --area: #e7a4a0; }
+main section:nth-of-type(n) > h2::before, main h2::before {
+  background: repeating-radial-gradient(circle at 50% 100%, var(--area) 0 2.5px, transparent 2.5px 5px) !important; }
+body.quarto-dark:not([class*="area-"]) { --area: #d9d3c7; }
+
+/* navigation and links are cobalt */
+#quarto-sidebar .sidebar-link.active, #quarto-sidebar .sidebar-link:hover,
+.sidebar-tools-main a:hover { color: var(--o-blue) !important; }
+#quarto-sidebar .sidebar-link.active::before { color: var(--o-blue); }
+.sidebar-title > a::before, .sidebar-title a::before { background: var(--o-blue); }
+.pill::before, .pill:nth-child(n)::before { background: var(--o-blue); }
