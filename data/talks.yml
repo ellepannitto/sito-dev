@@ -104,3 +104,12 @@
   links:
     - label: "Slides"
       url: "/assets/files/nominal_tam_sli_ita.pdf"
+
+- title: "Temporal, aspectual and modal evaluation of reference"
+  year: 2024
+  description: "Talk given with Caterina Mauri at the workshop \"Unlocking evaluative morphology: Conceptual and methodological challenges\" (EvalMo), Berlin, Germany."
+  links:
+    - label: "Slides"
+      url: "/assets/files/nominal_tam_mauri_pannitto.pdf"
+    - label: "Website"
+      url: "https://site.unibo.it/unlocking-evaluative-morphology/en/evalmo"
