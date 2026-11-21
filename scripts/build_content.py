@@ -55,13 +55,13 @@ def by_year_desc(items):
     return sorted(items, key=lambda i: i["year"], reverse=True)
 
 
-def drawers(text):
+def drawers(text, open_first=False):
     # Turn each "## Section" of a markdown file into a collapsible drawer.
     parts = re.split(r"^## +(.+)$", text, flags=re.M)
     out = [parts[0]]
     for n, (title, body) in enumerate(zip(parts[1::2], parts[2::2])):
         out.append(
-            f'<details class="drawer drawer-{n % 5}">\n'
+            f'<details class="drawer drawer-{n % 5}"{" open" if open_first and n == 0 else ""}>\n'
             f'<summary><span class="drawer-label">{html.escape(title.strip())}</span>'
             '<span class="drawer-pull" aria-hidden="true"></span></summary>\n\n'
             f'::: {{.drawer-body}}\n{body.strip()}\n:::\n\n</details>\n\n'
@@ -72,13 +72,14 @@ def drawers(text):
 def build_prose():
     for src in (ROOT / "content").glob("*.md"):
         write(src.name, linkify(src.read_text()))
-    # About page cabinet: profile sections, plus education as one drawer
-    # (its headings demoted one level) right after "Current Role".
+    # About page cabinet: the intro first (open), then education as one drawer
+    # (its headings demoted one level), then the profile sections.
     profile = linkify((ROOT / "content" / "profile.md").read_text())
     edu = linkify((ROOT / "content" / "education.md").read_text())
     edu = re.sub(r"^(#{2,5}) ", lambda m: "#" + m.group(1) + " ", edu, flags=re.M)
-    profile = re.sub(r"(?m)^## Research Interests", lambda m: "## Education\n\n" + edu.strip() + "\n\n" + m.group(0), profile, count=1)
-    write("profile_drawers.md", drawers(profile))
+    about = linkify((ROOT / "content" / "about.md").read_text())
+    cabinet = "## About me\n\n" + about.strip() + "\n\n## Education\n\n" + edu.strip() + "\n\n" + profile.strip() + "\n"
+    write("profile_drawers.md", drawers(cabinet, open_first=True))
 
 
 def build_resources():

@@ -7,8 +7,6 @@ css: assets/css/drawers.css
 
 <span class="hero"></span>
 
-{{< include _generated/about.md >}}
-
 {{< include assets/html/cabinet-objects.html >}}
 
 ::: {.cabinet}

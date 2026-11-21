@@ -1,7 +1,3 @@
-## Current Role
-
-As NLP Lab Manager, I work at the intersection of research support, computational methods, and academic infrastructure. My position lets me stay close both to day-to-day research practice and to the broader questions that motivate my work.
-
 ## Research Interests
 
 - Computational Construction Grammar
