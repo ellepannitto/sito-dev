@@ -72,14 +72,14 @@ def drawers(text, open_first=False):
 def build_prose():
     for src in (ROOT / "content").glob("*.md"):
         write(src.name, linkify(src.read_text()))
-    # About page cabinet: the intro first (open), then education as one drawer
+    # About page cabinet: the intro first, then education as one drawer
     # (its headings demoted one level), then the profile sections.
     profile = linkify((ROOT / "content" / "profile.md").read_text())
     edu = linkify((ROOT / "content" / "education.md").read_text())
     edu = re.sub(r"^(#{2,5}) ", lambda m: "#" + m.group(1) + " ", edu, flags=re.M)
     about = linkify((ROOT / "content" / "about.md").read_text())
     cabinet = "## About me\n\n" + about.strip() + "\n\n## Education\n\n" + edu.strip() + "\n\n" + profile.strip() + "\n"
-    write("profile_drawers.md", drawers(cabinet, open_first=True))
+    write("profile_drawers.md", drawers(cabinet))
 
 
 def build_resources():
