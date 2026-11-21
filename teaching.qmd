@@ -4,3 +4,7 @@ title: "Teaching"
 ---
 
 {{< include _generated/teaching.md >}}
+
+```{=html}
+<div class="inspired-by" hidden>Inspired by Ettore Sottsass, <a href="https://www.centrepompidou.fr/en/ressources/oeuvre/cL9XoBa"><em>Elea</em></a> (1958), drawing of the console and central unit of the Olivetti ELEA 9003, Centre Pompidou.</div>
+```

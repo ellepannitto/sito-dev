@@ -4,3 +4,7 @@ title: "Projects and Resources"
 ---
 
 {{< include _generated/resources.md >}}
+
+```{=html}
+<div class="inspired-by" hidden>Inspired by the modular cabinets of the Olivetti ELEA 9003, designed by Ettore Sottsass (1959).</div>
+```

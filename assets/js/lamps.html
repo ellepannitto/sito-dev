@@ -26,6 +26,8 @@
   background: radial-gradient(ellipse 70% 160% at 100% 50%, rgba(255, 226, 138, .55), rgba(255, 210, 58, 0) 70%);
   opacity: 0; transition: opacity .6s ease .35s; }
 .drawer > summary.lit::after { opacity: 1; }
+.inspired-by-credit { font-size: .78rem; font-style: italic; opacity: .85; }
+.inspired-by-credit a { color: inherit; }
 </style>
 <script>
 (function () {
@@ -152,6 +154,17 @@
   window.addEventListener('resize', function () { size(); lit.forEach(function (sp, d) { aim(d, sp, 0); }); });
   window.addEventListener('load', size);
 })();
+
+// per-page design credit (a hidden .inspired-by note in the page) goes in the centre of the footer
+document.addEventListener('DOMContentLoaded', function () {
+  var note = document.querySelector('.inspired-by');
+  var slot = document.querySelector('.nav-footer-center');
+  if (!note || !slot) return;
+  var p = document.createElement('div');
+  p.className = 'inspired-by-credit';
+  p.innerHTML = note.innerHTML;
+  slot.appendChild(p);
+});
 
 (function () {
   var title = document.querySelector('#quarto-sidebar .sidebar-title');

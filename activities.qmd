@@ -4,3 +4,7 @@ title: "Activities"
 ---
 
 {{< include _generated/activities.md >}}
+
+```{=html}
+<div class="inspired-by" hidden>Inspired by Olivetti typewriters and their two-colour ribbons.</div>
+```
