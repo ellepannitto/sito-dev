@@ -1,5 +1,3 @@
-## Education
-
 ### PhD in Cognitive and Brain Sciences
 
 [CIMeC, University of Trento](https://www.unitn.it/drcimec/)  
