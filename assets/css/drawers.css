@@ -37,14 +37,11 @@
   transition: transform .25s ease, box-shadow .25s ease;
 }
 .drawer > summary::-webkit-details-marker { display: none; }
-/* drawer fronts take the colour of their area: ink = about, research = terracotta,
-   teaching = sage, community = pink, nav = cobalt */
-.drawer.area-ink > summary { background: var(--cab-ink); }
-.drawer.area-research > summary { background: #d9784f; }
-.drawer.area-teaching > summary { background: #6f9a66; }
-.drawer.area-community > summary { background: #e7a4a0; color: var(--cab-ink); }
-.drawer.area-nav > summary { background: #4b5a9c; }
-.drawer.area-ink > summary { box-shadow: inset 0 0 0 1px rgba(255,253,246,.18); }
+.drawer-0 > summary { background: #d9784f; }
+.drawer-1 > summary { background: #4b5a9c; }
+.drawer-2 > summary { background: #e2c565; color: var(--cab-ink); }
+.drawer-3 > summary { background: #6f9a66; }
+.drawer-4 > summary { background: #e7a4a0; color: var(--cab-ink); }
 
 /* the knob: the half-moon / rainbow icons used for the site's section headings */
 .drawer-pull {
@@ -55,10 +52,11 @@
   transition: transform .35s cubic-bezier(.3,.8,.4,1.2);
   transform-origin: 50% 50%;
 }
-/* knobs: all the same light colour, alternating only in shape (rainbow / solid half-moon) */
-.drawer .drawer-pull { --k: #fffdf6; }
-.drawer.knob-1 .drawer-pull { background: var(--k); }
-.drawer.area-community .drawer-pull { --k: var(--cab-ink); }
+.drawer-0 .drawer-pull { --k: var(--cab-ink); }
+.drawer-1 .drawer-pull { --k: #e2c565; background: var(--k); }
+.drawer-2 .drawer-pull { --k: #4b5a9c; }
+.drawer-3 .drawer-pull { --k: #fffdf6; background: var(--k); }
+.drawer-4 .drawer-pull { --k: #d9784f; }
 
 .drawer > summary:hover { filter: brightness(1.06); }
 .drawer > summary:hover .drawer-pull { transform: rotate(-12deg); }

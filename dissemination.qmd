@@ -1,5 +1,4 @@
 ---
-body-classes: area-community
 title: "Dissemination"
 ---
 

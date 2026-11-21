@@ -1,5 +1,4 @@
 ---
-body-classes: area-research
 title: "Publications"
 include-after-body: assets/js/publications.html
 ---
