@@ -1,0 +1,75 @@
+<div class="lamps" aria-hidden="true">
+<div class="lamp" data-len="70" style="left:0px;--dur:6.2s;--delay:-1.0s;--amp:2.6deg">
+<svg width="64" height="140" viewBox="0 0 64 140" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="lg1"><stop offset="0" stop-color="#ffe28a" stop-opacity=".95"/><stop offset=".45" stop-color="#ffd23a" stop-opacity=".35"/><stop offset="1" stop-color="#ffd23a" stop-opacity="0"/></radialGradient></defs>
+<line class="hit" x1="32" y1="0" x2="32" y2="70" stroke="transparent" stroke-width="14"/>
+<line class="cord" x1="32" y1="0" x2="32" y2="70" stroke="#8a8798" stroke-width="1"/>
+<g class="fx" transform="translate(0 70)"><g transform="translate(32 0) scale(0.8) translate(-32 0)"><circle class="glow" cx="32" cy="36" r="62" fill="url(#lg1)"/><circle class="bulb" cx="32" cy="35" r="6.5" fill="#fffdf6" stroke="#00000018"/><rect x="29" y="0" width="6" height="5" rx="1" fill="#4b5a9c"/><rect x="31" y="5" width="2" height="5" fill="#2b2e47"/><path d="M32 9 L11 30 H53 Z" fill="#d9784f"/><path d="M32 9 L22 30 H32 Z" fill="#ffffff" opacity=".14"/><rect x="10" y="29.5" width="44" height="3.5" rx="1" fill="#e2c565"/><circle cx="32" cy="9" r="2.2" fill="#2b2e47"/></g></g></svg></div>
+<div class="lamp" data-len="170" style="left:58px;--dur:7.4s;--delay:-3.2s;--amp:2.2deg">
+<svg width="64" height="240" viewBox="0 0 64 240" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="lg2"><stop offset="0" stop-color="#ffe28a" stop-opacity=".95"/><stop offset=".45" stop-color="#ffd23a" stop-opacity=".35"/><stop offset="1" stop-color="#ffd23a" stop-opacity="0"/></radialGradient></defs>
+<line class="hit" x1="32" y1="0" x2="32" y2="170" stroke="transparent" stroke-width="14"/>
+<line class="cord" x1="32" y1="0" x2="32" y2="170" stroke="#8a8798" stroke-width="1"/>
+<g class="fx" transform="translate(0 170)"><g transform="translate(32 0) scale(1.2) translate(-32 0)"><circle class="glow" cx="32" cy="36" r="62" fill="url(#lg2)"/><circle class="bulb" cx="32" cy="35" r="7" fill="#fffdf6" stroke="#00000018"/><ellipse cx="32" cy="3" rx="9" ry="2.4" fill="#6f9a66"/><rect x="27.5" y="3" width="9" height="16" fill="#2b2e47"/><path d="M10 28 C10 15 54 15 54 28 Z" fill="#e2c565"/><rect x="10" y="27.5" width="44" height="4" fill="#fffdf6"/><g fill="#2b2e47"><rect x="11" y="27.5" width="2" height="4"/><rect x="15" y="27.5" width="2" height="4"/><rect x="19" y="27.5" width="2" height="4"/><rect x="23" y="27.5" width="2" height="4"/><rect x="27" y="27.5" width="2" height="4"/><rect x="31" y="27.5" width="2" height="4"/><rect x="35" y="27.5" width="2" height="4"/><rect x="39" y="27.5" width="2" height="4"/><rect x="43" y="27.5" width="2" height="4"/><rect x="47" y="27.5" width="2" height="4"/><rect x="51" y="27.5" width="2" height="4"/></g><circle cx="32" cy="12" r="2.6" fill="#d9784f"/></g></g></svg></div>
+<div class="lamp" data-len="280" style="left:114px;--dur:5.6s;--delay:-2.1s;--amp:2.9deg">
+<svg width="64" height="350" viewBox="0 0 64 350" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="lg3"><stop offset="0" stop-color="#ffe28a" stop-opacity=".95"/><stop offset=".45" stop-color="#ffd23a" stop-opacity=".35"/><stop offset="1" stop-color="#ffd23a" stop-opacity="0"/></radialGradient></defs>
+<line class="hit" x1="32" y1="0" x2="32" y2="280" stroke="transparent" stroke-width="14"/>
+<line class="cord" x1="32" y1="0" x2="32" y2="280" stroke="#8a8798" stroke-width="1"/>
+<g class="fx" transform="translate(0 280)"><g transform="translate(32 0) scale(1.0) translate(-32 0)"><circle class="glow" cx="32" cy="36" r="62" fill="url(#lg3)"/><rect x="29" y="0" width="6" height="5" rx="1" fill="#d9784f"/><rect x="20" y="5" width="24" height="17" fill="#4b5a9c"/><rect x="20" y="5" width="5" height="17" fill="#ffffff" opacity=".13"/><rect x="17" y="21" width="30" height="3.5" rx="1" fill="#d9784f"/><path class="bulb" d="M20.5 24.5 A11.5 11.5 0 0 0 43.5 24.5 Z" fill="#fffdf6" stroke="#00000018"/><circle cx="32" cy="13.5" r="3" fill="#e2c565"/></g></g></svg></div>
+</div>
+<script>
+(function () {
+  var lamps = document.querySelectorAll('.lamps .lamp');
+  function maxLen() { return Math.max(60, window.innerHeight - 90); }
+  function setLen(l, len) {
+    len = Math.max(24, Math.min(maxLen(), len));
+    l._len = len;
+    l.querySelectorAll('line').forEach(function (n) { n.setAttribute('y2', len); });
+    l.querySelector('.fx').setAttribute('transform', 'translate(0 ' + len + ')');
+    var s = l.querySelector('svg');
+    s.setAttribute('height', len + 70);
+    s.setAttribute('viewBox', '0 0 64 ' + (len + 70));
+  }
+  lamps.forEach(function (l) {
+    setLen(l, parseFloat(l.getAttribute('data-len')));
+    var startY = 0, startLen = 0, drag = false;
+    l.addEventListener('pointerdown', function (e) {
+      drag = true; startY = e.clientY; startLen = l._len;
+      l.classList.add('dragging');
+      try { l.setPointerCapture(e.pointerId); } catch (x) {}
+      e.preventDefault();
+    });
+    l.addEventListener('pointermove', function (e) {
+      if (drag) setLen(l, startLen + (e.clientY - startY));
+    });
+    function end() { drag = false; l.classList.remove('dragging'); }
+    l.addEventListener('pointerup', end);
+    l.addEventListener('pointercancel', end);
+  });
+  window.addEventListener('resize', function () { lamps.forEach(function (l) { setLen(l, l._len); }); });
+})();
+
+(function () {
+  var title = document.querySelector('#quarto-sidebar .sidebar-title');
+  if (!title || title.querySelector('.name-links')) return;
+  var a = title.querySelector('a');
+  var cv = document.querySelector('#quarto-sidebar a[href$="cv.html"]');
+  var links = [
+    ['GitHub', 'https://github.com/ellepannitto'],
+    ['Scholar', 'https://scholar.google.it/citations?user=8oLH83IAAAAJ&hl=en'],
+    ['Email', 'mailto:ludovica.pannitto@unibo.it'],
+    ['CV', cv ? cv.getAttribute('href') : 'cv.html']
+  ];
+  var box = document.createElement('div');
+  box.className = 'name-links';
+  links.forEach(function (l) {
+    var x = document.createElement('a');
+    x.className = 'pill'; x.textContent = l[0]; x.href = l[1];
+    if (l[1].indexOf('http') === 0) { x.target = '_blank'; x.rel = 'noopener'; }
+    box.appendChild(x);
+  });
+  var tools = title.querySelector('.sidebar-tools-main');
+  (tools || a).insertAdjacentElement('afterend', box);
+})();
+</script>
