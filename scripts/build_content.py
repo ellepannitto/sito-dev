@@ -156,7 +156,7 @@ def publication_item(pub, prev=None):
         where = ""
     buttons = [
         ("pdf", "PDF"), ("code", "Code"), ("slides", "Slides"),
-        ("video", "Video"), ("project", "Supplementary"),
+        ("video", "Video"), ("poster", "Poster"), ("project", "Supplementary"),
     ]
     links = [{"label": lbl, "url": pub[k]} for k, lbl in buttons if pub.get(k)]
     if pub.get("doi"):

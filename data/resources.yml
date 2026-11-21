@@ -83,6 +83,8 @@
   links:
     - label: "GitHub"
       url: "https://github.com/UniversalDependencies/UD_Italian-KIParlaForest"
+    - label: "Poster"
+      url: "/assets/posters/kiparla-forest-design-choices-unidive.jpg"
 
 - title: "KIParla"
   category: "Datasets"

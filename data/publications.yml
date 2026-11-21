@@ -9,6 +9,7 @@
   bibtex: "/assets/bib/reuse_kiparla.bib"
 
 - title: "'Layer su Layer': Identifying and Disambiguating the Italian NPN Construction in BERT's family"
+  poster: "/assets/posters/layer-su-layer-cmcl2026.jpg"
   year: 2026
   type: "Conference paper"
   authors:
@@ -33,6 +34,7 @@
   bibtex: "/assets/bib/environmental_discourse.bib"
 
 - title: "Say Again? The Limits of Whisper with Conversation. A Case Study on the KIParla Corpus"
+  poster: "/assets/posters/say-again-speakable2026.jpg"
   year: 2026
   type: "Conference paper"
   authors:
@@ -71,6 +73,7 @@
   bibtex: "/assets/bib/temporal_nominal.bib"
 
 - title: "Is Semi-Automatic Transcription Useful in Corpus Creation? Preliminary Considerations on the KIParla Corpus"
+  poster: "/assets/posters/semi-automatic-transcription-lrec2026.jpg"
   year: 2026
   type: "Conference paper"
   authors:
@@ -84,6 +87,7 @@
   bibtex: "/assets/bib/semiauto_transcription.bib"
 
 - title: "When Does Whisper Hear a Question? Prosodic and Lexical Cues to Question-Mark Transcription in the KIParla Corpus"
+  poster: "/assets/posters/whisper-question-clicit2026.jpg"
   year: 2026
   type: "Conference paper"
   authors:
@@ -118,6 +122,7 @@
   bibtex: "/assets/bib/clarin_resource_family.bib"
 
 - title: "Survey of Tools for Manual Linguistic Annotation: Supporting Diversity through Interactive Exploration"
+  poster: "/assets/posters/survey-annotation-tools-lrec2026.jpg"
   year: 2026
   type: "Conference paper"
   authors:
@@ -139,6 +144,7 @@
   bibtex: "/assets/bib/shaping_reference.bib"
 
 - title: "Introducing KIParla Forest: seeds for a UD annotation of interactional syntax"
+  poster: "/assets/posters/kiparla-forest-syntaxfest2025.jpg"
   year: 2025
   type: "Conference paper"
   authors:
@@ -189,6 +195,7 @@
   bibtex: "/assets/bib/deriving_adjectives.bib"
 
 - title: "Did Somebody Say 'Gest-IT'? A Pilot Exploration of Multimodal Data Management"
+  poster: "/assets/posters/gest-it-clicit2024.jpg"
   year: 2024
   type: "Conference paper"
   authors:
@@ -205,6 +212,7 @@
   bibtex: "/assets/bib/gest_it.bib"
 
 - title: "Annotating Constructions with UD: the experience of the Italian Constructicon"
+  poster: "/assets/posters/constructicon-ud-unidive.jpg"
   year: 2024
   type: "Preprint"
   authors:

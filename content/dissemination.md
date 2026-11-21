@@ -1,5 +1,7 @@
 I am actively involved in dissemination activities, mainly concerning Computational Linguistics (most of the materials are in Italian). Feel free to get in touch with me, for clarifications, suggestions, or just a chat about the world of science dissemination in general.
 
+- Con Caterina Mauri, Eleonora Zucchini, Claudia Borghetti e Gianluca Iacovantuono abbiamo presentato a LingComm il poster [*Try and guess KIParla! Exploring diversity in spoken Italian*](/assets/posters/try-and-guess-kiparla-lingcomm.jpg), su due giochi da tavolo costruiti con le conversazioni del corpus KIParla: *Guess who's speaking* e *A linguistic road trip over Italy*.
+
 - Il 31 maggio 2021 ho tenuto con Malvina Nissim un [seminario](https://webmagazine.unitn.it/evento/collegiobernardoclesio/94869/ma-un-computer-mi-capisce-cos-e-a-cosa-serve-la-linguistica) presso il Collegio Bernardo Clesio dell'Università di Trento, dal titolo _"Ma un computer mi capisce? Cos'è e a cosa serve la Linguistica Computazionale"_. Grazie a Emma Zanoli per l'invito! :)
 
 - Il 20 maggio 2021 ho partecipato a [Pronto Scienziatə](/assets/img/pronto_scienziat.jpg), evento organizzato da [Penne Amiche della Scienza](https://sites.google.com/view/penne-amiche-della-scienza) e [500 women scientists Pisa](https://www.facebook.com/500wsPisa/).
