@@ -37,23 +37,27 @@
 .drawer-3 > summary { background: #6f9a66; }
 .drawer-4 > summary { background: #e7a4a0; color: var(--cab-ink); }
 
-/* the pull: a bar with two round ends */
+/* the knob: the half-moon / rainbow icons used for the site's section headings */
 .drawer-pull {
-  position: relative; width: 46px; height: 8px; border-radius: 4px; flex: none;
-  background: var(--cab-ink); margin-left: 1rem;
-  transition: width .25s ease;
+  --k: var(--cab-ink);
+  width: 38px; height: 19px; flex: none; margin-left: 1rem;
+  border-radius: 999px 999px 0 0;
+  background: repeating-radial-gradient(circle at 50% 100%, var(--k) 0 3px, transparent 3px 6px);
+  transition: transform .35s cubic-bezier(.3,.8,.4,1.2);
+  transform-origin: 50% 50%;
 }
-.drawer-2 .drawer-pull, .drawer-4 .drawer-pull { background: #fffdf6; }
-.drawer-pull::before, .drawer-pull::after {
-  content: ""; position: absolute; top: -3px; width: 14px; height: 14px; border-radius: 50%;
-  background: inherit;
-}
-.drawer-pull::before { left: -4px; } .drawer-pull::after { right: -4px; }
+.drawer-0 .drawer-pull { --k: var(--cab-ink); }
+.drawer-1 .drawer-pull { --k: #e2c565; background: var(--k); }
+.drawer-2 .drawer-pull { --k: #4b5a9c; }
+.drawer-3 .drawer-pull { --k: #fffdf6; background: var(--k); }
+.drawer-4 .drawer-pull { --k: #d9784f; }
 
-.drawer > summary:hover { transform: translateX(4px); }
-.drawer[open] > summary { transform: translateX(10px); box-shadow: -10px 0 0 rgba(0,0,0,.25); }
-.drawer[open] .drawer-pull { width: 30px; }
+.drawer > summary:hover { filter: brightness(1.06); }
+.drawer > summary:hover .drawer-pull { transform: rotate(-12deg); }
+.drawer[open] > summary { box-shadow: inset 0 -5px 0 rgba(0,0,0,.18); }
+.drawer[open] .drawer-pull { transform: rotate(180deg); }
 
 .drawer-body { padding: 1.1rem 1.4rem .4rem; }
-.drawer-body h3 { font-size: 1rem; margin-top: .6rem; }
+.drawer-body h3 { font-size: 1.05rem; margin-top: .8rem; }
+.drawer-body h4 { font-size: .95rem; margin: .7rem 0 .2rem; }
 @media (prefers-reduced-motion: reduce) { .drawer > summary, .drawer-pull { transition: none; } }
