@@ -8,178 +8,178 @@
 - date_start: 2026-09-14
   date_end: 2026-09-16
   display: "14–16 Sep 2026"
-  text: "I'll be attending [CLiC-it 2026](https://clic2026.unipa.it/), the Twelfth Italian Conference on Computational Linguistics, in Palermo."
+  text: "I attend [CLiC-it 2026](https://clic2026.unipa.it/), the Twelfth Italian Conference on Computational Linguistics, in Palermo."
 
 - date_start: 2026-08-31
   date_end: 2026-09-04
   display: "31 Aug – 4 Sep 2026"
-  text: "I'll be attending [FieldLing](https://fieldling.sciencesconf.org/), the International School in Linguistic Fieldwork, in Paris."
+  text: "I attend [FieldLing](https://fieldling.sciencesconf.org/), the International School in Linguistic Fieldwork, in Paris."
 
 - date_start: 2026-08-27
   date_end: 2026-08-28
   display: "27–28 Aug 2026"
-  text: "I'll be attending the [4th UniDive General Meeting](https://unidive.lisn.upsaclay.fr/doku.php?id=meetings:general_meetings:4th_unidive_general_meeting), in Bucharest, Romania."
+  text: "I attend the [4th UniDive General Meeting](https://unidive.lisn.upsaclay.fr/doku.php?id=meetings:general_meetings:4th_unidive_general_meeting) in Bucharest, Romania."
 
 - date_start: 2026-12-31
   date_uncertain: true
   display: "2026"
-  text: "A paper has been accepted at KONVENS 2026. *(title to be added)*"
+  text: "A paper is accepted at KONVENS 2026. *(title to be added)*"
 
 - date_start: 2026-12-31
   date_uncertain: true
   display: "2026"
-  text: "A paper has been accepted at the CLARIN Annual Conference 2026. *(title to be added)*"
+  text: "A paper is accepted at the CLARIN Annual Conference 2026. *(title to be added)*"
 
 - date_start: 2026-12-31
   date_uncertain: true
   display: "2026"
-  text: "I'll be giving a presentation at an ELEXIS workshop. *(title to be added)*"
+  text: "I give a presentation at an ELEXIS workshop. *(title to be added)*"
 
 - date_start: 2023-05-17
   display: "17 May 2023"
-  text: "I've finally defended my PhD Thesis and graduated from University of Trento!"
+  text: "I defend my PhD thesis and graduate from the University of Trento."
 
 - date_start: 2023-03-01
   display: "Mar 2023"
-  text: "I've been to [CxGs+NLP](https://sites.google.com/view/cxgsnlpworkshop), the first international workshop on Construction Grammars and NLP at Georgetown University in Washington D.C."
+  text: "I attend [CxGs+NLP](https://sites.google.com/view/cxgsnlpworkshop), the first international workshop on Construction Grammars and NLP, at Georgetown University in Washington D.C."
 
 - date_start: 2022-09-01
   display: "Sep 2022"
-  text: "I went to [ASPP2022](https://aspp.school/2022-bilbao/schedule.html) — _Advanced Scientific Programming in Python Summer School_ — in Bilbao, Basque Country, Spain."
+  text: "I attend [ASPP2022](https://aspp.school/2022-bilbao/schedule.html), the _Advanced Scientific Programming in Python Summer School_, in Bilbao, Basque Country, Spain."
 
 - date_start: 2022-06-01
   display: "Jun 2022"
-  text: "A new [book](http://www.carocci.it/index.php?option=com_carocci&task=schedalibro&Itemid=72&isbn=9788829013418) is out! This is the result of an amazing collaboration with Malvina Nissim"
+  text: "A new [book](http://www.carocci.it/index.php?option=com_carocci&task=schedalibro&Itemid=72&isbn=9788829013418), written with Malvina Nissim, is out."
 
 - date_start: 2022-03-01
   display: "Mar 2022"
-  text: "Our latest [paper](https://www.frontiersin.org/articles/10.3389/fpsyg.2022.741321/full) is out!"
+  text: "Our latest [paper](https://www.frontiersin.org/articles/10.3389/fpsyg.2022.741321/full) is out."
 
 - date_start: 2021-06-01
   display: "Jun 2021"
-  text: "Volunteering for [NAACL2021](https://2021.naacl.org/)"
+  text: "I volunteer at [NAACL 2021](https://2021.naacl.org/)."
 
 - date_start: 2021-05-18
   date_end: 2021-05-22
   display: "18–22 May 2021"
-  text: "I've been attending the **ST[r]EAM Creator** masterclass series organized by [Festival della Scienza](http://www.festivalscienza.eu)"
+  text: "I attend the **ST[r]EAM Creator** masterclass series organised by [Festival della Scienza](http://www.festivalscienza.eu)."
 
 - date_start: 2021-03-01
   date_end: 2021-04-30
   display: "Mar–Apr 2021"
-  text: "I've been following the amazing course by Elizabeth Traugott on Language Change in a Constructionist perspective. Many thanks to [ABRALIN](https://www.abralin.org/site/en/home-page/) for this amazing opportunity!"
+  text: "I follow Elizabeth Traugott's course on Language Change in a Constructionist perspective, offered by [ABRALIN](https://www.abralin.org/site/en/home-page/)."
 
 - date_start: 2021-03-23
   display: "23 Mar 2021 — Year 3 @ CIMeC"
-  text: "I gave a short online [presentation](/assets/files/Year3thesisproposal.pdf) about the progress of my work."
+  text: "I give a short online [presentation](/assets/files/Year3thesisproposal.pdf) on the progress of my PhD work."
 
 - date_start: 2020-12-01
   date_end: 2021-01-31
   display: "Dec 2020 – Jan 2021"
-  text: "I co-organized the 2021 CIMeC Doctoral Student Day."
+  text: "I co-organise the 2021 CIMeC Doctoral Student Day."
 
 - date_start: 2020-11-16
   date_end: 2020-11-20
   display: "16–20 Nov 2020"
-  text: "EMNLP and CoNLL happened this week! During CoNLL session 5 on Friday 20th I presented our paper [Recurrent babbling: evaluating the acquisition of grammar from limited input data](https://www.aclweb.org/anthology/2020.conll-1.13.pdf)"
+  text: "At CoNLL 2020 (session 5) I present our paper [Recurrent babbling: evaluating the acquisition of grammar from limited input data](https://www.aclweb.org/anthology/2020.conll-1.13.pdf)."
 
 - date_start: 2020-07-03
   display: "3 Jul 2020"
-  text: "Along with Malvina Nissim, I wrote a dissemination [article](https://www.linguisticamente.org/ma-un-computer-mi-capisce-cose-e-a-cosa-serve-la-linguistica-computazionale/) about what is Computational Linguistics (in Italian)."
+  text: "With Malvina Nissim, I write a dissemination [article](https://www.linguisticamente.org/ma-un-computer-mi-capisce-cose-e-a-cosa-serve-la-linguistica-computazionale/) on what Computational Linguistics is (in Italian)."
 
 - date_start: 2020-05-18
   display: "18 May 2020"
-  text: "Along with Alessandro Lenci, I gave a short [presentation](/assets/files/GeCKo_sdm.pdf) during the online [GeCKo workshop](https://sites.google.com/view/gecko2020/home)"
+  text: "With Alessandro Lenci, I give a short [presentation](/assets/files/GeCKo_sdm.pdf) at the online [GeCKo workshop](https://sites.google.com/view/gecko2020/home)."
 
 - date_start: 2020-05-16
   display: "16 May 2020"
-  text: "LREC proceedings are out and so is our [paper](http://www.lrec-conf.org/proceedings/lrec2020/pdf/2020.lrec-1.700.pdf). The [code](https://github.com/ellepannitto/tfe) is also available."
+  text: "Our LREC 2020 [paper](http://www.lrec-conf.org/proceedings/lrec2020/pdf/2020.lrec-1.700.pdf) is out, together with the [code](https://github.com/ellepannitto/tfe)."
 
 - date_start: 2020-04-26
   display: "26 Apr 2020 — Year 2 @ CIMeC"
-  text: "I gave a short online [presentation](/assets/files/Year2thesisproposal.pdf) about the progress of my work."
+  text: "I give a short online [presentation](/assets/files/Year2thesisproposal.pdf) on the progress of my PhD work."
 
 - date_start: 2019-11-20
   date_end: 2019-11-22
   display: "20–22 Nov 2019"
-  text: "I've been to [CONTEXT 2019](http://context19.disi.unitn.it/), in Trento"
+  text: "I attend [CONTEXT 2019](http://context19.disi.unitn.it/) in Trento."
 
 - date_start: 2019-11-14
   display: "14 Nov 2019"
-  text: "I've been awarded the [_AILC Master Thesis Prize_](http://www.ai-lc.it/premi/best-master-thesis-emanuele-pianta/)."
+  text: "I receive the [_AILC Master Thesis Prize_](http://www.ai-lc.it/premi/best-master-thesis-emanuele-pianta/)."
 
 - date_start: 2019-11-13
   date_end: 2019-11-15
   display: "13–15 Nov 2019"
-  text: "I've been to [CLiC-it 2019](http://clic2019.di.uniba.it/), the Sixth Italian Conference on Computational Linguistics, in Bari."
+  text: "I attend [CLiC-it 2019](http://clic2019.di.uniba.it/), the Sixth Italian Conference on Computational Linguistics, in Bari."
 
 - date_start: 2019-10-31
   date_uncertain: true
   display: "End of Year 1 @ CIMeC"
-  text: "I've written a [report](/assets/files/ML_for_NLP_report.pdf) for the _Machine Learning for NLP_ course, a [report](/assets/files/ethics.pdf) for the _Ethics of Research in Neuroscience_ course, and the final year [research report](/assets/files/Year1Report.pdf) + [slides](/assets/files/Year1Report_slides.pdf)."
+  text: "I write a [report](/assets/files/ML_for_NLP_report.pdf) for the _Machine Learning for NLP_ course, a [report](/assets/files/ethics.pdf) for the _Ethics of Research in Neuroscience_ course, and the final [research report](/assets/files/Year1Report.pdf) of my first PhD year ([slides](/assets/files/Year1Report_slides.pdf))."
 
 - date_start: 2019-05-02
   date_end: 2019-05-04
   display: "2–4 May 2019"
-  text: "I've been to [CAOs 2019](https://event.unitn.it/2019/cimec-caos/), in Rovereto"
+  text: "I attend [CAOs 2019](https://event.unitn.it/2019/cimec-caos/) in Rovereto."
 
 - date_start: 2019-02-11
   date_end: 2019-02-12
   display: "11–12 Feb 2019"
-  text: "I've been to [Giornate di Studi Scientifici sul Linguaggio 2019](https://www.sssl.it/giornate-di-studi-2019/), in Rovereto"
+  text: "I attend the [Giornate di Studi Scientifici sul Linguaggio 2019](https://www.sssl.it/giornate-di-studi-2019/) in Rovereto."
 
 - date_start: 2018-12-12
   display: "12 Dec 2018"
-  text: "I presented our paper **MEDEA: Merging Event knowledge and Distributional vEctor Addition** at CLiC-it and it was shortlisted for the Best paper award."
+  text: "I present our paper **MEDEA: Merging Event knowledge and Distributional vEctor Addition** at CLiC-it 2018; it is shortlisted for the Best Paper award."
 
 - date_start: 2018-12-10
   date_end: 2018-12-12
   display: "10–12 Dec 2018"
-  text: "I've been to [CLiC-it 2018](http://clic2018.di.unito.it/en/home-2/), the Fifth Italian Conference on Computational Linguistics, in Torino."
+  text: "I attend [CLiC-it 2018](http://clic2018.di.unito.it/en/home-2/), the Fifth Italian Conference on Computational Linguistics, in Turin."
 
 - date_start: 2018-10-11
   display: "11 Oct 2018"
-  text: "I graduated from master. [[slides]](/assets/files/slides_master.pdf)"
+  text: "I graduate from my master's degree ([slides](/assets/files/slides_master.pdf))."
 
 - date_start: 2018-08-06
   date_end: 2018-08-17
   display: "6–17 Aug 2018"
-  text: "I've been at the 30th edition of [ESSLLI](http://esslli2018.folli.info/) in Sofia."
+  text: "I attend the 30th edition of [ESSLLI](http://esslli2018.folli.info/) in Sofia."
 
 - date_start: 2017-12-12
   display: "12 Dec 2017"
-  text: "Lavinia presented our paper **AHyDA: Automatic Hypernym Detection with feature Augmentation** at CLiC-it and got the Best paper award."
+  text: "Lavinia presents our paper **AHyDA: Automatic Hypernym Detection with feature Augmentation** at CLiC-it 2017; it wins the Best Paper award."
 
 - date_start: 2017-12-11
   date_end: 2017-12-13
   display: "11–13 Dec 2017"
-  text: "I've been to [CLiC-it 2017](http://sag.art.uniroma2.it/clic2017/en/home-2/), the Fourth Italian Conference on Computational Linguistics, in Rome."
+  text: "I attend [CLiC-it 2017](http://sag.art.uniroma2.it/clic2017/en/home-2/), the Fourth Italian Conference on Computational Linguistics, in Rome."
 
 - date_start: 2017-10-19
   date_end: 2017-10-20
   display: "19–20 Oct 2017"
-  text: "I've been at the [Building Categories in Interaction](https://categorization.weebly.com/#) workshop, in Bologna."
+  text: "I attend the [Building Categories in Interaction](https://categorization.weebly.com/#) workshop in Bologna."
 
 - date_start: 2017-06-09
   display: "9 Jun 2017"
-  text: "I've been at the Linking Data, Ontologies and Distributional Models workshop, in Florence."
+  text: "I attend the Linking Data, Ontologies and Distributional Models workshop in Florence."
 
 - date_start: 2017-01-13
   date_end: 2017-01-17
   display: "13–17 Jan 2017"
-  text: "I've been at the [TRIPLE Winter School](https://triplelab.wordpress.com/programma/) in Rome."
+  text: "I attend the [TRIPLE Winter School](https://triplelab.wordpress.com/programma/) in Rome."
 
 - date_start: 2016-12-05
   date_end: 2016-12-06
   display: "5–6 Dec 2016"
-  text: "I've been to [CLiC-it 2016](http://clic-it2016.dieti.unina.it/index.php/en/), the Third Italian Conference on Computational Linguistics, in Naples."
+  text: "I attend [CLiC-it 2016](http://clic-it2016.dieti.unina.it/index.php/en/), the Third Italian Conference on Computational Linguistics, in Naples."
 
 - date_start: 2016-11-24
   date_end: 2016-11-26
   display: "24–26 Nov 2016"
-  text: "I've been to [AISC](http://www.aisc-net.org/home/2016/03/05/aisc-2016-torino/) in Torino."
+  text: "I attend [AISC 2016](http://www.aisc-net.org/home/2016/03/05/aisc-2016-torino/) in Turin."
 
 - date_start: 2014-12-09
   date_end: 2014-12-10
   display: "9–10 Dec 2014"
-  text: "I've been to [CLiC-it](http://clic2014.fileli.unipi.it/en/#), the First Italian Conference on Computational Linguistics, in Pisa."
+  text: "I attend [CLiC-it 2014](http://clic2014.fileli.unipi.it/en/#), the First Italian Conference on Computational Linguistics, in Pisa."
