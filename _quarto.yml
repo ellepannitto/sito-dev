@@ -23,7 +23,7 @@ website:
     title: "Ludovica Pannitto"
     header: "Computational Linguist"
     contents:
-      - text: About
+      - text: Home
         href: index.qmd
       - section: Research
         contents:

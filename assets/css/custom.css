@@ -738,3 +738,8 @@ main section:has(> .resource-item) > :not(.resource-item) { column-span: all; }
 }
 .sidebar-title .name-links a.pill::before { width: 0.5rem; height: 0.5rem; }
 @media (hover: none) { .sidebar-title .name-links { display: grid; } }
+
+/* Home is reached from the name in the sidebar: hide its menu entry
+   (it must stay in the sidebar contents, or Quarto drops the sidebar on the home page) */
+#quarto-sidebar .sidebar-item:has(> .sidebar-item-container a.sidebar-link[href$="index.html"]),
+#quarto-sidebar .sidebar-item:has(> .sidebar-item-container a.sidebar-link[data-original-href$="index.html"]) { display: none; }
