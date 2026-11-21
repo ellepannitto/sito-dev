@@ -1,3 +1,12 @@
+- title: "Fondamenti Teorici e Programmazione"
+  year: 2026
+  description: "Exercise sessions and materials for the course taught with Barbara Leporini and Salvatore Citraro, Bachelor course in Informatica Umanistica, University of Pisa."
+  links:
+    - label: "Repository"
+      url: "https://github.com/ellepannitto/fondamenti-teorici-programmazione"
+    - label: "Website"
+      url: "https://ellepannitto.github.io/fondamenti-teorici-programmazione/index.html"
+
 - title: "Distributional Semantics and Distributional Semantic Models"
   year: 2023
   description: "Tutorial materials from a six-lecture course held within the master's course taught by Francesca Masini."
