@@ -1,21 +1,3 @@
-## Current Position
-
-### Adjunct/Contract Professor
-
-University of Salerno  
-Salerno  
-April 2026 to April 2027
-
-Responsible for "Basic Computer Science" (*Informatica di Base*, 9 CFU), Bachelor course in "Studi Diplomatici, Internazionali e sulla Sicurezza Globale".
-
-### NLP Lab Manager
-
-[Laboratorio Sperimentale, LILEC, University of Bologna](https://site.unibo.it/laboratorio-sperimentale)  
-Bologna  
-June 2023 to June 2026
-
-Managing the Experimental Laboratory at the Department of Modern Languages, Literatures and Cultures; overseeing computational linguistics projects and interdisciplinary research; supervising student interns in annotation, tool development, and scientific communication.
-
 ## Education
 
 ### PhD in Cognitive and Brain Sciences
