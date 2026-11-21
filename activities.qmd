@@ -1,10 +1,10 @@
 ---
-body-classes: style-typed
-title: "Activities"
+body-classes: style-log
+title: "Log"
 ---
 
 {{< include _generated/activities.md >}}
 
 ```{=html}
-<div class="inspired-by" hidden>Inspired by Olivetti typewriters and their two-colour ribbons.</div>
+<div class="inspired-by" hidden>Inspired by the continuous-feed printouts of Olivetti computers.</div>
 ```

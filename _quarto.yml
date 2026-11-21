@@ -35,7 +35,7 @@ website:
             href: talks.qmd
       - text: Teaching
         href: teaching.qmd
-      - text: Activities
+      - text: Log
         href: activities.qmd
       - section: More
         contents:
