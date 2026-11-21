@@ -1,0 +1,9 @@
+I am the NLP Lab Manager at [Laboratorio Sperimentale](https://site.unibo.it/laboratorio-sperimentale), a laboratory at [LILEC, University of Bologna](https://lingue.unibo.it) devoted to experimental, computational, and applied research in linguistics, translation, and cultural studies.
+
+I hold a PhD in Cognitive and Brain Sciences from [CIMeC](https://www.cimec.unitn.it/), [University of Trento](https://www.unitn.it/en), where I worked under the supervision of Aurélie Herbelot.
+
+My research lies at the intersection of linguistics and natural language processing, with a focus on the grammar of spoken language, computational construction grammar, and cognitive linguistics. I am particularly interested in studying language models from a linguistically informed, usage-based perspective.
+
+Alongside research, I am committed to teaching, community work, and science communication.
+
+*Everything in life is a work in progress, this place included.*
