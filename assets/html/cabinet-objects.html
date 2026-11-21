@@ -114,11 +114,18 @@ body.cab-arrow-on #quarto-back-to-top { opacity: 0 !important; pointer-events: n
     setTimeout(function () { o.classList.remove('poke'); }, 1500);
   }
   function layout() {
-    // first time: freeze the flex layout into absolute positions (as fractions of the width)
+    // first time: random order and spacing, without overlaps (positions kept as fractions of the width)
     if (!top.classList.contains('free')) {
-      var tr = top.getBoundingClientRect();
-      objs.forEach(function (o) { o._f = (o.getBoundingClientRect().left - tr.left) / tr.width; });
+      var widths = objs.map(function (o) { return o.getBoundingClientRect().width; });
       top.classList.add('free');
+      var W0 = top.clientWidth, free = W0 - widths.reduce(function (a, b) { return a + b; }, 0);
+      var order = objs.map(function (o, i) { return i; }).sort(function () { return Math.random() - 0.5; });
+      var gaps = order.concat([0]).map(function () { return 0.3 + Math.random(); });
+      var tot = gaps.reduce(function (a, b) { return a + b; }, 0), x = 0;
+      order.forEach(function (i, k) {
+        x += Math.max(0, free) * gaps[k] / tot;
+        objs[i]._f = x / W0; x += widths[i];
+      });
     }
     var W = top.clientWidth;
     objs.forEach(function (o) {
