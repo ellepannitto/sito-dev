@@ -6,10 +6,10 @@ body.style-console .year-plate {
   display: flex; align-items: center; gap: 0.9rem; padding: 0.55rem 0.9rem;
   background: #2b2e47; border-radius: 3px 3px 0 0;
 }
-body.style-console .year-plate::before {
-  content: ""; flex: none; width: 92px; height: 22px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='92' height='22'%3E%3Cg%3E%3Crect x='0' y='0' width='10' height='10' fill='%23e2c565'/%3E%3Crect x='12' y='0' width='10' height='10' fill='%233d4160'/%3E%3Crect x='24' y='0' width='10' height='10' fill='%23e2c565'/%3E%3Crect x='36' y='0' width='10' height='10' fill='%23d9784f'/%3E%3Crect x='48' y='0' width='10' height='10' fill='%233d4160'/%3E%3Crect x='60' y='0' width='10' height='10' fill='%23e2c565'/%3E%3Crect x='72' y='0' width='10' height='10' fill='%233d4160'/%3E%3Crect x='84' y='0' width='8' height='10' fill='%23e2c565'/%3E%3Crect x='0' y='12' width='10' height='10' fill='%233d4160'/%3E%3Crect x='12' y='12' width='10' height='10' fill='%23e2c565'/%3E%3Crect x='24' y='12' width='10' height='10' fill='%233d4160'/%3E%3Crect x='36' y='12' width='10' height='10' fill='%23e2c565'/%3E%3Crect x='48' y='12' width='10' height='10' fill='%23d9784f'/%3E%3Crect x='60' y='12' width='10' height='10' fill='%233d4160'/%3E%3Crect x='72' y='12' width='10' height='10' fill='%23e2c565'/%3E%3Crect x='84' y='12' width='8' height='10' fill='%233d4160'/%3E%3C/g%3E%3C/svg%3E") no-repeat;
-}
+.yp-bits { display: none; }
+body.style-console .yp-bits { display: grid; grid-auto-flow: column; grid-auto-columns: 11px; gap: 3px; flex: none; }
+body.style-console .yp-bits i { display: block; width: 11px; height: 22px; border-radius: 1px; background: #3d4160; }
+body.style-console .yp-bits i.b1 { background: #e2c565; box-shadow: 0 0 6px rgba(255, 210, 58, .55); }
 body.style-console .yp-title { font-family: var(--bs-font-monospace, monospace); font-weight: 700; font-size: 1.35rem; color: #e2c565; letter-spacing: .08em; }
 body.style-console .yp-count { margin-left: auto; font-family: var(--bs-font-monospace, monospace); font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; color: #c9c8cc; }
 body.style-console .year-group {
@@ -29,6 +29,7 @@ body.style-console .idx-year {
 body.style-console .publication-item:hover .idx-year, body.style-console .resource-item:hover .idx-year {
   background: #ffe28a; box-shadow: inset 0 0 0 2px rgba(43, 46, 71, .15), 0 0 10px 3px rgba(255, 210, 58, .8);
 }
+body.style-console .idx-year.idx-same { display: block !important; }
 /* round keys */
 body.style-console .publication-links, body.style-console .resource-links { gap: 0.45rem !important; padding-top: 0.5rem !important; }
 body.style-console .publication-links a, body.style-console .resource-links a,
@@ -121,4 +122,37 @@ body.quarto-dark.style-typed .typed-sheet a { color: #e9e6df; }
 @media (max-width: 600px) {
   body.style-typed .typed-sheet { padding: 1.4rem 1rem; background-image: none; }
   body.style-typed .typed-entry { grid-template-columns: 1fr; }
+}
+
+/* BibTeX panel as a print-out on continuous-feed paper (green bars, tractor holes) */
+body.style-console .publication-bibtex-panel { grid-column: 2; margin: 0.7rem 0 0.2rem !important; border: 0 !important; background: none !important; }
+body.style-console .publication-bibtex-toolbar {
+  display: flex; align-items: center; gap: 0.8rem; margin: 0 !important; padding: 0.4rem 0.7rem !important;
+  background: #2b2e47 !important; border: 0 !important; border-radius: 3px 3px 0 0 !important;
+}
+body.style-console .publication-bibtex-toolbar::before {
+  content: "STAMPA \00B7 BIBTEX"; font-family: var(--bs-font-monospace, monospace); font-size: .68rem; font-weight: 700;
+  letter-spacing: .14em; color: #c9c8cc; margin-right: auto;
+}
+body.style-console .publication-copy-button {
+  order: 2; min-width: 2.7rem; height: 2.1rem; padding: 0 .7rem !important; border-radius: 999px !important;
+  background: #f4f2ee !important; color: #2b2e47 !important; border: 2px solid #9a98a3 !important; box-shadow: 0 2px 0 #9a98a3 !important;
+  font-family: var(--bs-font-monospace, monospace) !important; font-size: .62rem !important; font-weight: 700 !important;
+  text-transform: uppercase; letter-spacing: .08em; filter: none !important;
+}
+body.style-console .publication-copy-button:hover { background: #ffe28a !important; transform: translateY(2px); box-shadow: 0 0 10px rgba(255, 210, 58, .7) !important; }
+body.style-console .publication-copy-status { order: 1; font-family: var(--bs-font-monospace, monospace); font-size: .7rem; color: #e2c565; text-transform: uppercase; letter-spacing: .1em; }
+body.style-console .publication-bibtex-content {
+  margin: 0 !important; border: 0 !important; border-radius: 0 0 3px 3px !important; color: #23262f !important;
+  font-family: var(--bs-font-monospace, monospace) !important; font-size: .78rem !important; line-height: 1.5rem !important;
+  padding: 0.75rem 2.2rem !important; white-space: pre-wrap; overflow-x: auto;
+  background-color: #fbfcf6 !important;
+  background-image:
+    radial-gradient(circle at 0.75rem 0.75rem, #e9e6df 0 0.28rem, transparent 0.3rem),
+    radial-gradient(circle at calc(100% - 0.75rem) 0.75rem, #e9e6df 0 0.28rem, transparent 0.3rem),
+    repeating-linear-gradient(180deg, #dfeedd 0 3rem, transparent 3rem 6rem) !important;
+  background-size: 100% 1.5rem, 100% 1.5rem, calc(100% - 3rem) 100% !important;
+  background-position: 0 0, 0 0, 1.5rem 0.75rem !important;
+  background-repeat: repeat-y, repeat-y, no-repeat !important;
+  box-shadow: inset 1.5rem 0 0 -1.47rem #c9c8cc, inset -1.5rem 0 0 -1.47rem #c9c8cc;
 }

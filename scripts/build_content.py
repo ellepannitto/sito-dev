@@ -52,9 +52,15 @@ def group(plate, count, noun, items_md, by):
     # a block of entries (one year, or one category) with a plate on top; the plate is hidden in
     # the plain index layout and becomes a console display or a cabinet label on the research pages
     label = f'{count} {noun if count == 1 else noun + "s"}'
+    bits = ""
+    if by == "year":
+        # the year in binary, one tile per bit (shown as the console's mosaic display)
+        b = format(int(plate), "b")
+        bits = (f'<span class="yp-bits" title="{plate} = {b}">'
+                + "".join(f'<i class="b{d}"></i>' for d in b) + '</span>')
     return (
         f'::: {{.year-group .group-by-{by}}}\n'
-        f'```{{=html}}\n<div class="year-plate"><span class="yp-title">{html.escape(str(plate))}</span>'
+        f'```{{=html}}\n<div class="year-plate">{bits}<span class="yp-title">{html.escape(str(plate))}</span>'
         f'<span class="yp-count">{label}</span></div>\n```\n\n'
         + "".join(items_md) + ':::\n\n'
     )
