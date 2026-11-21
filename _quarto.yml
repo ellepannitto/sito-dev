@@ -39,8 +39,6 @@ website:
         href: activities.qmd
       - section: More
         contents:
-          - text: Education
-            href: education.qmd
           - text: About Language
             href: language.qmd
           - text: Dissemination

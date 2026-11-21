@@ -72,7 +72,13 @@ def drawers(text):
 def build_prose():
     for src in (ROOT / "content").glob("*.md"):
         write(src.name, linkify(src.read_text()))
-    write("profile_drawers.md", drawers(linkify((ROOT / "content" / "profile.md").read_text())))
+    # About page cabinet: profile sections, plus education as one drawer
+    # (its headings demoted one level) right after "Current Role".
+    profile = linkify((ROOT / "content" / "profile.md").read_text())
+    edu = linkify((ROOT / "content" / "education.md").read_text())
+    edu = re.sub(r"^(#{2,5}) ", lambda m: "#" + m.group(1) + " ", edu, flags=re.M)
+    profile = re.sub(r"(?m)^## Research Interests", lambda m: "## Education\n\n" + edu.strip() + "\n\n" + m.group(0), profile, count=1)
+    write("profile_drawers.md", drawers(profile))
 
 
 def build_resources():
