@@ -63,3 +63,10 @@
   links:
     - label: "Materials"
       url: "https://github.com/ellepannitto/gxg-tutorial"
+
+- title: "Association measures and n-grams"
+  year: 2026
+  description: "Guest seminar in the course \"Seminar of Italian Linguistics II (B)\" held by Prof. Zucchini, Masaryk University, Brno, Czech Republic."
+  links:
+    - label: "Course"
+      url: "https://is.muni.cz/predmet/1421/IJ1B054?lang=en&obdobi=9804"
