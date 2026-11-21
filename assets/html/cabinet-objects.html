@@ -62,7 +62,11 @@
 .cabinet-top { display: flex; align-items: flex-end; gap: 1.2rem; padding: 0 5%; margin-top: 2.5rem; position: relative; z-index: 1; }
 .cabinet-top + .cabinet, .cabinet-top ~ .cabinet { margin-top: 0; }
 .cabinet-top .cabinet-gap { flex: 1; }
-.cabinet-top .obj { display: block; overflow: visible; cursor: pointer; }
+.cabinet-top .obj { display: block; overflow: visible; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.cabinet-top.free { height: 150px; padding: 0; }
+.cabinet-top.free .obj { position: absolute; bottom: 0; transform-origin: 50% 100%; transition: transform .35s cubic-bezier(.3,.8,.4,1.3); }
+.cabinet-top.free .obj.dragging { cursor: grabbing; transition: none; }
+.cabinet-top.free .cabinet-gap { display: none; }
 .obj-vase .wob { transform-origin: 29px 128px; }
 .obj-branch .wob { transform-origin: 43px 136px; }
 .obj-branch .twigs { transform-origin: 43px 84px; }
@@ -94,21 +98,66 @@ body.cab-arrow-on #quarto-back-to-top { opacity: 0 !important; pointer-events: n
 @keyframes cab-bounce { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
 @media (prefers-reduced-motion: reduce) { .cabinet-top *, .cab-arrow svg { animation: none !important; transition: none !important; } }
 @media (max-width: 560px) {
-  .cabinet-top { gap: .5rem; padding: 0 3%; }
+  .cabinet-top { gap: .5rem; padding: 0 3%; } .cabinet-top.free { height: 112px; }
   .obj-vase { height: 96px; width: auto; } .obj-branch { height: 102px; width: auto; }
   .obj-bowl { height: 42px; width: auto; } .obj-lamp { height: 112px; width: auto; }
 }
 </style>
 <script>
 (function () {
-  // touch: a tap "pokes" the object (same effect as hovering); the lamp toggles
-  document.querySelectorAll('.cabinet-top .obj').forEach(function (o) {
-    o.addEventListener('click', function () {
-      if (o.classList.contains('obj-lamp')) { o.classList.toggle('on'); return; }
-      o.classList.remove('poke'); void o.getBoundingClientRect(); o.classList.add('poke');
-      setTimeout(function () { o.classList.remove('poke'); }, 1500);
+  // objects: hover/tap animations, and horizontal dragging along the cabinet top
+  var top = document.querySelector('.cabinet-top');
+  var objs = Array.prototype.slice.call(top.querySelectorAll('.obj'));
+  function poke(o) {
+    if (o.classList.contains('obj-lamp')) { o.classList.toggle('on'); return; }
+    o.classList.remove('poke'); void o.getBoundingClientRect(); o.classList.add('poke');
+    setTimeout(function () { o.classList.remove('poke'); }, 1500);
+  }
+  function layout() {
+    // first time: freeze the flex layout into absolute positions (as fractions of the width)
+    if (!top.classList.contains('free')) {
+      var tr = top.getBoundingClientRect();
+      objs.forEach(function (o) { o._f = (o.getBoundingClientRect().left - tr.left) / tr.width; });
+      top.classList.add('free');
+    }
+    var W = top.clientWidth;
+    objs.forEach(function (o) {
+      var max = W - o.getBoundingClientRect().width;
+      o.style.left = Math.max(0, Math.min(max, o._f * W)) + 'px';
     });
+  }
+  var z = 2;
+  objs.forEach(function (o) {
+    var sx = 0, sl = 0, lastX = 0, moved = false, drag = false;
+    o.addEventListener('pointerdown', function (e) {
+      drag = true; moved = false; sx = lastX = e.clientX; sl = parseFloat(o.style.left) || 0;
+      o.style.zIndex = ++z; o.classList.add('dragging');
+      e.preventDefault();
+    });
+    window.addEventListener('pointermove', function (e) {
+      if (!drag) return;
+      var dx = e.clientX - sx;
+      if (Math.abs(dx) > 4) moved = true;
+      if (!moved) return;
+      var W = top.clientWidth, max = W - o.getBoundingClientRect().width;
+      var x = Math.max(0, Math.min(max, sl + dx));
+      o.style.left = x + 'px'; o._f = x / W;
+      var v = e.clientX - lastX; lastX = e.clientX;
+      o.style.transform = 'rotate(' + Math.max(-9, Math.min(9, v * 1.2)) + 'deg)';
+      e.preventDefault();
+    });
+    function end() {
+      if (!drag) return;
+      drag = false; o.classList.remove('dragging'); o.style.transform = '';
+      if (!moved) poke(o);
+    }
+    window.addEventListener('pointerup', end);
+    window.addEventListener('pointercancel', end);
+    window.addEventListener('blur', end);
   });
+  window.addEventListener('resize', layout);
+  if (document.readyState === 'complete') layout(); else window.addEventListener('load', layout);
+
   // arrow: visible while the bottom of the cabinet is below the viewport
   var arrow = document.querySelector('.cab-arrow');
   function cab() { return document.querySelector('.cabinet'); }
