@@ -6,12 +6,16 @@
 - title: "Kickstarting the Italian Constructicon: from idea to implementation through data structuring"
   year: 2025
   description: "Talk given at the workshop \"Pedagogical Application of Constructicography Workshop 2025\", University of Gothenburg, Sweden."
-  links: []
+  links:
+    - label: "Slides"
+      url: "/assets/files/pac2025_italian_constructicon.pdf"
 
 - title: "Treebanking the KIParla corpus of Spoken Italian: new formats and new perspectives for interoperability"
   year: 2025
   description: "Talk given as part of the Higher Seminar series, Humanistiska fakulteten, University of Gothenburg, Sweden."
-  links: []
+  links:
+    - label: "Slides"
+      url: "/assets/files/gothenburg_2025_kiparla_treebanking.pdf"
 
 - title: "Data annotation for AI-driven data analysis"
   year: 2025
@@ -72,3 +76,24 @@
       url: "/assets/files/masaryk_talk_2026.pdf"
     - label: "Course"
       url: "https://is.muni.cz/predmet/1421/IJ1B054?lang=en&obdobi=9804"
+
+- title: "Towards an Italian Constructicon"
+  year: 2024
+  description: "Talk given with Francesca Masini and the Italian Constructicon team at the 13th International Conference on Construction Grammar (ICCG13), University of Gothenburg, Sweden."
+  links:
+    - label: "Slides"
+      url: "/assets/files/iccg13_2024_italian_constructicon.pdf"
+
+- title: "Il corpus KIParla: nuovi formati e nuove prospettive di interoperabilità"
+  year: 2025
+  description: "Talk given with Silvia Ballarè, Caterina Mauri and Eleonora Zucchini at CLUB Day 2025 (Circolo Linguistico dell'Università di Bologna), Bologna, Italy."
+  links:
+    - label: "Slides"
+      url: "/assets/files/clubday2025_kiparla.pdf"
+
+- title: "DiVerSiTy: verso un pacchetto Python per il campionamento tipologico bias-sensitive"
+  year: 2025
+  description: "Talk given with Filippo Sergio at CLUB Day 2025 (Circolo Linguistico dell'Università di Bologna), Bologna, Italy."
+  links:
+    - label: "Slides"
+      url: "/assets/files/clubday2025_diversity.pdf"
