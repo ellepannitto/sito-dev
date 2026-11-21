@@ -44,7 +44,7 @@ def link_buttons(links, cls):
 def year_cell(year, prev):
     # index layout: the year sits in a narrow left margin, shown only on the first entry of each year
     if year == prev:
-        return '::: {.idx-year .idx-same}\n:::\n'
+        return f'::: {{.idx-year .idx-same}}\n{year}\n:::\n'
     return f'::: {{.idx-year}}\n{year}\n:::\n'
 
 
@@ -85,7 +85,7 @@ def resource_item(item, prev=None):
     desc = linkify(item["description"])
     return (
         '::: {.resource-item}\n' + year_cell(item["year"], prev) + '::: {.resource-row}\n'
-        f'::: {{.resource-entry}}\n**{item["title"]}**. {desc}\n:::\n\n'
+        f'::: {{.resource-entry}}\n**{item["title"]}**[.]{{.t-sep}} {desc}\n:::\n\n'
         f'::: {{.resource-links}}\n{link_buttons(item.get("links"), "resource-link")}\n:::\n'
         ':::\n:::\n\n'
     )

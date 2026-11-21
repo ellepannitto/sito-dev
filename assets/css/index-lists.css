@@ -40,4 +40,5 @@ main section:has(.publication-item), main section:has(.resource-item) { display:
 }
 
 .year-plate { display: none; }
+.idx-year.idx-same { visibility: hidden; }
 .year-group, .year-groups { display: block; }
