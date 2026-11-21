@@ -68,5 +68,7 @@
   year: 2026
   description: "Guest seminar in the course \"Seminar of Italian Linguistics II (B)\" held by Prof. Zucchini, Masaryk University, Brno, Czech Republic."
   links:
+    - label: "Slides"
+      url: "/assets/files/masaryk_talk_2026.pdf"
     - label: "Course"
       url: "https://is.muni.cz/predmet/1421/IJ1B054?lang=en&obdobi=9804"
