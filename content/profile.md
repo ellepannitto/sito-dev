@@ -32,7 +32,7 @@ I serve as reviewer for: ACL-IJCNLP, COLING, EACL, EMNLP, IWCS, LREC-COLING, CMC
 - **KIParla Project**: Data Manager for the [KIParla corpus](https://kiparla.it/), overseeing computational developments and annotation strategies for the first UD treebank of spoken Italian.
 - **Italian Association for Computational Linguistics (AILC)**: Active collaborator in dissemination, public engagement, and development of activities aimed at increasing the visibility of computational linguistics in Italy.
 
-## Skills
+## Toolbox
 
 **Languages:** Italian (native), English (fluent, C2), Italian Sign Language – LIS (fluent), French (B1), German (B1)
 
