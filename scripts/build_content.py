@@ -5,7 +5,6 @@ Names listed in data/people.yml are auto-linked in every generated snippet.
 """
 import datetime
 import html
-import random
 import re
 from pathlib import Path
 
@@ -55,14 +54,14 @@ def group(plate, count, noun, items_md, by):
     label = f'{count} {noun if count == 1 else noun + "s"}'
     bits = ""
     if by == "year":
-        # mosaic display: the top row is the year in binary (lit tile = 1), the row below is
-        # decoration, random but fixed for each year
+        # mosaic display: top row = the year in binary, bottom row = how many entries that year
+        # (in binary, right-aligned); a lit tile is a 1. Each year gets its own pair of colours.
         b = format(int(plate), "b")
-        rnd = random.Random(int(plate))
-        below = [rnd.choice(["t0", "t0", "t1", "t2"]) for _ in b]
-        bits = (f'<span class="yp-bits" title="{plate} = {b}">'
-                + "".join(f'<i class="{"t1" if d == "1" else "t0"}"></i>' for d in b)
-                + "".join(f'<i class="{c}"></i>' for c in below) + '</span>')
+        n = format(count, "b").rjust(len(b), "0")[-len(b):]
+        combo = (2026 - int(plate)) % 6
+        bits = (f'<span class="yp-bits combo-{combo}" title="{plate} = {b} · {count} = {format(count, "b")}">'
+                + "".join(f'<i class="{"a" if d == "1" else "o"}"></i>' for d in b)
+                + "".join(f'<i class="{"b" if d == "1" else "o"}"></i>' for d in n) + '</span>')
     return (
         f'::: {{.year-group .group-by-{by}}}\n'
         f'```{{=html}}\n<div class="year-plate">{bits}<span class="yp-title">{html.escape(str(plate))}</span>'

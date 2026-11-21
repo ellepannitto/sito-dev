@@ -9,9 +9,16 @@ body.style-console .year-plate {
 .yp-bits { display: none; }
 body.style-console .yp-bits { display: grid; grid-template-columns: repeat(11, 10px); grid-auto-rows: 10px; gap: 2px; flex: none; }
 body.style-console .yp-bits i { display: block; width: 10px; height: 10px; background: #3d4160; }
-body.style-console .yp-bits i.t1 { background: #e2c565; }
-body.style-console .yp-bits i.t2 { background: #d9784f; }
-body.style-console .yp-title { font-family: var(--bs-font-monospace, monospace); font-weight: 700; font-size: 1.35rem; color: #e2c565; letter-spacing: .08em; }
+body.style-console .yp-bits i.a { background: var(--a); }
+body.style-console .yp-bits i.b { background: var(--b); }
+/* colour pairs from the cabinet's palette, one per year */
+body.style-console .year-plate:has(.combo-0) { --a: #e2c565; --b: #d9784f; }
+body.style-console .year-plate:has(.combo-1) { --a: #6f9a66; --b: #e7a4a0; }
+body.style-console .year-plate:has(.combo-2) { --a: #e7a4a0; --b: #e2c565; }
+body.style-console .year-plate:has(.combo-3) { --a: #d9784f; --b: #6f9a66; }
+body.style-console .year-plate:has(.combo-4) { --a: #8c9ad8; --b: #e2c565; }
+body.style-console .year-plate:has(.combo-5) { --a: #e2c565; --b: #e7a4a0; }
+body.style-console .yp-title { font-family: var(--bs-font-monospace, monospace); font-weight: 700; font-size: 1.35rem; color: var(--a, #e2c565); letter-spacing: .08em; }
 body.style-console .yp-count { margin-left: auto; font-family: var(--bs-font-monospace, monospace); font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; color: #c9c8cc; }
 body.style-console .year-group {
   margin: 0 0 1.4rem; border: 3px solid #9a98a3; border-radius: 6px; background: #e9e6df; overflow: hidden;
