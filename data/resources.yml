@@ -78,8 +78,8 @@
 
 - title: "KIParla Forest"
   category: "Datasets"
-  year: 2024
-  description: "Universal Dependencies treebank of spoken Italian built on the KIParla corpus."
+  year: 2026
+  description: "Universal Dependencies treebank of spoken Italian built on the KIParla corpus, released in UD v2.19 (November 2026)."
   links:
     - label: "GitHub"
       url: "https://github.com/UniversalDependencies/UD_Italian-KIParlaForest"
