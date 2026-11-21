@@ -1,7 +1,7 @@
 /* ---- Lists as an index: year in a narrow left margin, buttons right after the entry ----
    (publications, teaching, talks, projects and resources) */
 main.content:has(.publication-item, .resource-item) { max-width: 54rem; }
-main section:has(> .publication-item), main section:has(> .resource-item) { display: block !important; column-count: 1 !important; columns: auto !important; }
+main section:has(.publication-item), main section:has(.resource-item) { display: block !important; column-count: 1 !important; columns: auto !important; }
 
 .publication-item, .resource-item {
   display: grid !important; grid-template-columns: 3.4rem minmax(0, 1fr) !important; column-gap: 1rem;
@@ -38,3 +38,6 @@ main section:has(> .publication-item), main section:has(> .resource-item) { disp
   .idx-year { grid-row: auto; }
   .idx-year.idx-same { display: none; }
 }
+
+.year-plate { display: none; }
+.year-group, .year-groups { display: block; }

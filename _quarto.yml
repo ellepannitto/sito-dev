@@ -54,6 +54,7 @@ format:
     css:
       - assets/css/custom.css
       - assets/css/index-lists.css
+      - assets/css/elea.css
     include-in-header: assets/img/favicons/head.html
     include-after-body:
       - assets/js/lamps.html

@@ -48,6 +48,29 @@ def year_cell(year, prev):
     return f'::: {{.idx-year}}\n{year}\n:::\n'
 
 
+def group(plate, count, noun, items_md, by):
+    # a block of entries (one year, or one category) with a plate on top; the plate is hidden in
+    # the plain index layout and becomes a console display or a cabinet label on the research pages
+    label = f'{count} {noun if count == 1 else noun + "s"}'
+    return (
+        f'::: {{.year-group .group-by-{by}}}\n'
+        f'```{{=html}}\n<div class="year-plate"><span class="yp-title">{html.escape(str(plate))}</span>'
+        f'<span class="yp-count">{label}</span></div>\n```\n\n'
+        + "".join(items_md) + ':::\n\n'
+    )
+
+
+def grouped_by_year(items, render, noun):
+    out = []
+    for year in dict.fromkeys(i["year"] for i in items):
+        block, prev = [], None
+        for i in (i for i in items if i["year"] == year):
+            block.append(render(i, prev))
+            prev = i["year"]
+        out.append(group(year, len(block), noun, block, "year"))
+    return '::: {.year-groups}\n' + "".join(out) + ':::\n'
+
+
 def resource_item(item, prev=None):
     desc = linkify(item["description"])
     return (
@@ -93,62 +116,58 @@ def build_resources():
     out = []
     items = by_year_desc(load("resources"))
     for cat in dict.fromkeys(i["category"] for i in items):
-        out.append(f"## {cat}\n\n")
-        prev = None
+        block, prev = [], None
         for i in items:
             if i["category"] == cat:
-                out.append(resource_item(i, prev))
+                block.append(resource_item(i, prev))
                 prev = i["year"]
-    write("resources.md", "".join(out))
+        out.append(group(cat, len(block), "item", block, "category"))
+    write("resources.md", '::: {.year-groups}\n' + "".join(out) + ':::\n')
 
 
-def build_simple_list(name):
-    out, prev = [], None
-    for i in by_year_desc(load(name)):
-        out.append(resource_item(i, prev))
-        prev = i["year"]
-    write(f"{name}.md", "".join(out))
+def build_simple_list(name, noun):
+    write(f"{name}.md", grouped_by_year(by_year_desc(load(name)), resource_item, noun))
 
 
 def build_publications():
-    out, current = [], None
-    for pub in by_year_desc(load("publications")):
-        prev, current = current, pub["year"]
-        authors = linkify(", ".join(pub["authors"]))
-        if pub.get("venue"):
-            where = f'. In *{pub["venue"]}*'
-        elif pub.get("type"):
-            where = f'. *{pub["type"]}*'
-        else:
-            where = ""
-        buttons = [
-            ("pdf", "PDF"), ("code", "Code"), ("slides", "Slides"),
-            ("video", "Video"), ("project", "Supplementary"),
-        ]
-        links = [{"label": lbl, "url": pub[k]} for k, lbl in buttons if pub.get(k)]
-        if pub.get("doi"):
-            links.insert(1 if pub.get("pdf") else 0, {"label": "DOI", "url": f'https://doi.org/{pub["doi"]}'})
-        links_md = link_buttons(links, "publication-link")
-        bib_toggle = bib_panel = ""
-        if pub.get("bibtex"):
-            bib_toggle = (
-                '\n```{=html}\n<details class="publication-bibtex">'
-                '<summary class="publication-link">BibTeX</summary></details>\n```\n'
-            )
-            bib_panel = (
-                '\n```{=html}\n<div class="publication-bibtex-panel">'
-                '<div class="publication-bibtex-toolbar">'
-                '<button type="button" class="publication-copy-button">Copy</button>'
-                '<span class="publication-copy-status" aria-live="polite"></span></div>'
-                f'<pre class="publication-bibtex-content" data-bibtex-url="{html.escape(pub["bibtex"])}">'
-                'Loading BibTeX...</pre></div>\n```\n'
-            )
-        out.append(
-            '::: {.publication-item}\n' + year_cell(pub["year"], prev) + '::: {.publication-row}\n'
-            f'::: {{.publication-entry}}\n{authors}. **{pub["title"]}**{where}.\n:::\n\n'
-            f'::: {{.publication-links}}\n{links_md}\n{bib_toggle}:::\n:::\n{bib_panel}:::\n\n'
+    write("publications.md", grouped_by_year(by_year_desc(load("publications")), publication_item, "publication"))
+
+
+def publication_item(pub, prev=None):
+    authors = linkify(", ".join(pub["authors"]))
+    if pub.get("venue"):
+        where = f'. In *{pub["venue"]}*'
+    elif pub.get("type"):
+        where = f'. *{pub["type"]}*'
+    else:
+        where = ""
+    buttons = [
+        ("pdf", "PDF"), ("code", "Code"), ("slides", "Slides"),
+        ("video", "Video"), ("project", "Supplementary"),
+    ]
+    links = [{"label": lbl, "url": pub[k]} for k, lbl in buttons if pub.get(k)]
+    if pub.get("doi"):
+        links.insert(1 if pub.get("pdf") else 0, {"label": "DOI", "url": f'https://doi.org/{pub["doi"]}'})
+    links_md = link_buttons(links, "publication-link")
+    bib_toggle = bib_panel = ""
+    if pub.get("bibtex"):
+        bib_toggle = (
+            '\n```{=html}\n<details class="publication-bibtex">'
+            '<summary class="publication-link">BibTeX</summary></details>\n```\n'
         )
-    write("publications.md", "".join(out))
+        bib_panel = (
+            '\n```{=html}\n<div class="publication-bibtex-panel">'
+            '<div class="publication-bibtex-toolbar">'
+            '<button type="button" class="publication-copy-button">Copy</button>'
+            '<span class="publication-copy-status" aria-live="polite"></span></div>'
+            f'<pre class="publication-bibtex-content" data-bibtex-url="{html.escape(pub["bibtex"])}">'
+            'Loading BibTeX...</pre></div>\n```\n'
+        )
+    return (
+        '::: {.publication-item}\n' + year_cell(pub["year"], prev) + '::: {.publication-row}\n'
+        f'::: {{.publication-entry}}\n{authors}. **{pub["title"]}**{where}.\n:::\n\n'
+        f'::: {{.publication-links}}\n{links_md}\n{bib_toggle}:::\n:::\n{bib_panel}:::\n\n'
+    )
 
 
 def build_activities():
@@ -159,7 +178,7 @@ def build_activities():
 if __name__ == "__main__":
     build_prose()
     build_resources()
-    build_simple_list("teaching")
-    build_simple_list("talks")
+    build_simple_list("teaching", "course")
+    build_simple_list("talks", "talk")
     build_publications()
     build_activities()

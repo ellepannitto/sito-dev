@@ -1,4 +1,5 @@
 ---
+body-classes: style-console
 title: "Publications"
 include-after-body: assets/js/publications.html
 ---

@@ -1,0 +1,49 @@
+/* ===== Research pages styled after Sottsass' Olivetti ELEA 9003 ===== */
+/* ---- 1. Console (Publications): each year is a control-desk panel with a mosaic display,
+   every entry has a round indicator light, links are round keys ---- */
+body.style-console .year-plate {
+  display: flex; align-items: center; gap: 0.9rem; padding: 0.55rem 0.9rem;
+  background: #2b2e47; border-radius: 3px 3px 0 0;
+}
+body.style-console .year-plate::before {
+  content: ""; flex: none; width: 92px; height: 22px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='92' height='22'%3E%3Cg%3E%3Crect x='0' y='0' width='10' height='10' fill='%23e2c565'/%3E%3Crect x='12' y='0' width='10' height='10' fill='%233d4160'/%3E%3Crect x='24' y='0' width='10' height='10' fill='%23e2c565'/%3E%3Crect x='36' y='0' width='10' height='10' fill='%23d9784f'/%3E%3Crect x='48' y='0' width='10' height='10' fill='%233d4160'/%3E%3Crect x='60' y='0' width='10' height='10' fill='%23e2c565'/%3E%3Crect x='72' y='0' width='10' height='10' fill='%233d4160'/%3E%3Crect x='84' y='0' width='8' height='10' fill='%23e2c565'/%3E%3Crect x='0' y='12' width='10' height='10' fill='%233d4160'/%3E%3Crect x='12' y='12' width='10' height='10' fill='%23e2c565'/%3E%3Crect x='24' y='12' width='10' height='10' fill='%233d4160'/%3E%3Crect x='36' y='12' width='10' height='10' fill='%23e2c565'/%3E%3Crect x='48' y='12' width='10' height='10' fill='%23d9784f'/%3E%3Crect x='60' y='12' width='10' height='10' fill='%233d4160'/%3E%3Crect x='72' y='12' width='10' height='10' fill='%23e2c565'/%3E%3Crect x='84' y='12' width='8' height='10' fill='%233d4160'/%3E%3C/g%3E%3C/svg%3E") no-repeat;
+}
+body.style-console .yp-title { font-family: var(--bs-font-monospace, monospace); font-weight: 700; font-size: 1.35rem; color: #e2c565; letter-spacing: .08em; }
+body.style-console .yp-count { margin-left: auto; font-family: var(--bs-font-monospace, monospace); font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; color: #c9c8cc; }
+body.style-console .year-group {
+  margin: 0 0 1.4rem; border: 3px solid #9a98a3; border-radius: 6px; background: #e9e6df; overflow: hidden;
+}
+body.style-console .year-group .publication-item, body.style-console .year-group .resource-item {
+  grid-template-columns: 1.1rem minmax(0, 1fr) !important; column-gap: 0.8rem;
+  padding: 0.7rem 1rem !important; margin: 0 !important; background: none !important;
+  border-top: 1px solid #d3d0c8 !important;
+}
+body.style-console .year-group .publication-item:first-of-type, body.style-console .year-group .resource-item:first-of-type { border-top: 0 !important; }
+/* the year cell becomes the indicator light */
+body.style-console .idx-year {
+  font-size: 0 !important; width: 12px; height: 12px; border-radius: 50%; margin-top: 0.3rem;
+  background: #f0d98a; box-shadow: inset 0 0 0 2px rgba(43, 46, 71, .25); transition: background .25s, box-shadow .25s;
+}
+body.style-console .publication-item:hover .idx-year, body.style-console .resource-item:hover .idx-year {
+  background: #ffe28a; box-shadow: inset 0 0 0 2px rgba(43, 46, 71, .15), 0 0 10px 3px rgba(255, 210, 58, .8);
+}
+/* round keys */
+body.style-console .publication-links, body.style-console .resource-links { gap: 0.45rem !important; padding-top: 0.5rem !important; }
+body.style-console .publication-links a, body.style-console .resource-links a,
+body.style-console .publication-links a:nth-of-type(n), body.style-console .resource-links a:nth-of-type(n),
+body.style-console .publication-bibtex summary.publication-link {
+  min-width: 2.7rem !important; height: 2.7rem !important; padding: 0 0.55rem !important; border-radius: 999px !important;
+  align-items: center !important; justify-content: center !important;
+  background: #f4f2ee !important; color: #2b2e47 !important; border: 2px solid #9a98a3 !important;
+  box-shadow: 0 2px 0 #9a98a3 !important; font-family: var(--bs-font-monospace, monospace) !important;
+  font-size: 0.62rem !important; font-weight: 700 !important; text-transform: uppercase; letter-spacing: .06em;
+  transition: background .15s, transform .1s, box-shadow .1s; filter: none !important;
+}
+body.style-console .publication-links a::before, body.style-console .resource-links a::before,
+body.style-console .publication-bibtex summary.publication-link::before { display: none !important; }
+body.style-console .publication-links a:hover, body.style-console .resource-links a:hover,
+body.style-console .publication-bibtex summary.publication-link:hover,
+body.style-console .publication-bibtex[open] summary.publication-link {
+  background: #ffe28a !important; color: #2b2e47 !important; transform: translateY(2px); box-shadow: 0 0 0 #9a98a3, 0 0 10px rgba(255, 210, 58, .7) !important;
+}
