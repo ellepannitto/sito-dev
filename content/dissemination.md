@@ -1,5 +1,9 @@
 I am actively involved in dissemination activities, mainly concerning Computational Linguistics (most of the materials are in Italian). Feel free to get in touch with me, for clarifications, suggestions, or just a chat about the world of science dissemination in general.
 
+- Con Malvina Nissim ho scritto il libro divulgativo *Che cos'è la linguistica computazionale* (Carocci, 2022).
+
+- Alla Notte Europea dei Ricercatori 2024 abbiamo proposto al pubblico un'attività sul corpus KIParla.
+
 - Con Caterina Mauri, Eleonora Zucchini, Claudia Borghetti e Gianluca Iacovantuono abbiamo presentato a LingComm 2025 il poster [*Try and guess KIParla! Exploring diversity in spoken Italian*](/assets/posters/try-and-guess-kiparla-lingcomm.jpg), su due giochi da tavolo costruiti con le conversazioni del corpus KIParla: *Guess who's speaking* e *A linguistic road trip over Italy*.
 
 - Il 31 maggio 2021 ho tenuto con Malvina Nissim un [seminario](https://webmagazine.unitn.it/evento/collegiobernardoclesio/94869/ma-un-computer-mi-capisce-cos-e-a-cosa-serve-la-linguistica) presso il Collegio Bernardo Clesio dell'Università di Trento, dal titolo _"Ma un computer mi capisce? Cos'è e a cosa serve la Linguistica Computazionale"_. Grazie a Emma Zanoli per l'invito! :)
