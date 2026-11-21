@@ -122,7 +122,7 @@ body.style-log .typed-sheet {
     radial-gradient(circle at 1rem 0.75rem, #e9e6df 0 0.3rem, transparent 0.32rem),
     radial-gradient(circle at calc(100% - 1rem) 0.75rem, #e9e6df 0 0.3rem, transparent 0.32rem),
     repeating-linear-gradient(180deg, transparent 0 calc(18rem - 1px), #c9c8cc calc(18rem - 1px) 18rem),
-    repeating-linear-gradient(180deg, #dfeedd 0 3rem, transparent 3rem 6rem);
+    repeating-linear-gradient(180deg, #eef4ea 0 3rem, transparent 3rem 6rem);
   background-size: 100% 1.5rem, 100% 1.5rem, calc(100% - 4rem) 100%, calc(100% - 4rem) 100%;
   background-position: 0 0, 0 0, 2rem 0, 2rem 0;
   background-repeat: repeat-y, repeat-y, no-repeat, no-repeat;
