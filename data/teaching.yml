@@ -36,11 +36,15 @@
   links:
     - label: "Repository"
       url: "https://github.com/ellepannitto/informatica-di-base"
+    - label: "Website"
+      url: "https://ellepannitto.github.io/informatica-di-base/programma.html"
 
 - title: "Hands-on Speech Corpus Processing: Standardization, Automation, and GitOps for Reproducibility"
   year: 2026
   description: "Hands-on tutorial on spoken language corpora pre-processing and management, held in Como, focusing on reproducibility, automation, and collaborative workflows, UD-compliant resource creation, GitOps methodologies, and FAIR data principles."
-  links: []
+  links:
+    - label: "Website"
+      url: "https://kiparla.github.io/speech-matters/hands-on/index.html"
 
 - title: "Data Plumbers' Corner"
   year: 2026
