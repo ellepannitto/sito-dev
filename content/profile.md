@@ -1,10 +1,11 @@
 ## Research Interests
 
-- Computational Construction Grammar
-- Cognitive Linguistics
-- Natural Language Processing
-- Language models and linguistic evaluation
-- Science communication and outreach
+- **Spoken language and interaction**: the grammar of spoken Italian and conversational syntax, from co-constructions to interactional phenomena, mostly through the KIParla corpus.
+- **Corpus design and annotation**: Universal Dependencies for spoken data, multimodal and gesture data, annotation tools, and reusable corpus architectures.
+- **Speech technology for conversation**: what automatic speech recognition gets right and wrong on spontaneous talk, and how semi-automatic transcription can support corpus creation.
+- **Computational construction grammar**: modelling and annotating constructions (the Italian Constructicon, NPN patterns) and probing how language models represent them.
+- **Language models through a linguistic lens**: constructionist and usage-based evaluation of what models learn, including grammar acquisition from limited input.
+- **Distributional semantics and usage-based linguistics**: how meaning and grammar emerge from patterns of use, from distributional models of word and sentence meaning (event knowledge, thematic fit, hypernymy, adjective classes) to usage-based accounts of grammar.
 
 ## Supervision
 
