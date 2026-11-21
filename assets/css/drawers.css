@@ -2,13 +2,19 @@
 .cabinet {
   --cab-ink: #2b2e47;
   position: relative;
-  margin: 2.5rem 0 3.5rem;
+  margin: 2.5rem 0 2.2rem;
   padding: 6px;
   background: var(--cab-ink);
   border-radius: 3px;
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: 6px;
 }
+/* the cabinet fills the screen height (min-height set by JS); closed fronts share the space */
+.cabinet > .drawer { flex: 1 1 0; display: flex; flex-direction: column; }
+.cabinet > .drawer > summary { flex: 1 1 auto; }
+.cabinet > .drawer[open] { flex: 0 0 auto; }
+.cabinet::before { flex: none; }
 /* striped top, Memphis style */
 .cabinet::before {
   content: ""; display: block; height: 14px; border-radius: 2px;
@@ -25,7 +31,7 @@
 .drawer > summary {
   list-style: none; cursor: pointer; user-select: none;
   display: flex; align-items: center; justify-content: space-between;
-  padding: 1.05rem 1.3rem; border-radius: 2px;
+  padding: .55rem 1.3rem; border-radius: 2px; min-height: 2.6rem;
   font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: .88rem;
   color: #fffdf6;
   transition: transform .25s ease, box-shadow .25s ease;
