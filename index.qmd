@@ -9,6 +9,8 @@ css: assets/css/drawers.css
 
 {{< include _generated/about.md >}}
 
+{{< include assets/html/cabinet-objects.html >}}
+
 ::: {.cabinet}
 {{< include _generated/profile_drawers.md >}}
 :::
