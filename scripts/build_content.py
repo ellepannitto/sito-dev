@@ -5,6 +5,7 @@ Names listed in data/people.yml are auto-linked in every generated snippet.
 """
 import datetime
 import html
+import re
 from pathlib import Path
 
 import yaml
@@ -54,9 +55,24 @@ def by_year_desc(items):
     return sorted(items, key=lambda i: i["year"], reverse=True)
 
 
+def drawers(text):
+    # Turn each "## Section" of a markdown file into a collapsible drawer.
+    parts = re.split(r"^## +(.+)$", text, flags=re.M)
+    out = [parts[0]]
+    for n, (title, body) in enumerate(zip(parts[1::2], parts[2::2])):
+        out.append(
+            f'<details class="drawer drawer-{n % 5}">\n'
+            f'<summary><span class="drawer-label">{html.escape(title.strip())}</span>'
+            '<span class="drawer-pull" aria-hidden="true"></span></summary>\n\n'
+            f'::: {{.drawer-body}}\n{body.strip()}\n:::\n\n</details>\n\n'
+        )
+    return "".join(out)
+
+
 def build_prose():
     for src in (ROOT / "content").glob("*.md"):
         write(src.name, linkify(src.read_text()))
+    write("profile_drawers.md", drawers(linkify((ROOT / "content" / "profile.md").read_text())))
 
 
 def build_resources():

@@ -2,8 +2,13 @@
 pagetitle: "Ludovica Pannitto"
 title: "Ludovica Pannitto"
 title-block-style: none
+css: assets/css/drawers.css
 ---
 
 <span class="hero"></span>
 
 {{< include _generated/about.md >}}
+
+::: {.cabinet}
+{{< include _generated/profile_drawers.md >}}
+:::

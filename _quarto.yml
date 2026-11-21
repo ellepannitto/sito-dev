@@ -39,8 +39,6 @@ website:
         href: activities.qmd
       - section: More
         contents:
-          - text: Academic Profile
-            href: profile.qmd
           - text: Education
             href: education.qmd
           - text: About Language

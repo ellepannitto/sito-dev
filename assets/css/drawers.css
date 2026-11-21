@@ -1,0 +1,59 @@
+/* Profile "cabinet": drawers inspired by Ettore Sottsass' laminate chests of drawers */
+.cabinet {
+  --cab-ink: #2b2e47;
+  position: relative;
+  margin: 2.5rem 0 3.5rem;
+  padding: 6px;
+  background: var(--cab-ink);
+  border-radius: 3px;
+  display: grid;
+  gap: 6px;
+}
+/* striped top, Memphis style */
+.cabinet::before {
+  content: ""; display: block; height: 14px; border-radius: 2px;
+  background: repeating-linear-gradient(90deg, #fffdf6 0 8px, var(--cab-ink) 8px 16px);
+}
+/* two little feet */
+.cabinet::after {
+  content: ""; position: absolute; left: 7%; right: 7%; bottom: -20px; height: 20px;
+  background: linear-gradient(90deg, var(--cab-ink) 0 22px, transparent 22px calc(100% - 22px), var(--cab-ink) calc(100% - 22px));
+}
+.cabinet > p:empty { display: none; }
+
+.drawer { margin: 0; background: var(--bs-body-bg); border-radius: 2px; }
+.drawer > summary {
+  list-style: none; cursor: pointer; user-select: none;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.05rem 1.3rem; border-radius: 2px;
+  font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: .88rem;
+  color: #fffdf6;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.drawer > summary::-webkit-details-marker { display: none; }
+.drawer-0 > summary { background: #d9784f; }
+.drawer-1 > summary { background: #4b5a9c; }
+.drawer-2 > summary { background: #e2c565; color: var(--cab-ink); }
+.drawer-3 > summary { background: #6f9a66; }
+.drawer-4 > summary { background: #e7a4a0; color: var(--cab-ink); }
+
+/* the pull: a bar with two round ends */
+.drawer-pull {
+  position: relative; width: 46px; height: 8px; border-radius: 4px; flex: none;
+  background: var(--cab-ink); margin-left: 1rem;
+  transition: width .25s ease;
+}
+.drawer-2 .drawer-pull, .drawer-4 .drawer-pull { background: #fffdf6; }
+.drawer-pull::before, .drawer-pull::after {
+  content: ""; position: absolute; top: -3px; width: 14px; height: 14px; border-radius: 50%;
+  background: inherit;
+}
+.drawer-pull::before { left: -4px; } .drawer-pull::after { right: -4px; }
+
+.drawer > summary:hover { transform: translateX(4px); }
+.drawer[open] > summary { transform: translateX(10px); box-shadow: -10px 0 0 rgba(0,0,0,.25); }
+.drawer[open] .drawer-pull { width: 30px; }
+
+.drawer-body { padding: 1.1rem 1.4rem .4rem; }
+.drawer-body h3 { font-size: 1rem; margin-top: .6rem; }
+@media (prefers-reduced-motion: reduce) { .drawer > summary, .drawer-pull { transition: none; } }
