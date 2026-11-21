@@ -1,0 +1,5 @@
+---
+title: "Projects and Resources"
+---
+
+{{< include _generated/resources.md >}}

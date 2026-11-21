@@ -1,0 +1,123 @@
+- title: "Catenae"
+  category: "Software and Projects"
+  year: 2023
+  description: "Code accompanying my PhD work on constructionist approaches to language models."
+  links:
+    - label: "Code"
+      url: "https://github.com/ellepannitto/Catenae"
+
+- title: "DiCCAS"
+  category: "Software and Projects"
+  year: 2026
+  description: "Resource page and persistent record for the DiCCAS project."
+  links:
+    - label: "Record"
+      url: "http://hdl.handle.net/11356/2097"
+    - label: "HTML"
+      url: "https://laboratoriosperimentale.github.io/DiCCAS/data/DiCCAS.html"
+
+- title: "Guidelines for Spoken Language UD Treebanks"
+  category: "Software and Projects"
+  year: 2026
+  description: "Draft guidelines for annotating spoken-language treebanks in Universal Dependencies, produced by the UniDive WG1 T1.5 group. I co-coordinate the project."
+  links:
+    - label: "Website"
+      url: "https://grew.fr/spoken-language-guidelines/workgroups/spoken-data/"
+
+- title: "Sample Dataset"
+  category: "Software and Projects"
+  year: 2025
+  description: "Small library for generating balanced, constraint-driven samples from tabular data."
+  links:
+    - label: "Code"
+      url: "https://github.com/LaboratorioSperimentale/sample-dataset"
+    - label: "PyPI"
+      url: "https://pypi.org/project/sample-dataset/"
+    - label: "DOI"
+      url: "https://doi.org/10.5281/zenodo.17948894"
+
+- title: "NPN Dataset"
+  category: "Software and Projects"
+  year: 2026
+  description: "Dataset for the study of the Italian NPN construction, with inter-annotator agreement."
+  links:
+    - label: "Code"
+      url: "https://github.com/GretaGorzoni00/NPN_dataset"
+    - label: "Zenodo"
+      url: "https://zenodo.org/records/19095867"
+
+- title: "Corpus Annotation Tools"
+  category: "Software and Projects"
+  year: 2026
+  description: "Tools for corpus annotation developed within a separate project."
+  links:
+    - label: "Code"
+      url: "https://github.com/UniDive/corpus-annotation-tools"
+
+- title: "Thematic Fit Estimation"
+  category: "Software and Projects"
+  year: 2020
+  description: "Repository associated with our LREC 2020 work on thematic fit estimation with word embeddings."
+  links:
+    - label: "Code"
+      url: "https://github.com/ellepannitto/tfe/"
+    - label: "Paper"
+      url: "http://www.lrec-conf.org/proceedings/lrec2020/pdf/2020.lrec-1.700.pdf"
+
+- title: "Recurrent Babbling Dataset"
+  category: "Datasets"
+  year: 2020
+  description: "Dataset and supporting material for the CoNLL 2020 paper on grammar acquisition from limited input data."
+  links:
+    - label: "Dataset"
+      url: "https://osf.io/r25at/?view_only=c6c8c2bb8f824cf8a76e7e04fb9f47f8"
+    - label: "Paper"
+      url: "https://www.aclweb.org/anthology/2020.conll-1.13.pdf"
+    - label: "Slides"
+      url: "/assets/files/slides_CoNLL2020.pdf"
+
+- title: "KIParla Forest"
+  category: "Datasets"
+  year: 2024
+  description: "Universal Dependencies treebank of spoken Italian built on the KIParla corpus."
+  links:
+    - label: "GitHub"
+      url: "https://github.com/UniversalDependencies/UD_Italian-KIParlaForest"
+
+- title: "KIParla"
+  category: "Datasets"
+  year: 2019
+  description: "Corpus of spoken Italian developed by the universities of Bologna and Turin; the GitHub organisation collects its data and tools."
+  links:
+    - label: "GitHub"
+      url: "https://github.com/KIParla"
+    - label: "Website"
+      url: "https://kiparla.it/"
+
+- title: "Teaching NLP Workshop Materials"
+  category: "Outreach and Dissemination"
+  year: 2021
+  description: "Supplementary material for the Teaching NLP workshop paper on interactive outreach for Italian students."
+  links:
+    - label: "Supplementary"
+      url: "https://www.aclweb.org/anthology/attachments/2021.teachingnlp-1.7.OptionalSupplementaryMaterial.zip"
+    - label: "Paper"
+      url: "https://www.aclweb.org/anthology/2021.teachingnlp-1.7.pdf"
+
+- title: "AILC Workshop for Schools"
+  category: "Outreach and Dissemination"
+  year: 2021
+  description: "Interactive workshop materials developed with AILC for outreach activities in schools and festivals."
+  links:
+    - label: "Slides"
+      url: "https://bit.ly/ailc-buzzi"
+    - label: "Video"
+      url: "https://www.youtube.com/watch?v=HGTpAXXRkWA"
+
+- title: "Bright-Night Outreach Materials"
+  category: "Outreach and Dissemination"
+  year: 2020
+  description: "Materials for the Bright-Night presentation on computational linguistics outreach."
+  links:
+    - label: "Slides"
+      url: "https://bit.ly/ailc-bright"

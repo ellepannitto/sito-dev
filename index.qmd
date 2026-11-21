@@ -1,0 +1,9 @@
+---
+pagetitle: "Ludovica Pannitto"
+title: "Ludovica Pannitto"
+title-block-style: none
+---
+
+<span class="hero"></span>
+
+{{< include _generated/about.md >}}

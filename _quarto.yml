@@ -1,0 +1,69 @@
+project:
+  type: website
+  output-dir: _site
+  pre-render: .venv/bin/python scripts/build_content.py
+  render:
+    - "*.qmd"
+  resources:
+    - assets/**
+
+website:
+  title: "Ludovica Pannitto"
+  description: "Personal website of Ludovica Pannitto, NLP Lab Manager at the University of Bologna working on computational linguistics, cognitive linguistics, and language models."
+  favicon: assets/img/favicons/favicon-96x96.png
+  back-to-top-navigation: true
+  page-footer:
+    left: "© Ludovica Pannitto"
+    right: "Built with [Quarto](https://quarto.org)"
+  sidebar:
+    style: docked
+    search: false
+    collapse-level: 1
+    logo: assets/img/avatar.jpeg
+    title: "Ludovica Pannitto"
+    header: "Computational Linguist"
+    contents:
+      - text: About
+        href: index.qmd
+      - section: Research
+        contents:
+          - text: Publications
+            href: publications.qmd
+          - text: Projects and Resources
+            href: resources.qmd
+          - text: Talks
+            href: talks.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Activities
+        href: activities.qmd
+      - section: More
+        contents:
+          - text: Academic Profile
+            href: profile.qmd
+          - text: Education
+            href: education.qmd
+          - text: About Language
+            href: language.qmd
+          - text: Dissemination
+            href: dissemination.qmd
+      - text: CV
+        href: cv.qmd
+
+format:
+  html:
+    theme:
+      light: [flatly, assets/css/theme-light.scss]
+      dark: [darkly, assets/css/theme-dark.scss]
+    css: assets/css/custom.css
+    include-in-header: assets/img/favicons/head.html
+    include-after-body:
+      - assets/js/lamps.html
+    toc: false
+    anchor-sections: false
+    page-layout: article
+    grid:
+      body-width: 1000px
+      sidebar-width: 200px
+      margin-width: 150px
+      gutter-width: 1.5rem

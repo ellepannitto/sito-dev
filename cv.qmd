@@ -1,0 +1,17 @@
+---
+title: "CV"
+---
+
+::: {.cv-download}
+You can download my full CV as a PDF.
+
+[<i class="bi bi-file-earmark-pdf"></i> Download CV (PDF)](assets/files/CV_Pannitto.pdf){.cv-download-button download="CV_Pannitto.pdf"}
+:::
+
+```{=html}
+<div class="cv-embed">
+  <object data="assets/files/CV_Pannitto.pdf" type="application/pdf">
+    <p>Your browser does not support embedded PDFs. <a href="assets/files/CV_Pannitto.pdf">Download the CV</a> instead.</p>
+  </object>
+</div>
+```

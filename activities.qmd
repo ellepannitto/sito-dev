@@ -1,0 +1,5 @@
+---
+title: "Activities"
+---
+
+{{< include _generated/activities.md >}}

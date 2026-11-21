@@ -1,0 +1,5 @@
+---
+title: "Talks"
+---
+
+{{< include _generated/talks.md >}}

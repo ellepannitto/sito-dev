@@ -1,0 +1,31 @@
+/*-- scss:defaults --*/
+$red: #d9784f;
+$red-dark: #4b5a9c;
+$ink: #2b2e47;
+
+$body-bg: #f4eee4;
+$body-color: $ink;
+$link-color: $red-dark;
+$primary: $red-dark;
+$navbar-bg: #4b5a9c;
+$navbar-fg: #f4eee4;
+$navbar-hl: $red;
+$border-color: #d3d6e4;
+$font-family-sans-serif: "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+$sidebar-bg: #ebe3d0;
+$sidebar-fg: #2b2e47;
+$sidebar-hl: #d9784f;
+
+/*-- scss:rules --*/
+:root {
+  --sage: #{$red};
+  --sage-dark: #{$red-dark};
+  --o-red: #d9784f; --o-yellow: #e2c565; --o-green: #6f9a66; --o-blue: #4b5a9c; --o-sky: #aab6d3; --o-ink: #2b2e47;
+  --sage-light: #f1dccb;
+  --card-bg: #f3e4d6;
+  --line: #d3d6e4;
+  --muted: #5e584c;
+}
+h1, h2, h3 { color: $ink; }
+blockquote { border-left: 0.3rem solid $red; }

@@ -1,19 +1,11 @@
-# Bundler cache
-.bundle
-vendor
-Gemfile.lock
-
-# Jekyll cache
-.jekyll-cache
-.jekyll-metadata
+# Quarto
 _site
+.quarto
+_generated
+/.luarc.json
 
-# RubyGems
-*.gem
-
-# NPM dependencies
-node_modules
-package-lock.json
+# Python
+.venv
 
 # IDE configurations
 .idea
@@ -22,6 +14,5 @@ package-lock.json
 !.vscode/extensions.json
 !.vscode/tasks.json
 
-# Misc
-_sass/vendors
-assets/js/dist
+/.quarto/
+**/*.quarto_ipynb

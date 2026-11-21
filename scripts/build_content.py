@@ -1,0 +1,129 @@
+"""Pre-render step: turn data/*.yml and content/*.md into markdown snippets
+under _generated/, which the .qmd pages pull in with {{< include >}}.
+
+Names listed in data/people.yml are auto-linked in every generated snippet.
+"""
+import datetime
+import html
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "_generated"
+
+
+def load(name):
+    return yaml.safe_load((ROOT / "data" / f"{name}.yml").read_text()) or []
+
+
+PEOPLE = load("people")
+
+
+def linkify(text):
+    # Two passes so a name nested inside an already-linked longer name is not
+    # linked twice: first swap names for tokens (list order = priority), then
+    # swap tokens for links.
+    for i, p in enumerate(PEOPLE):
+        text = text.replace(p["name"], f"@@PERSON{i}@@")
+    for i, p in enumerate(PEOPLE):
+        text = text.replace(f"@@PERSON{i}@@", f'[{p["name"]}]({p["url"]})' if p.get("url") else p["name"])
+    return text
+
+
+def write(name, text):
+    OUT.mkdir(exist_ok=True)
+    (OUT / name).write_text(text)
+
+
+def link_buttons(links, cls):
+    return " ".join(f'[{l["label"]}]({l["url"]}){{.{cls}}}' for l in links or [])
+
+
+def resource_item(item):
+    desc = linkify(item["description"])
+    return (
+        '::: {.resource-item}\n::: {.resource-row}\n'
+        f'::: {{.resource-entry}}\n**{item["title"]}** ({item["year"]}). {desc}\n:::\n\n'
+        f'::: {{.resource-links}}\n{link_buttons(item.get("links"), "resource-link")}\n:::\n'
+        ':::\n:::\n\n'
+    )
+
+
+def by_year_desc(items):
+    return sorted(items, key=lambda i: i["year"], reverse=True)
+
+
+def build_prose():
+    for src in (ROOT / "content").glob("*.md"):
+        write(src.name, linkify(src.read_text()))
+
+
+def build_resources():
+    out = []
+    items = by_year_desc(load("resources"))
+    for cat in dict.fromkeys(i["category"] for i in items):
+        out.append(f"## {cat}\n\n")
+        out += [resource_item(i) for i in items if i["category"] == cat]
+    write("resources.md", "".join(out))
+
+
+def build_simple_list(name):
+    write(f"{name}.md", "".join(resource_item(i) for i in by_year_desc(load(name))))
+
+
+def build_publications():
+    out, current = [], None
+    for pub in by_year_desc(load("publications")):
+        if pub["year"] != current:
+            current = pub["year"]
+            out.append(f"## {current}\n\n")
+        authors = linkify(", ".join(pub["authors"]))
+        if pub.get("venue"):
+            where = f'. In *{pub["venue"]}*'
+        elif pub.get("type"):
+            where = f'. *{pub["type"]}*'
+        else:
+            where = ""
+        buttons = [
+            ("pdf", "PDF"), ("code", "Code"), ("slides", "Slides"),
+            ("video", "Video"), ("project", "Supplementary"),
+        ]
+        links = [{"label": lbl, "url": pub[k]} for k, lbl in buttons if pub.get(k)]
+        if pub.get("doi"):
+            links.insert(1 if pub.get("pdf") else 0, {"label": "DOI", "url": f'https://doi.org/{pub["doi"]}'})
+        links_md = link_buttons(links, "publication-link")
+        bib_toggle = bib_panel = ""
+        if pub.get("bibtex"):
+            bib_toggle = (
+                '\n```{=html}\n<details class="publication-bibtex">'
+                '<summary class="publication-link">BibTeX</summary></details>\n```\n'
+            )
+            bib_panel = (
+                '\n```{=html}\n<div class="publication-bibtex-panel">'
+                '<div class="publication-bibtex-toolbar">'
+                '<button type="button" class="publication-copy-button">Copy</button>'
+                '<span class="publication-copy-status" aria-live="polite"></span></div>'
+                f'<pre class="publication-bibtex-content" data-bibtex-url="{html.escape(pub["bibtex"])}">'
+                'Loading BibTeX...</pre></div>\n```\n'
+            )
+        out.append(
+            '::: {.publication-item}\n::: {.publication-row}\n'
+            f'::: {{.publication-entry}}\n{authors} ({pub["year"]}). **{pub["title"]}**{where}.\n:::\n\n'
+            f'::: {{.publication-links}}\n{links_md}\n{bib_toggle}:::\n:::\n{bib_panel}:::\n\n'
+        )
+    write("publications.md", "".join(out))
+
+
+def build_activities():
+    items = sorted(load("activities"), key=lambda i: str(i["date_start"]), reverse=True)
+    write("activities.md", "".join(f'**{i["display"]}**: {linkify(i["text"])}\n\n' for i in items))
+
+
+if __name__ == "__main__":
+    build_prose()
+    build_resources()
+    build_simple_list("teaching")
+    build_simple_list("talks")
+    build_publications()
+    build_activities()

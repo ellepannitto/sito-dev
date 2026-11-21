@@ -1,0 +1,29 @@
+/*-- scss:defaults --*/
+$red: #e08a65;
+
+$body-bg: #17192a;
+$body-color: #f2ebd9;
+$link-color: #9fabdb;
+$primary: $red;
+$navbar-bg: #262c58;
+$navbar-fg: #f2ebd9;
+$navbar-hl: $red;
+$border-color: #383c60;
+$font-family-sans-serif: "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+$sidebar-bg: #1d2040;
+$sidebar-fg: #f4eee4;
+$sidebar-hl: #d9784f;
+
+/*-- scss:rules --*/
+:root {
+  --sage: #{$red};
+  --sage-dark: #{$red};
+  --sage-light: #2a2a40;
+  --card-bg: #212339;
+  --line: #383c60;
+  --muted: #b3ab9b;
+  --o-ink: #f4eee4; --o-blue: #9fabdb; --o-green: #86ad7e; --o-red: #e08a65; --o-yellow: #e2c565; --o-sky: #3a4a8c;
+}
+h1, h2, h3 { color: #f8f2e4; }
+blockquote { border-left: 0.3rem solid $red; }
