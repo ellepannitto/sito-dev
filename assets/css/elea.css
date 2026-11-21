@@ -1,4 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@500&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap");
 /* ===== Research pages styled after Sottsass' Olivetti ELEA 9003 ===== */
 /* ---- 1. Console (Publications): each year is a control-desk panel with a mosaic display,
@@ -173,7 +172,7 @@ body.style-frieze main.content:has(.year-groups) { max-width: 76rem; }
 body.style-frieze .year-plate { display: none; }
 body.style-frieze .year-group { display: contents; }
 body.style-frieze .year-groups {
-  display: flex; flex-wrap: wrap; align-items: stretch; gap: 4.2rem 0; padding: 3.2rem 0 1rem;
+  display: flex; flex-wrap: wrap; align-items: stretch; gap: 3.2rem 0; padding: 3.2rem 0 1rem;
   background: #fbf8f1; padding-left: 1rem; padding-right: 1rem;
 }
 body.style-frieze .year-groups::before {
@@ -181,10 +180,9 @@ body.style-frieze .year-groups::before {
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='150' viewBox='0 0 170 150'%3E%3Crect x='2' y='92' width='62' height='5' fill='%23e2c565'/%3E%3Crect x='4' y='97' width='3' height='53' fill='%2323223a'/%3E%3Crect x='59' y='97' width='3' height='53' fill='%2323223a'/%3E%3Crect x='76' y='40' width='92' height='110' fill='%23fbf8f1' stroke='%2323223a' stroke-width='1'/%3E%3Ccircle cx='92' cy='58' r='9' fill='none' stroke='%2323223a'/%3E%3Ccircle cx='114' cy='58' r='9' fill='none' stroke='%2323223a'/%3E%3Crect x='124' y='96' width='44' height='4' fill='%23e2c565'/%3E%3Crect x='150' y='40' width='18' height='56' fill='%2323223a'/%3E%3Crect x='164' y='40' width='4' height='56' fill='%23e2c565'/%3E%3Cpath d='M96 82 q0 -8 6 -8 q6 0 6 8 v18 h22 v8 h-34 z' fill='%236b2e7e'/%3E%3Crect x='111' y='108' width='3' height='26' fill='%23999'/%3E%3Cpath d='M98 148 l14 -12 l14 12 M112 136 v12' stroke='%23999' fill='none'/%3E%3C/svg%3E") no-repeat bottom left;
 }
 body.style-frieze .year-groups .year-group .resource-item {
-  --strip: #c98a3a;
   flex: 1 1 16rem; max-width: 24rem; position: relative; display: block !important;
   margin: 0 !important; padding: 1rem 1rem 1.6rem 3.2rem !important; border: 0 !important;
-  color: #23223a;
+  color: #23223a; --strip: #d9784f;
   background:
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='12'%3E%3Cpath d='M0 0 H40 L32 12 H8 Z' fill='%2323223a'/%3E%3C/svg%3E") no-repeat left 0 bottom 0 / 40px 12px,
     repeating-linear-gradient(90deg, #8d8b98 0 1px, transparent 1px 5px) no-repeat left 40px bottom 0 / calc(100% - 40px) 9px,
@@ -193,8 +191,11 @@ body.style-frieze .year-groups .year-group .resource-item {
     radial-gradient(circle at 70% 70%, rgba(35,34,58,.18) 0 .6px, transparent 1px) 0 0 / 7px 7px,
     linear-gradient(#aeadc0, #aeadc0) no-repeat 0 0 / 100% calc(100% - 12px) !important;
 }
-body.style-frieze .year-groups .resource-item:nth-child(3n+2) { --strip: #2f5e46; }
-body.style-frieze .year-groups .resource-item:nth-child(3n) { --strip: #8a4a32; }
+body.style-frieze .year-groups .resource-item.k-0 { --strip: #d9784f; }
+body.style-frieze .year-groups .resource-item.k-1 { --strip: #4b5a9c; }
+body.style-frieze .year-groups .resource-item.k-2 { --strip: #e2c565; }
+body.style-frieze .year-groups .resource-item.k-3 { --strip: #6f9a66; }
+body.style-frieze .year-groups .resource-item.k-4 { --strip: #e7a4a0; }
 /* the purple duct along the top */
 body.style-frieze .resource-item::after {
   content: ""; position: absolute; left: 0; right: 0; top: -1.7rem; height: 10px; background: #6b2e7e;
@@ -208,16 +209,8 @@ body.style-frieze .resource-row { display: block !important; }
 body.style-frieze .resource-entry { font-size: .86rem !important; line-height: 1.4; }
 body.style-frieze .resource-entry strong { display: block; font-size: .95rem; margin-bottom: .2rem; }
 body.style-frieze .resource-entry a { color: #23223a; }
-/* handwritten label with an arrow under each cabinet */
+body.style-frieze .idx-year { display: none !important; }
 body.style-frieze .t-sep { display: none; }
-body.style-frieze .idx-year {
-  white-space: nowrap; width: auto !important; height: auto !important;
-  position: absolute; left: 3.2rem; bottom: -2.4rem; visibility: visible !important;
-  font-family: "Caveat", cursive !important; font-style: normal !important; font-weight: 500 !important;
-  font-size: 1.15rem !important; color: #55546a !important;
-}
-body.style-frieze .idx-year::before { content: "\2191  "; }
-body.style-frieze .idx-year p { display: inline; margin: 0; }
 body.style-frieze .resource-links { padding-top: .5rem !important; }
 body.style-frieze .resource-links a, body.style-frieze .resource-links a:nth-of-type(n) {
   padding: 0.2rem 0.55rem !important; border-radius: 2px !important;

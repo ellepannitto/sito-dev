@@ -78,7 +78,10 @@ def grouped_by_year(items, render, noun):
             block.append(render(i, prev))
             prev = i["year"]
         out.append(group(year, len(block), noun, block, "year"))
-    return '::: {.year-groups}\n' + "".join(out) + ':::\n'
+    md = '::: {.year-groups}\n' + "".join(out) + ':::\n'
+    # number the entries across all groups (k-0 … k-4), for styles that cycle colours over the whole list
+    parts = md.split('::: {.resource-item}')
+    return parts[0] + "".join(f'::: {{.resource-item .k-{(i) % 5}}}' + part for i, part in enumerate(parts[1:]))
 
 
 def resource_item(item, prev=None):
