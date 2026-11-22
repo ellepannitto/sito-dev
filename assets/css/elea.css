@@ -171,7 +171,7 @@ body.style-frieze .year-groups .year-group .resource-item {
     linear-gradient(90deg, var(--strip) 0 10px, #23223a 10px 34px, transparent 34px) no-repeat 0 0 / 100% calc(100% - 12px),
     radial-gradient(circle at 30% 40%, rgba(255,255,255,.35) 0 .6px, transparent 1px) 0 0 / 5px 5px,
     radial-gradient(circle at 70% 70%, rgba(35,34,58,.18) 0 .6px, transparent 1px) 0 0 / 7px 7px,
-    linear-gradient(#aeadc0, #aeadc0) no-repeat 0 0 / 100% calc(100% - 12px) !important;
+    linear-gradient(#c8c7d4, #c8c7d4) no-repeat 0 0 / 100% calc(100% - 12px) !important;
 }
 body.style-frieze .year-groups .resource-item.k-0 { --strip: #d9784f; }
 body.style-frieze .year-groups .resource-item.k-1 { --strip: #4b5a9c; }
@@ -180,7 +180,11 @@ body.style-frieze .year-groups .resource-item.k-3 { --strip: #6f9a66; }
 body.style-frieze .year-groups .resource-item.k-4 { --strip: #e7a4a0; }
 /* the purple duct along the top */
 body.style-frieze .resource-item::after {
-  content: ""; position: absolute; left: 0; right: 0; top: -1.7rem; height: 10px; background: #6b2e7e;
+  content: ""; position: absolute; left: 0; right: 0; top: -1.7rem; height: 1.7rem; pointer-events: none;
+  /* the cable duct, fed by the dark column rising from the cabinet */
+  background:
+    linear-gradient(#6b2e7e, #6b2e7e) 0 0 / 100% 10px no-repeat,
+    linear-gradient(#23223a, #23223a) 10px 0 / 24px 100% no-repeat;
 }
 /* towers rising above some of the columns */
 body.style-frieze .resource-item:nth-child(4n+1)::before {
