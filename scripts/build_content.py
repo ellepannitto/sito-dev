@@ -226,19 +226,19 @@ def valentine_html():
     s.append('<g class="vk vk-space"><rect x="100" y="172" width="120" height="7" rx="3.5" fill="#2b2e47"/></g></svg>')
     return ('<div class="valentine" role="button" tabindex="0" aria-label="Type the next quote">'
             '<div class="v-paper" aria-live="polite"><div class="v-text"></div></div>' + "".join(s) +
-            '<div class="v-hint">click the typewriter, or a sheet below</div></div>')
+            '<div class="v-hint">click the typewriter, or a sheet</div></div>')
 
 
 def build_language():
     # "Why Language?": quotes typed on sheets coming out of a Valentine typewriter;
     # "Why Linguistics?": papers typed on library index cards
-    out = ['```{=html}\n' + valentine_html() + '\n```\n\n',
-           '### Why Language?\n\n_A repository of quotes or thoughts._\n\n::: {.typed-quotes}\n']
+    out = ['### Why Language?\n\n_A repository of quotes or thoughts._\n\n::: {.why-language}\n',
+           '```{=html}\n<div class="v-desk">' + valentine_html() + '</div>\n```\n\n::: {.typed-quotes}\n']
     for i, q in enumerate(load("quotes")):
         src = f', {q["source"]}' if q.get("source") else ""
         out.append(f'::: {{.quote-sheet .tilt-{i % 4}}}\n\u201c{q["text"]}\u201d\n\n'
                    f'::: {{.quote-by}}\n\u2014 **{q["by"]}**{src}\n:::\n:::\n\n')
-    out.append(':::\n\n### Why Linguistics?\n\n_A repository of papers that inspired me during the years._\n\n'
+    out.append(':::\n:::\n\n### Why Linguistics?\n\n_A repository of papers that inspired me during the years._\n\n'
                '::: {.card-file}\n')
     for i, r in enumerate(load("readings")):
         out.append(f'::: {{.index-card .tilt-{i % 4}}}\n::: {{.card-head}}\n{r["authors"]} ({r["year"]})\n:::\n\n'

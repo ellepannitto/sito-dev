@@ -481,3 +481,12 @@ body.style-valentine .quote-sheet:hover { box-shadow: 4px 6px 0 rgba(43, 46, 71,
 body.style-valentine .quote-sheet.on-roller { box-shadow: 0 0 0 2px #e2c565, 4px 5px 0 rgba(43, 46, 71, .18); }
 @keyframes v-blink { 50% { opacity: 0; } }
 @media (max-width: 400px) { body.style-valentine .valentine, body.style-valentine .v-body { width: 280px; } }
+
+/* Why Language: the machine on the left (it stays in view), the sheets on the right */
+body.style-valentine .why-language { display: grid; grid-template-columns: minmax(20rem, 1fr) minmax(0, 1.25fr); gap: 1.6rem; align-items: start; }
+body.style-valentine .v-desk { position: sticky; top: 1.2rem; padding-top: 0.4rem; }
+body.style-valentine .why-language .typed-quotes { columns: 1; padding-top: 0.6rem; }
+@media (max-width: 900px) {
+  body.style-valentine .why-language { grid-template-columns: 1fr; }
+  body.style-valentine .v-desk { position: static; }
+}
