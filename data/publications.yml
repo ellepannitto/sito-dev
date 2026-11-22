@@ -134,8 +134,8 @@
     - "Jakob Lenardič"
   venue: "CLARIN Annual Conference 2026"
   pdf: "/assets/papers/clarin_resource_family.pdf"
-  pdf_source: "https://inria.hal.science/hal-05805585v1/document"
-  url: "https://inria.hal.science/hal-05805585v1"
+  pdf_source: "https://zenodo.org/records/22916661/files/CLARIN2026_ConferenceProceedings.pdf?download=1"  # whole volume: keep only the paper's pages
+  url: "https://zenodo.org/records/22916661"
   bibtex: "/assets/bib/clarin_resource_family.bib"
 
 - title: "Survey of Tools for Manual Linguistic Annotation: Supporting Diversity through Interactive Exploration"
