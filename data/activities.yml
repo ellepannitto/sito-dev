@@ -3,6 +3,14 @@
 # even though `date_start` needs a full date. Entries with the same date_start keep
 # the order they have in this file.
 
+- date_start: 2027-02-01
+  display: "AY 2026/27"
+  text: "One more classroom: in the second semester I am Adjunct Professor at the Università Cattolica del Sacro Cuore, teaching *Python for Linguistics*. Linguists, meet your new favourite snake."
+
+- date_start: 2027-01-20
+  display: "20 Jan 2027"
+  text: "Invited talk (via Zoom) at the German Linguistics Colloquium of the University of Münster, on the syntactic annotation of spoken language data: the linguistic, non-technical challenges of annotating spontaneous multi-party dialogue, for an audience of interactional linguists. Two perspectives, one conversation."
+
 - date_start: 2026-11-15
   display: "15 Nov 2026"
   text: "*KIParla Forest* is out in Universal Dependencies v2.19: spoken Italian finally gets its own UD treebank. The forest is officially open to explore!"
