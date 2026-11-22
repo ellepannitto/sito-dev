@@ -47,11 +47,15 @@
 
 - date_start: 2026-08-27
   display: "27 Aug 2026"
-  text: "At the [4th UniDive General Meeting](https://unidive.lisn.upsaclay.fr/doku.php?id=meetings:general_meetings:4th_unidive_general_meeting) in Bucharest I present *Coconstructions in spoken Universal Dependencies*, among the Action's major achievements: what happens to syntax when two speakers build one sentence together."
+  text: "At the [4th UniDive General Meeting](https://unidive.lisn.upsaclay.fr/doku.php?id=meetings:general_meetings:4th_unidive_general_meeting) in Bucharest I present *Coconstructions in Spoken Data: UD Annotation Guidelines and First Results* ([slides](/assets/files/unidive_bucharest_2026_coconstructions.pdf)), among the Action's major achievements: what happens to syntax when two speakers build one sentence together."
 
 - date_start: 2026-06-30
   display: "2026"
   text: "A guest lecture on Distributional Semantics in Eleonora Zucchini's course at Masaryk University, Brno: you shall know a word by the company it keeps, even in Czechia."
+
+- date_start: 2026-06-24
+  display: "24 Jun 2026"
+  text: "Coffee break with CLARIN: at the online [CLARIN Café](https://www.clarin.eu/event/2026/clarin-cafe-johd-special-collection-language-data-reuse) on the JOHD Special Collection on language data reuse, Caterina Mauri and I tell how KIParla was built to be reused, *by design* ([slides](/assets/files/clarin_cafe_2026_kiparla.pdf))."
 
 - date_start: 2026-06-17
   display: "17 Jun 2026"
