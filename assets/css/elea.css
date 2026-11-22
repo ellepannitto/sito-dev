@@ -340,26 +340,35 @@ body.style-valentine .book-link {
   font-family: var(--bs-font-monospace, monospace); font-size: 0.6rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
 }
 body.style-valentine .book-link:hover { background: #ffe28a; transform: translate(2px, 2px); box-shadow: none; }
-/* library index cards, typed on the same machine: red heading rule, blue lines, the punched hole */
-body.style-valentine .card-file { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.3rem 1.4rem; padding: 0.4rem; }
-body.style-valentine .index-card {
-  position: relative; min-height: 9.6rem; box-sizing: border-box; padding: 0.55rem 1rem 1.7rem; color: #23262f;
-  font-family: var(--bs-font-monospace, monospace); font-size: 0.72rem; line-height: 1.2rem;
-  border: 1px solid #d3d0c8; box-shadow: 3px 4px 0 rgba(43, 46, 71, .12);
-  background:
-    radial-gradient(circle at 50% calc(100% - 0.65rem), #ebe7dc 0 0.32rem, #c9c6bc 0.32rem 0.36rem, transparent 0.37rem),
-    linear-gradient(#e7a4a0, #e7a4a0) 0 1.75rem / 100% 1.5px no-repeat,
-    #fffdf6;
+/* a low bookcase: coloured top board, slanted coloured partitions between the compartments, laminate plinth, feet */
+body.style-valentine .bookcase {
+  position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  margin: 1rem 0.2rem 2.6rem; background: #fffdf6; color: #23262f;
+  border: 2.5px solid #2b2e47; border-top: 12px solid #2b2e47; box-shadow: inset 0 3px 0 #e2c565;
 }
-body.style-valentine .index-card.tilt-0 { transform: rotate(-0.7deg); }
-body.style-valentine .index-card.tilt-1 { transform: rotate(0.6deg); }
-body.style-valentine .index-card.tilt-2 { transform: rotate(-0.3deg); }
-body.style-valentine .index-card.tilt-3 { transform: rotate(0.9deg); }
-body.style-valentine .index-card p { margin: 0; }
-body.style-valentine .index-card strong { font-weight: 700; }
-body.style-valentine .card-head { color: #b8352a; font-weight: 700; height: 1.3rem; margin-bottom: 0.15rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-body.style-valentine .index-card .book-link { margin-top: 0.3rem; }
-body.quarto-dark.style-valentine .quote-sheet, body.quarto-dark.style-valentine .index-card { filter: brightness(.9); }
+body.style-valentine .bookcase::after { /* laminate plinth */
+  content: ""; position: absolute; left: -2.5px; right: -2.5px; top: 100%; height: 30px;
+  background:
+    radial-gradient(circle at 20% 30%, #2b2e47 0 1.3px, transparent 1.8px) 0 0 / 13px 10px,
+    radial-gradient(ellipse 3px 1.1px at 45% 70%, #2b2e47 0 100%, transparent 100%) 0 0 / 16px 9px,
+    #fffdf6;
+  background-clip: border-box; border: 2.5px solid #2b2e47; border-top: 0; height: 18px;
+}
+body.style-valentine .shelf-cell {
+  --c: #d9784f; position: relative; padding: 0.9rem 1.1rem 0.9rem 1.4rem; font-size: 0.8rem; line-height: 1.35;
+  border-bottom: 8px solid var(--c);
+}
+body.style-valentine .shelf-cell.sc-1 { --c: #4b5a9c; }
+body.style-valentine .shelf-cell.sc-2 { --c: #6f9a66; }
+body.style-valentine .shelf-cell.sc-3 { --c: #e7a4a0; }
+body.style-valentine .shelf-cell + .shelf-cell::before { /* slanted partition */
+  content: ""; position: absolute; left: -5px; top: 0; bottom: -8px; width: 10px; background: #2b2e47; transform: skewX(-9deg);
+}
+body.style-valentine .shelf-cell p { margin: 0 0 0.35rem; }
+body.style-valentine .book-year { font-family: var(--bs-font-monospace, monospace); font-weight: 700; font-size: 0.72rem; color: var(--c); letter-spacing: .08em; }
+body.style-valentine .book-year p { margin: 0 0 0.2rem; }
+@media (max-width: 640px) { body.style-valentine .shelf-cell + .shelf-cell::before { display: none; } }
+body.quarto-dark.style-valentine .quote-sheet, body.quarto-dark.style-valentine .bookcase { filter: brightness(.9); }
 
 /* ---- 6. Dissemination: a board of small Olivetti posters ---- */
 body.style-posters main.content { max-width: 64rem; }

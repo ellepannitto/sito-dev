@@ -232,7 +232,7 @@ def valentine_html():
 
 def build_language():
     # "Why Language?": quotes typed on sheets coming out of a Valentine typewriter;
-    # "Why Linguistics?": papers typed on library index cards
+    # "Why Linguistics?": a low bookcase with slanted coloured partitions (after Memphis furniture)
     out = ['### Why Language?\n\n_A repository of quotes or thoughts._\n\n::: {.why-language}\n',
            '```{=html}\n<div class="v-desk">' + valentine_html() + '</div>\n```\n\n::: {.typed-quotes}\n']
     for i, q in enumerate(load("quotes")):
@@ -240,10 +240,10 @@ def build_language():
         out.append(f'::: {{.quote-sheet .tilt-{i % 4}}}\n\u201c{q["text"]}\u201d\n\n'
                    f'::: {{.quote-by}}\n\u2014 **{q["by"]}**{src}\n:::\n:::\n\n')
     out.append(':::\n:::\n\n### Why Linguistics?\n\n_A repository of papers that inspired me during the years._\n\n'
-               '::: {.card-file}\n')
+               '::: {.bookcase}\n')
     for i, r in enumerate(load("readings")):
-        out.append(f'::: {{.index-card .tilt-{i % 4}}}\n::: {{.card-head}}\n{r["authors"]} ({r["year"]})\n:::\n\n'
-                   f'**{r["title"]}**\n\n*{r["venue"]}*\n\n'
+        out.append(f'::: {{.shelf-cell .sc-{i % 4}}}\n::: {{.book-year}}\n{r["year"]}\n:::\n\n'
+                   f'**{r["title"]}**\n\n{r["authors"]} *{r["venue"]}*\n\n'
                    f'{link_buttons(r.get("links"), "book-link")}\n:::\n\n')
     out.append(':::\n')
     write("language.md", "".join(out))
