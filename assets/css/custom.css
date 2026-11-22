@@ -795,6 +795,9 @@ main section:has(> .resource-item) > :not(.resource-item) { column-span: all; }
    (it must stay in the sidebar contents, or Quarto drops the sidebar on the home page) */
 #quarto-sidebar .sidebar-item:has(> .sidebar-item-container a.sidebar-link[href$="index.html"]),
 #quarto-sidebar .sidebar-item:has(> .sidebar-item-container a.sidebar-link[data-original-href$="index.html"]) { display: none; }
+/* same for the CV: it is reached from the CV key under the name */
+#quarto-sidebar .sidebar-menu-container .sidebar-item:has(> .sidebar-item-container a.sidebar-link[href$="cv.html"]),
+#quarto-sidebar .sidebar-menu-container .sidebar-item:has(> .sidebar-item-container a.sidebar-link[data-original-href$="cv.html"]) { display: none; }
 
 /* ---- Footer: one printed strip under a band of the palette colours, like an Olivetti nameplate ---- */
 footer.footer {
