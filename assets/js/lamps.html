@@ -185,7 +185,12 @@ document.addEventListener('DOMContentLoaded', function () {
     if (l[1].indexOf('http') === 0) { x.target = '_blank'; x.rel = 'noopener'; }
     box.appendChild(x);
   });
+  // name, then the role right underneath, then the keys, then the day/night switch
+  var role = document.querySelector('#quarto-sidebar .sidebar-header-item');
+  var anchor = a;
+  if (role) { a.insertAdjacentElement('afterend', role); anchor = role; }
+  anchor.insertAdjacentElement('afterend', box);
   var tools = title.querySelector('.sidebar-tools-main');
-  (tools || a).insertAdjacentElement('afterend', box);
+  if (tools) box.insertAdjacentElement('afterend', tools);
 })();
 </script>
