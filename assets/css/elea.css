@@ -393,3 +393,96 @@ body.style-valentine .carlton-base { /* plinth in a Bacterio-like laminate */
 }
 body.quarto-dark.style-valentine .carlton::before, body.quarto-dark.style-valentine .carlton-top::before { filter: brightness(1.4); }
 body.quarto-dark.style-valentine .quote-sheet, body.quarto-dark.style-valentine .carlton-cell, body.quarto-dark.style-valentine .carlton-base { filter: brightness(.9); }
+
+/* ---- 6. Dissemination: a board of small Olivetti posters ---- */
+body.style-posters main.content { max-width: 64rem; }
+body.style-posters main.content > p:first-of-type, body.style-posters #quarto-document-content > p:first-of-type { max-width: 40rem; }
+body.style-posters .poster-board {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr)); grid-auto-flow: dense;
+  gap: 1.6rem 1.3rem; margin: 1.4rem 0 1rem; padding: 0.4rem;
+}
+body.style-posters .poster {
+  --bg: #e2c565; --a: #d9784f; --b: #2b2e47; --ink: #2b2e47;
+  display: flex; flex-direction: column; background: #fffdf6; color: #23262f;
+  border: 1.5px solid #2b2e47; box-shadow: 4px 4px 0 rgba(43, 46, 71, .18); position: relative;
+}
+body.style-posters .poster:nth-child(3n+1) { transform: rotate(-0.8deg); }
+body.style-posters .poster:nth-child(3n+2) { transform: rotate(0.6deg); }
+body.style-posters .poster:nth-child(4n) { transform: rotate(-0.3deg); }
+body.style-posters .poster::before { /* a strip of tape */
+  content: ""; position: absolute; top: -9px; left: calc(50% - 26px); width: 52px; height: 16px;
+  background: rgba(233, 230, 223, .85); border: 1px solid rgba(43, 46, 71, .12); transform: rotate(-3deg); z-index: 2;
+}
+body.style-posters .poster-big { grid-column: 1 / -1; }
+body.style-posters .poster-big ul { columns: 2 18rem; column-gap: 1.4rem; }
+body.style-posters .poster-big li { break-inside: avoid; }
+@media (max-width: 640px) { body.style-posters .poster-big { grid-column: auto; grid-row: auto; } }
+body.style-posters .poster-art {
+  position: relative; height: 7.5rem; overflow: hidden; background-color: var(--bg); border-bottom: 1.5px solid #2b2e47;
+}
+body.style-posters .poster-big .poster-art { height: 10rem; }
+body.style-posters .poster-year {
+  position: absolute; left: 0.7rem; bottom: 0.35rem; z-index: 1; color: var(--ink);
+  font-family: "Archivo", sans-serif; font-weight: 800; font-size: 2.5rem; line-height: 1; letter-spacing: -0.02em;
+}
+body.style-posters .poster-big .poster-year { font-size: 3.6rem; }
+body.style-posters .poster-year p { margin: 0; }
+/* six geometric pictures, all from the cabinet's palette */
+body.style-posters .pv-0 .poster-art { background:
+  radial-gradient(circle at 74% 42%, var(--a) 0 2.4rem, transparent 2.45rem),
+  linear-gradient(var(--b), var(--b)) 100% 0 / 1.2rem 100% no-repeat, var(--bg); }
+body.style-posters .pv-1 { --bg: #4b5a9c; --a: #e2c565; --ink: #fffdf6; }
+body.style-posters .pv-1 .poster-art { background:
+  radial-gradient(circle at 78% 100%, var(--a) 0 3.2rem, transparent 3.25rem),
+  repeating-linear-gradient(90deg, transparent 0 14px, rgba(255, 253, 246, .25) 14px 18px) 0 0 / 55% 100% no-repeat, var(--bg); }
+body.style-posters .pv-2 { --bg: #6f9a66; --a: #e7a4a0; --b: #2b2e47; --ink: #fffdf6; }
+body.style-posters .pv-2 .poster-art { background:
+  conic-gradient(from 225deg at 88% 50%, var(--b) 0 90deg, transparent 90deg) 0 0 / 100% 100% no-repeat,
+  radial-gradient(circle at 62% 38%, var(--a) 0 1.9rem, transparent 1.95rem), var(--bg); }
+body.style-posters .pv-3 { --bg: #d9784f; --a: #fffdf6; --ink: #2b2e47; }
+body.style-posters .pv-3 .poster-art { background:
+  repeating-radial-gradient(circle at 100% 0, var(--a) 0 6px, transparent 6px 16px), var(--bg); }
+body.style-posters .pv-4 { --bg: #e7a4a0; --a: #4b5a9c; --ink: #2b2e47; }
+body.style-posters .pv-4 .poster-art { background:
+  linear-gradient(90deg, transparent 0 55%, var(--bg) 55%) 0 0 / 100% 100%,
+  conic-gradient(var(--a) 0 25%, transparent 0 50%, var(--a) 0 75%, transparent 0) 100% 0 / 1.4rem 1.4rem, var(--bg); }
+body.style-posters .pv-4 .poster-art { background:
+  conic-gradient(var(--a) 0 25%, transparent 0 50%, var(--a) 0 75%, transparent 0) right 0 top 0 / 1.4rem 1.4rem,
+  var(--bg); -webkit-mask: none; }
+body.style-posters .pv-4 .poster-art::after { content: ""; position: absolute; inset: 0 45% 0 0; background: var(--bg); }
+body.style-posters .pv-5 { --bg: #2b2e47; --a: #e2c565; --ink: #fffdf6; }
+body.style-posters .pv-5 .poster-art { background:
+  repeating-linear-gradient(-45deg, var(--a) 0 8px, transparent 8px 22px) 100% 0 / 45% 100% no-repeat,
+  radial-gradient(circle at 58% 30%, #d9784f 0 1rem, transparent 1.05rem), var(--bg); }
+body.style-posters .poster-body { padding: 0.7rem 0.85rem 0.8rem; font-size: 0.8rem; line-height: 1.4; }
+body.style-posters .poster-body p { margin: 0 0 0.5rem; }
+body.style-posters .poster-title {
+  font-family: "Archivo", sans-serif; font-weight: 800; font-size: 0.95rem; line-height: 1.2; text-transform: lowercase;
+  letter-spacing: 0.02em; margin-bottom: 0.4rem;
+}
+body.style-posters .poster-body ul { padding-left: 0; list-style: none; margin: 0 0 0.6rem; }
+body.style-posters .poster-body li { padding: 0.35rem 0 0.35rem; border-top: 1px dashed #c9c8cc; font-size: 0.76rem; }
+body.style-posters .poster-body li strong { font-family: var(--bs-font-monospace, monospace); color: #d9784f; }
+body.style-posters .poster-body a { color: #2b3a8f; }
+body.style-posters .poster-link {
+  display: inline-block; margin: 0.15rem 0.35rem 0 0; padding: 0.14rem 0.45rem; border: 1.5px solid #2b2e47; border-radius: 2px;
+  background: #fffdf6; color: #2b2e47 !important; box-shadow: 2px 2px 0 #2b2e47; text-decoration: none;
+  font-family: var(--bs-font-monospace, monospace); font-size: 0.6rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+}
+body.style-posters .poster-link:hover { background: #ffe28a; transform: translate(2px, 2px); box-shadow: none; }
+/* the letters to the class, as envelopes */
+body.style-posters .envelopes { display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 0.2rem 0 0.5rem; }
+body.style-posters .envelope {
+  position: relative; display: flex; align-items: flex-end; width: 4.6rem; height: 3.1rem; padding: 0 0 0.3rem 0.35rem;
+  background: #fffdf6; border: 1.5px solid #2b2e47; text-decoration: none; color: #2b2e47 !important; overflow: hidden;
+  box-shadow: 2px 2px 0 #2b2e47; transition: transform .1s;
+}
+body.style-posters .envelope::before { /* the flap */
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 60%;
+  background: linear-gradient(to bottom right, transparent calc(50% - 1px), #2b2e47 calc(50% - 1px) calc(50% + .5px), transparent calc(50% + .5px)) left / 50% 100% no-repeat,
+              linear-gradient(to bottom left, transparent calc(50% - 1px), #2b2e47 calc(50% - 1px) calc(50% + .5px), transparent calc(50% + .5px)) right / 50% 100% no-repeat;
+}
+body.style-posters .env-stamp { position: absolute; top: 4px; right: 4px; width: 12px; height: 14px; background: #d9784f; outline: 2px dotted #fffdf6; outline-offset: -2px; }
+body.style-posters .env-label { position: relative; font-family: var(--bs-font-monospace, monospace); font-size: 0.55rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+body.style-posters .envelope:hover { transform: translate(2px, 2px); box-shadow: none; background: #ffe28a; }
+body.quarto-dark.style-posters .poster { filter: brightness(.92); }

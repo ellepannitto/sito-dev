@@ -1,5 +1,10 @@
 ---
+body-classes: style-posters no-lamp
 title: "Dissemination"
 ---
 
 {{< include _generated/dissemination.md >}}
+
+```{=html}
+<div class="inspired-by" hidden>Inspired by the Olivetti posters of the 1950s and 60s, by Giovanni Pintori and Ettore Sottsass, and by the <em>Lettera 22</em>.</div>
+```

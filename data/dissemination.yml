@@ -1,0 +1,75 @@
+# Dissemination page: each entry is a small Olivetti-style poster on a board.
+# year: the big number on the poster; title: the headline; text: markdown (Italian);
+# links: keys under the text; letters: envelopes (Penne Amiche); steps: a list, for the big AILC poster;
+# big: true makes the poster twice as large.
+- year: "2025"
+  title: "Try and guess KIParla!"
+  text: "Con Caterina Mauri, Eleonora Zucchini, Claudia Borghetti e Gianluca Iacovantuono abbiamo presentato a LingComm 2025 un poster su due giochi da tavolo costruiti con le conversazioni del corpus KIParla: *Guess who's speaking* e *A linguistic road trip over Italy*."
+  links:
+    - label: "Poster"
+      url: "/assets/posters/try-and-guess-kiparla-lingcomm.jpg"
+
+- year: "2024"
+  title: "Notte Europea dei Ricercatori"
+  text: "Alla Notte Europea dei Ricercatori 2024 abbiamo proposto al pubblico un'attività sul corpus KIParla."
+
+- year: "2022"
+  title: "Che cos'è la linguistica computazionale"
+  text: "Con Malvina Nissim ho scritto il libro divulgativo *Che cos'è la linguistica computazionale* (Carocci, 2022)."
+  links:
+    - label: "Carocci"
+      url: "https://www.carocci.it/prodotto/che-cose-la-linguistica-computazionale"
+
+- year: "2021"
+  title: "È Dante o non è Dante: questo è il problema"
+  text: "In collaborazione con [AILC](http://www.ai-lc.it/) e [AIUCD](http://www.aiucd.it/), sotto la supervisione di Malvina Nissim e Rachele Sprugnoli, abbiamo progettato un laboratorio didattico di linguistica computazionale e digital humanities, proposto al [Festival della Scienza 2021](http://festival2021.festivalscienza.it/site/home.html). Hanno partecipato alla progettazione e alla realizzazione: Alessio Miaschi e Irene Sucameli."
+  links:
+    - label: "Programma"
+      url: "http://festival2021.festivalscienza.it/contents/instance2/static/programma_21_def.pdf"
+
+- year: "2021"
+  title: "Ma un computer mi capisce?"
+  text: "Il 31 maggio 2021 ho tenuto con Malvina Nissim un seminario presso il Collegio Bernardo Clesio dell'Università di Trento: *Cos'è e a cosa serve la Linguistica Computazionale*. Grazie a Emma Zanoli per l'invito! :)"
+  links:
+    - label: "Seminario"
+      url: "https://webmagazine.unitn.it/evento/collegiobernardoclesio/94869/ma-un-computer-mi-capisce-cos-e-a-cosa-serve-la-linguistica"
+
+- year: "2021"
+  title: "Pronto Scienziatə"
+  text: "Il 20 maggio 2021 ho partecipato a Pronto Scienziatə, evento organizzato da [Penne Amiche della Scienza](https://sites.google.com/view/penne-amiche-della-scienza) e [500 women scientists Pisa](https://www.facebook.com/500wsPisa/)."
+  links:
+    - label: "Locandina"
+      url: "/assets/img/pronto_scienziat.jpg"
+
+- year: "2020–21"
+  title: "Penne Amiche della Scienza"
+  text: "Ho partecipato all'edizione 2020-2021 di [Penne Amiche della Scienza](https://sites.google.com/view/penne-amiche-della-scienza/home?authuser=0), scrivendo tre lettere a una classe."
+  letters:
+    - label: "Novembre"
+      url: "/assets/files/Novembre.pdf"
+    - label: "Gennaio"
+      url: "/assets/files/Gennaio.pdf"
+    - label: "Aprile"
+      url: "/assets/files/Aprile.pdf"
+
+- year: "2020"
+  title: "Ma un computer mi capisce?"
+  text: "Con Malvina Nissim abbiamo scritto un articolo divulgativo su cosa sia la Linguistica Computazionale per il sito [Linguisticamente](https://www.linguisticamente.org/), creato da Nicola Grandi, Nicole Marinaro, Francesca Masini e Alex Piovan."
+  links:
+    - label: "Articolo"
+      url: "https://www.linguisticamente.org/ma-un-computer-mi-capisce-cose-e-a-cosa-serve-la-linguistica-computazionale/"
+
+- year: "2019–21"
+  title: "Il laboratorio AILC"
+  big: true
+  text: "In collaborazione con [AILC (Associazione Italiana di Linguistica Computazionale)](http://www.ai-lc.it/), sotto la supervisione di Malvina Nissim, abbiamo progettato nel 2019 un laboratorio didattico di linguistica computazionale, che abbiamo poi proposto in varie occasioni a partecipanti di diverse fasce d'età. Hanno partecipato alla progettazione e alla realizzazione: Lucia Busso, Roberta Combei, Mirko Lai, Lucio Messina, Alessio Miaschi, Gabriele Sarti."
+  steps:
+    - "**2021** · Una versione online del laboratorio è stata seguita dai ragazzi dell'[Istituto Tullio Buzzi di Prato](https://www.tulliobuzzi.edu.it/) nell'ambito dei progetti di alternanza scuola-lavoro. [slides](https://bit.ly/ailc-buzzi)"
+    - "**2021** · Due paper sulla nostra attività sono stati accettati al workshop [TeachingNLP](https://sites.google.com/view/teaching-nlp-workshop/) e presentati durante [NAACL 2021](https://2021.naacl.org/)."
+    - "**2021** · A [LingComm21](https://lingcomm.org/conference/) abbiamo presentato un poster sul laboratorio e partecipato al panel *Lingcomm with young people*."
+    - "**2021** · Il laboratorio ha partecipato alla seconda edizione di [Science Web Festival](https://www.sciencewebfestival.it/): il [video del laboratorio](https://www.youtube.com/watch?v=HGTpAXXRkWA)."
+    - "**2020** · Con [Coling Lab](http://colinglab.humnet.unipi.it/) e [ILC-CNR](http://www.ilc.cnr.it/), il laboratorio è stato presentato a [Bright-Night 2020](https://www.bright-night.it/ehi-siri-che-cose-la-linguistica-computazionale/). [slides](https://bit.ly/ailc-bright)"
+    - "**2020** · Una versione online è stata seguita dai ragazzi dell'[Istituto Tullio Buzzi di Prato](https://www.tulliobuzzi.edu.it/) nell'ambito dell'alternanza scuola-lavoro. [slides](https://bit.ly/ailc-buzzi)"
+    - "**2020** · [Festival della Scienza 2020](http://www.festivalscienza.it/site/home.html): Lucio ha animato per AILC il laboratorio [Il linguaggio di Siri](http://www.festivalscienza.it/site/home/programma-scuole/il-linguaggio-di-siri.html), 45' per studentesse e studenti della scuola superiore."
+    - "**2020** · Una presentazione interattiva basata sul laboratorio è stata presentata da Gabriele al [SISSA Student Day 2020](https://www.sissa.it/it/calendar-event/student-day-2020), un evento di orientamento per gli ultimi anni di scuola superiore."
+    - "**2019** · [Bergamo Scienza 2019](https://www.bergamoscienza.it/): il laboratorio [Non dire málvísindi se non l'hai nel sacco](https://festival.bergamoscienza.it/it/calendario/53605/non-dire-m-lv-sindi-se-non-l-hai-nel-sacco), 90' per studentesse e studenti dai 13 anni in su. Un resoconto è stato presentato a [CLiC-it 2019](https://docs.google.com/presentation/d/1BdI4O2joVz_egEzoTHpLjsSCRKZCPD_mFihHmMK9QgI/edit?usp=sharing)."

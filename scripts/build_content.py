@@ -227,6 +227,29 @@ def build_language():
     write("language.md", "".join(out))
 
 
+def build_dissemination():
+    # a board of small Olivetti-style posters: a geometric picture with a big year on top,
+    # the caption underneath; the Penne Amiche letters are envelopes
+    intro = (ROOT / "content" / "dissemination_intro.md").read_text().strip()
+    out = [linkify(intro), '\n\n::: {.poster-board}\n']
+    for i, d in enumerate(load("dissemination")):
+        cls = f'.poster .pv-{i % 6}' + (' .poster-big' if d.get("big") else '')
+        body = [f'::: {{.poster-title}}\n{d["title"]}\n:::\n\n', linkify(d["text"]) + '\n\n']
+        if d.get("steps"):
+            body.append("".join(f'- {linkify(s)}\n' for s in d["steps"]) + '\n')
+        if d.get("letters"):
+            env = "".join(
+                f'<a class="envelope" href="{html.escape(l["url"])}"><span class="env-stamp"></span>'
+                f'<span class="env-label">{html.escape(l["label"])}</span></a>' for l in d["letters"])
+            body.append(f'```{{=html}}\n<div class="envelopes">{env}</div>\n```\n\n')
+        if d.get("links"):
+            body.append(link_buttons(d["links"], "poster-link") + '\n\n')
+        out.append(f'::: {{{cls}}}\n::: {{.poster-art}}\n::: {{.poster-year}}\n{d["year"]}\n:::\n:::\n\n'
+                   f'::: {{.poster-body}}\n{"".join(body)}:::\n:::\n\n')
+    out.append(':::\n')
+    write("dissemination.md", "".join(out))
+
+
 if __name__ == "__main__":
     build_prose()
     build_resources()
@@ -235,3 +258,4 @@ if __name__ == "__main__":
     build_publications()
     build_activities()
     build_language()
+    build_dissemination()

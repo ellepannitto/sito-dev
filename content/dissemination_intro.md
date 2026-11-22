@@ -1,0 +1,1 @@
+I am actively involved in dissemination activities, mainly concerning Computational Linguistics (most of the materials are in Italian). Feel free to get in touch with me, for clarifications, suggestions, or just a chat about the world of science dissemination in general.
