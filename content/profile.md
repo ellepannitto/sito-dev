@@ -9,10 +9,10 @@
 
 ## Supervision
 
-- **Il parlato spontaneo nell'interlingua di un apprendente L1 bangla: un'analisi corpus-based per la didattica dell'italiano L2** — Master thesis, 2026, co-supervision with Prof. Rosa Pugliese
-- **'Layer su Layer': identifying and disambiguating the Italian NPN construction through BERT's contextual embeddings** — Master thesis, 2025, co-supervision with Prof. Francesca Masini
-- **The Fate of Interaction after ASR Decoding Optimization** — Master thesis, 2025, co-supervision with Prof. Adriano Ferraresi, Prof. Caterina Mauri, Prof. Maja Miličević Petrović
-- **Categorizzazione ad-hoc e gestualità: una indagine corpus-based sul corpus gest-it** — Master thesis, 2025, co-supervision with Prof. Caterina Mauri
+- **Il parlato spontaneo nell'interlingua di un apprendente L1 bangla: un'analisi corpus-based per la didattica dell'italiano L2** — Sara D'Ascenzo Master thesis, 2026, co-supervision with Prof. Rosa Pugliese
+- **'Layer su Layer': identifying and disambiguating the Italian NPN construction through BERT's contextual embeddings** — Greta Gorzoni Master thesis, 2025, co-supervision with Prof. Francesca Masini
+- **The Fate of Interaction after ASR Decoding Optimization** — Martina Simonotti Master thesis, 2025, co-supervision with Prof. Adriano Ferraresi, Prof. Caterina Mauri, Prof. Maja Miličević Petrović
+- **Categorizzazione ad-hoc e gestualità: una indagine corpus-based sul corpus gest-it** — Virginia Vento Master thesis, 2025, co-supervision with Prof. Caterina Mauri
 
 ## Community
 
