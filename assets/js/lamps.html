@@ -28,6 +28,13 @@
 .drawer > summary.lit::after { opacity: 1; }
 .inspired-by-credit { font-style: normal; }
 .inspired-by-credit a { color: inherit; }
+.lamp-plate { position: absolute; left: 50%; bottom: calc(100% + 16px); transform: translateX(-50%);
+  max-width: 168px; width: max-content; text-align: center; white-space: normal; pointer-events: none; }
+.lamp-plate { text-align: left; }
+.lamp-plate h1.title { margin: 0 !important; align-items: flex-start !important; line-height: 1.2 !important; }
+.lamp-plate h1.title::before { margin-top: 0.12rem; }
+@media (min-width: 821px) { body.has-lamp-plate #title-block-header .quarto-title { display: none; } }
+@media (max-width: 820px) { .lamp-plate { display: none; } }
 </style>
 <script>
 (function () {
@@ -194,4 +201,18 @@ document.addEventListener('DOMContentLoaded', function () {
   var tools = title.querySelector('.sidebar-tools-main');
   if (tools) box.insertAdjacentElement('afterend', tools);
 })();
+
+// the page title sits on top of the floor lamp, as its nameplate
+document.addEventListener('DOMContentLoaded', function () {
+  var h = document.querySelector('#title-block-header .quarto-title h1.title');
+  var lamp = document.querySelector('.lamps .floor-lamp');
+  if (!h || !lamp || lamp.querySelector('.lamp-plate')) return;
+  var plate = document.createElement('div');
+  plate.className = 'lamp-plate';
+  plate.setAttribute('aria-hidden', 'true');
+  var copy = h.cloneNode(true); copy.removeAttribute('id');
+  plate.appendChild(copy);
+  lamp.appendChild(plate);
+  document.body.classList.add('has-lamp-plate');
+});
 </script>
