@@ -278,12 +278,13 @@
   code: "https://github.com/ellepannitto/Catenae"
   bibtex: "/assets/bib/calamo_thesis.bib"
 
-- title: "Che cos'e la linguistica computazionale"
+- title: "Che cos'è la linguistica computazionale"
   year: 2022
   type: "Book"
   authors:
     - "Malvina Nissim"
     - "Ludovica Pannitto"
+  url: "https://www.carocci.it/prodotto/che-cose-la-linguistica-computazionale"
   bibtex: "/assets/bib/bussola.bib"
 
 - title: "Can Recurrent Neural Networks Validate Usage-Based Theories of Grammar Acquisition?"
@@ -446,8 +447,8 @@
     - "Lavinia Salicchi"
     - "Alessandro Lenci"
   pdf: "/assets/papers/ahyda.pdf"
-  pdf_source: "manual"  # pages of the CLiC-it 2017 proceedings volume: save the paper alone as assets/papers/ahyda.pdf
-  url: "https://unora.unior.it/retrieve/handle/11574/177394/41377/9788899982768.pdf#page=256"
+  pdf_source: "https://aclanthology.org/2017.clicit-1.46.pdf"
+  url: "https://aclanthology.org/2017.clicit-1.46/"
   bibtex: "/assets/bib/ahyda.bib"
 
 - title: "FA3L at SemEval-2017 Task 3: A ThRee Embeddings Recurrent Neural Network for Question Answering"
