@@ -26,7 +26,7 @@
   background: radial-gradient(ellipse 70% 160% at 100% 50%, rgba(255, 226, 138, .55), rgba(255, 210, 58, 0) 70%);
   opacity: 0; transition: opacity .6s ease .35s; }
 .drawer > summary.lit::after { opacity: 1; }
-.inspired-by-credit { font-size: .78rem; font-style: italic; opacity: .85; }
+.inspired-by-credit { font-style: normal; }
 .inspired-by-credit a { color: inherit; }
 </style>
 <script>
@@ -163,6 +163,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var p = document.createElement('div');
   p.className = 'inspired-by-credit';
   p.innerHTML = note.innerHTML;
+  slot.textContent = '';
   slot.appendChild(p);
 });
 
