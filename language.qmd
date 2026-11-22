@@ -1,5 +1,5 @@
 ---
-body-classes: style-valentine
+body-classes: style-valentine no-lamp
 title: "About Language"
 ---
 
