@@ -208,16 +208,15 @@ def build_activities():
 
 
 def valentine_html():
-    # the Valentine, drawn inline so its keys can move; the sheet in the roller is filled by
-    # assets/js/valentine.js, which types the quotes listed below on the page
-    s = ['<svg class="v-body" xmlns="http://www.w3.org/2000/svg" viewBox="0 62 320 128" aria-hidden="true">',
-         '<rect x="52" y="66" width="216" height="16" rx="8" fill="#2b2e47"/>',
-         '<circle class="v-knob" cx="46" cy="74" r="9" fill="#2b2e47"/><circle class="v-knob" cx="274" cy="74" r="9" fill="#2b2e47"/>',
+    # the Valentine, drawn inline so its keys can move. The carriage (paper + platen) is HTML:
+    # assets/js/valentine.js slides it one character at a time, returns it at the end of each
+    # line and feeds the paper up, typing the quotes listed next to it on the page.
+    s = ['<svg class="v-body" xmlns="http://www.w3.org/2000/svg" viewBox="0 84 320 106" aria-hidden="true">',
          '<path d="M40 84 H280 Q296 84 298 100 L306 166 Q308 182 292 182 H28 Q12 182 14 166 L22 100 Q24 84 40 84 Z" fill="#cf3f2e"/>',
          '<path d="M40 84 H280 Q296 84 298 100 L299 108 H21 L22 100 Q24 84 40 84 Z" fill="#b8352a"/>',
          '<circle class="v-spool" cx="92" cy="96" r="9" fill="#e2c565" stroke="#2b2e47" stroke-width="1.5"/>',
          '<circle class="v-spool" cx="228" cy="96" r="9" fill="#e2c565" stroke="#2b2e47" stroke-width="1.5"/>',
-         '<rect x="140" y="92" width="40" height="8" rx="2" fill="#2b2e47"/>']
+         '<rect x="140" y="90" width="40" height="8" rx="2" fill="#2b2e47"/>']
     for y, n, x0 in [(116, 11, 40), (130, 11, 46), (144, 10, 54), (158, 9, 62)]:
         for i in range(n):
             x = x0 + i * 21
@@ -225,7 +224,9 @@ def valentine_html():
                      f'<rect class="vk-cap" x="{x + 2}" y="{y + 1.5}" width="12" height="6" rx="2" fill="#4a4d6a"/></g>')
     s.append('<g class="vk vk-space"><rect x="100" y="172" width="120" height="7" rx="3.5" fill="#2b2e47"/></g></svg>')
     return ('<div class="valentine" role="button" tabindex="0" aria-label="Type the next quote">'
-            '<div class="v-paper" aria-live="polite"><div class="v-text"></div></div>' + "".join(s) +
+            '<div class="v-top"><div class="v-carriage"><div class="v-paper" aria-live="polite"><div class="v-lines"></div></div>'
+            '<div class="v-platen"></div></div><span class="v-point"></span><span class="v-bell">ding</span></div>'
+            + "".join(s) +
             '<div class="v-hint">click the typewriter, or a sheet</div></div>')
 
 
