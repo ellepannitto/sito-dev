@@ -334,65 +334,32 @@ body.style-valentine .quote-by { font-size: 0.68rem; line-height: 1.2rem; color:
 body.style-valentine .quote-by p { margin: 0; }
 body.style-valentine .quote-sheet a, body.style-valentine .quote-by a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
-/* the Carlton: a dark spine, coloured shelves branching left and right on diagonal braces, a laminate plinth */
-body.style-valentine .carlton { position: relative; max-width: 40rem; margin: 2.6rem auto 0.5rem; padding: 0 0 0; }
-body.style-valentine .carlton::before { /* spine */
-  content: ""; position: absolute; left: calc(50% - 7px); top: 0; bottom: 34px; width: 14px; background: #2b2e47;
-}
-body.style-valentine .carlton-top { position: relative; height: 70px; margin-bottom: 0.4rem; }
-body.style-valentine .carlton-top::before { /* crown: two raised arms and a cap */
-  content: ""; position: absolute; left: calc(50% - 90px); width: 180px; top: 0; height: 70px;
-  background:
-    linear-gradient(#e2c565, #e2c565) 50% 0 / 40px 18px no-repeat,
-    linear-gradient(#d9784f, #d9784f) 0 24px / 14px 46px no-repeat,
-    linear-gradient(#4b5a9c, #4b5a9c) 100% 24px / 14px 46px no-repeat,
-    linear-gradient(#2b2e47, #2b2e47) 0 62px / 100% 8px no-repeat;
-}
-body.style-valentine .carlton-cell {
-  --c: #d9784f; position: relative; width: calc(50% - 22px); box-sizing: border-box; margin: 0 0 2.4rem;
-  padding: 0.6rem 0.8rem 0.7rem; background: #fffdf6; color: #23262f;
-  border: 2px solid #2b2e47; border-bottom: 10px solid var(--c); font-size: 0.8rem; line-height: 1.35;
-}
-body.style-valentine .carlton-cell.cc-1 { --c: #4b5a9c; }
-body.style-valentine .carlton-cell.cc-2 { --c: #6f9a66; }
-body.style-valentine .carlton-cell.cc-3 { --c: #e2c565; }
-body.style-valentine .carlton-cell.cc-left { margin-right: auto; }
-body.style-valentine .carlton-cell.cc-right { margin-left: auto; }
-body.style-valentine .carlton-cell::before { /* the shelf runs on to the spine */
-  content: ""; position: absolute; bottom: -10px; width: 17px; height: 10px; background: var(--c);
-}
-body.style-valentine .carlton-cell::after { /* diagonal brace under the shelf, back to the spine */
-  content: ""; position: absolute; bottom: -46px; width: 46px; height: 36px;
-  background: linear-gradient(to top right, transparent calc(50% - 3.5px), var(--c) calc(50% - 3.5px) calc(50% + 3.5px), transparent calc(50% + 3.5px));
-}
-body.style-valentine .carlton-cell.cc-left::before { right: -17px; }
-body.style-valentine .carlton-cell.cc-right::before { left: -17px; }
-body.style-valentine .carlton-cell.cc-left::after { right: -17px; }
-body.style-valentine .carlton-cell.cc-right::after { left: -17px; transform: scaleX(-1); }
-body.style-valentine .carlton-cell p { margin: 0 0 0.35rem; }
-body.style-valentine .book-year { font-family: var(--bs-font-monospace, monospace); font-weight: 700; font-size: 0.72rem; color: var(--c); letter-spacing: .08em; }
-body.style-valentine .book-year p { margin: 0 0 0.2rem; }
 body.style-valentine .book-link {
   display: inline-block; padding: 0.12rem 0.45rem; margin-right: 0.3rem; border: 1.5px solid #2b2e47; border-radius: 2px;
   background: #fffdf6; color: #2b2e47 !important; box-shadow: 2px 2px 0 #2b2e47; text-decoration: none;
   font-family: var(--bs-font-monospace, monospace); font-size: 0.6rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
 }
 body.style-valentine .book-link:hover { background: #ffe28a; transform: translate(2px, 2px); box-shadow: none; }
-body.style-valentine .carlton-base { /* plinth in a Bacterio-like laminate */
-  position: relative; height: 34px; border: 2px solid #2b2e47; background-color: #fffdf6;
-  background-image:
-    radial-gradient(circle at 20% 30%, #2b2e47 0 1.5px, transparent 2px),
-    radial-gradient(circle at 70% 60%, #2b2e47 0 1px, transparent 1.5px),
-    radial-gradient(ellipse 3px 1.2px at 45% 80%, #2b2e47 0 100%, transparent 100%),
-    radial-gradient(circle at 85% 20%, #2b2e47 0 1.2px, transparent 1.7px);
-  background-size: 14px 11px, 9px 13px, 17px 9px, 11px 15px;
+/* library index cards, typed on the same machine: red heading rule, blue lines, the punched hole */
+body.style-valentine .card-file { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.3rem 1.4rem; padding: 0.4rem; }
+body.style-valentine .index-card {
+  position: relative; min-height: 9.6rem; box-sizing: border-box; padding: 0.55rem 1rem 1.7rem; color: #23262f;
+  font-family: var(--bs-font-monospace, monospace); font-size: 0.72rem; line-height: 1.2rem;
+  border: 1px solid #d3d0c8; box-shadow: 3px 4px 0 rgba(43, 46, 71, .12);
+  background:
+    radial-gradient(circle at 50% calc(100% - 0.65rem), #ebe7dc 0 0.32rem, #c9c6bc 0.32rem 0.36rem, transparent 0.37rem),
+    linear-gradient(#e7a4a0, #e7a4a0) 0 1.75rem / 100% 1.5px no-repeat,
+    #fffdf6;
 }
-@media (max-width: 640px) {
-  body.style-valentine .carlton::before, body.style-valentine .carlton-cell::after, body.style-valentine .carlton-cell::before { display: none; }
-  body.style-valentine .carlton-cell { width: 100%; }
-}
-body.quarto-dark.style-valentine .carlton::before, body.quarto-dark.style-valentine .carlton-top::before { filter: brightness(1.4); }
-body.quarto-dark.style-valentine .quote-sheet, body.quarto-dark.style-valentine .carlton-cell, body.quarto-dark.style-valentine .carlton-base { filter: brightness(.9); }
+body.style-valentine .index-card.tilt-0 { transform: rotate(-0.7deg); }
+body.style-valentine .index-card.tilt-1 { transform: rotate(0.6deg); }
+body.style-valentine .index-card.tilt-2 { transform: rotate(-0.3deg); }
+body.style-valentine .index-card.tilt-3 { transform: rotate(0.9deg); }
+body.style-valentine .index-card p { margin: 0; }
+body.style-valentine .index-card strong { font-weight: 700; }
+body.style-valentine .card-head { color: #b8352a; font-weight: 700; height: 1.3rem; margin-bottom: 0.15rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+body.style-valentine .index-card .book-link { margin-top: 0.3rem; }
+body.quarto-dark.style-valentine .quote-sheet, body.quarto-dark.style-valentine .index-card { filter: brightness(.9); }
 
 /* ---- 6. Dissemination: a board of small Olivetti posters ---- */
 body.style-posters main.content { max-width: 64rem; }
