@@ -6,5 +6,6 @@ title: "About Language"
 {{< include _generated/language.md >}}
 
 ```{=html}
+<script src="assets/js/valentine.js" defer></script>
 <div class="inspired-by" hidden>Inspired by Ettore Sottsass: the Olivetti <em>Valentine</em> typewriter (1969) and the <em>Carlton</em> bookcase for Memphis (1981).</div>
 ```

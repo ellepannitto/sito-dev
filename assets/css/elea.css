@@ -486,3 +486,31 @@ body.style-posters .env-stamp { position: absolute; top: 4px; right: 4px; width:
 body.style-posters .env-label { position: relative; font-family: var(--bs-font-monospace, monospace); font-size: 0.55rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
 body.style-posters .envelope:hover { transform: translate(2px, 2px); box-shadow: none; background: #ffe28a; }
 body.quarto-dark.style-posters .poster { filter: brightness(.92); }
+
+/* the Valentine types: a sheet in the roller, keys that go down */
+body.style-valentine .valentine {
+  flex-direction: column; align-items: center; width: 320px; margin: 0.4rem auto 0.4rem; cursor: pointer; outline: none;
+}
+body.style-valentine .valentine:focus-visible .v-body { filter: drop-shadow(0 0 0 #ffe28a) drop-shadow(0 0 4px #ffd23a); }
+body.style-valentine .v-paper {
+  position: relative; z-index: 0; width: 230px; height: 9.5rem; margin-bottom: -10px; padding: 0.7rem 0.8rem 0.9rem;
+  box-sizing: border-box; background: #fffdf6; border: 1px solid #d3d0c8; border-bottom: 0; overflow: hidden;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  font-family: var(--bs-font-monospace, monospace); font-size: 0.68rem; line-height: 1.05rem; color: #23262f;
+  box-shadow: 0 -2px 6px rgba(43, 46, 71, .06);
+}
+body.style-valentine .v-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+body.style-valentine .v-text::after { content: "\2588"; color: #b8352a; animation: v-blink 1s steps(1) infinite; margin-left: 1px; font-size: 0.6rem; }
+body.style-valentine .valentine.done .v-text::after { content: ""; }
+body.style-valentine .v-by { display: block; margin-top: 0.4rem; text-align: right; color: #b8352a; font-size: 0.62rem; line-height: 0.95rem; }
+body.style-valentine .v-body { position: relative; z-index: 1; width: 320px; height: auto; display: block; }
+body.style-valentine .vk { transition: transform 60ms; transform-box: fill-box; }
+body.style-valentine .vk.down { transform: translateY(1.6px); }
+body.style-valentine .vk.down .vk-cap { fill: #e2c565; }
+body.style-valentine .valentine:hover .v-spool { fill: #f0d98a; }
+body.style-valentine .v-hint { margin-top: 0.35rem; font-family: var(--bs-font-monospace, monospace); font-size: 0.6rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+body.style-valentine .quote-sheet { cursor: pointer; transition: box-shadow .2s, transform .2s; }
+body.style-valentine .quote-sheet:hover { box-shadow: 4px 6px 0 rgba(43, 46, 71, .2); }
+body.style-valentine .quote-sheet.on-roller { box-shadow: 0 0 0 2px #e2c565, 4px 5px 0 rgba(43, 46, 71, .18); }
+@keyframes v-blink { 50% { opacity: 0; } }
+@media (max-width: 400px) { body.style-valentine .valentine, body.style-valentine .v-body { width: 280px; } }
