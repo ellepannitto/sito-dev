@@ -21,7 +21,7 @@ website:
     collapse-level: 1
     logo: assets/img/avatar.jpeg
     title: "Ludovica Pannitto"
-    header: "Computational Linguist"
+    header: "Comput(ational Lingu)ist"
     contents:
       - text: Home
         href: index.qmd
