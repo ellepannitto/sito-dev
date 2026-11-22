@@ -236,3 +236,31 @@ body.style-console .publication-bibtex-content {
   background-repeat: repeat-y, repeat-y, no-repeat !important;
   box-shadow: inset 1.5rem 0 0 -1.47rem #c9c8cc, inset -1.5rem 0 0 -1.47rem #c9c8cc;
 }
+
+/* ---- Night theme: the ELEA pieces stay physical objects (light metal, paper) in a dark room,
+   slightly dimmed, with dark ink inside so the text keeps its contrast ---- */
+body.quarto-dark.style-console .year-group,
+body.quarto-dark.style-cabinets .year-group,
+body.quarto-dark.style-frieze .year-groups,
+body.quarto-dark.style-log .typed-sheet,
+body.quarto-dark.style-console .publication-bibtex-content { filter: brightness(.9); }
+body.quarto-dark.style-frieze .year-groups { background: #e6e2d8; }
+body.quarto-dark.style-console .year-group, body.quarto-dark.style-cabinets .year-group,
+body.quarto-dark.style-frieze .resource-item, body.quarto-dark.style-log .typed-sheet,
+body.quarto-dark.style-console .publication-bibtex-content { color: #23262f; }
+body.quarto-dark.style-console .year-group :is(p, span, div, strong, em, li),
+body.quarto-dark.style-cabinets .year-group .resource-entry :is(p, span, strong, em),
+body.quarto-dark.style-cabinets .year-group .resource-entry,
+body.quarto-dark.style-frieze .resource-entry, body.quarto-dark.style-frieze .resource-entry :is(p, span, strong, em),
+body.quarto-dark.style-log .typed-sheet :is(p, div, strong) { color: #23262f; }
+body.quarto-dark.style-console .year-group .yp-title { color: var(--a, #e2c565); }
+body.quarto-dark.style-console .year-group .yp-count { color: #c9c8cc; }
+body.quarto-dark.style-cabinets .year-plate, body.quarto-dark.style-cabinets .year-plate * { color: #fffdf6; }
+body.quarto-dark.style-cabinets .year-group:nth-child(4n) .year-plate, body.quarto-dark.style-cabinets .year-group:nth-child(4n) .year-plate * { color: #2b2e47; }
+body.quarto-dark.style-console .year-group .publication-entry a:not(.publication-link),
+body.quarto-dark.style-console .year-group .resource-entry a,
+body.quarto-dark.style-cabinets .year-group .resource-entry a,
+body.quarto-dark.style-frieze .resource-entry a,
+body.quarto-dark.style-log .typed-sheet a { color: #2b3a8f; }
+body.quarto-dark.style-console .year-group em, body.quarto-dark.style-log .typed-sheet em { color: #5d5c68; }
+body.quarto-dark.style-cabinets .idx-year { color: #6b6a75; }
