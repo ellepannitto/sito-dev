@@ -880,3 +880,5 @@ html:root { font-size: 15px; }
 /* pages without the floor lamp (body class no-lamp): the lamp goes, the content takes its space */
 body.no-lamp .lamps { display: none !important; }
 @media (min-width: 821px) { body.no-lamp main.content { padding-right: 0 !important; } }
+footer.footer .codesign-mark { display: inline-block; width: 1.05rem; height: 1.05rem; vertical-align: -0.25rem; margin: 0 0.15rem 0 0.1rem; transition: transform .2s; }
+footer.footer .nav-footer-right:hover .codesign-mark { transform: rotate(-8deg); }

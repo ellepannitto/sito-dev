@@ -14,7 +14,7 @@ website:
   back-to-top-navigation: true
   page-footer:
     left: "© Ludovica Pannitto"
-    right: "Co-designed with [Claude](https://claude.ai) · built with [Quarto](https://quarto.org)"
+    right: "Co-designed with <img src=\"/assets/img/codesign-mark.svg\" class=\"codesign-mark\" alt=\"\"> [Claude](https://claude.ai) · built with [Quarto](https://quarto.org)"
   sidebar:
     style: docked
     search: false
