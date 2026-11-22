@@ -389,7 +389,7 @@
     - "Alessandro Lenci"
   venue: "IJCoL"
   pdf: "/assets/papers/event_ijcol.pdf"
-  pdf_source: "https://journals.openedition.org/ijcol/pdf/463"
+  pdf_source: "https://core.ac.uk/download/430220887.pdf"
   doi: "10.4000/ijcol.463"
   bibtex: "/assets/bib/event_ijcol.bib"
 
@@ -428,7 +428,7 @@
   venue: "IJCoL"
   doi: "10.4000/ijcol.506"
   pdf: "/assets/papers/refining.pdf"
-  pdf_source: "https://journals.openedition.org/ijcol/pdf/506"
+  pdf_source: "https://cris.unibo.it/retrieve/aac117d0-b88f-4506-8d99-1e5a65be1a3b/ijcol-506.pdf"
   bibtex: "/assets/bib/refining.bib"
 
 - title: "Event Knowledge in Compositional Distributional Semantics"
