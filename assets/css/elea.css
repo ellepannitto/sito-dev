@@ -264,3 +264,15 @@ body.quarto-dark.style-frieze .resource-entry a,
 body.quarto-dark.style-log .typed-sheet a { color: #2b3a8f; }
 body.quarto-dark.style-console .year-group em, body.quarto-dark.style-log .typed-sheet em { color: #5d5c68; }
 body.quarto-dark.style-cabinets .idx-year { color: #6b6a75; }
+
+/* DOI / URL key with a small copy tab clipped to its side */
+.ref-key { display: inline-flex; align-items: center; }
+.ref-copy {
+  margin-left: -0.35rem; padding: 0.18rem 0.4rem 0.18rem 0.55rem; border: 1.5px solid #9a98a3; border-left: 0;
+  border-radius: 0 3px 3px 0; background: #e9e6df; color: #2b2e47; cursor: pointer;
+  font-family: var(--bs-font-monospace, monospace); font-size: 0.52rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  transition: background .15s;
+}
+.ref-copy:hover { background: #ffe28a; }
+.ref-copy.done { background: #6f9a66; color: #fffdf6; }
+body.style-console .ref-key .publication-link { position: relative; z-index: 1; }

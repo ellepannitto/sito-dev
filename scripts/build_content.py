@@ -146,6 +146,15 @@ def build_publications():
     write("publications.md", grouped_by_year(by_year_desc(load("publications")), publication_item, "publication"))
 
 
+def ref_key(label, href, value):
+    return (
+        '\n```{=html}\n<span class="ref-key">'
+        f'<a class="publication-link ref-open" href="{html.escape(href)}" target="_blank" rel="noopener">{label}</a>'
+        f'<button type="button" class="ref-copy" data-copy="{html.escape(value)}" '
+        f'title="Copy {label}" aria-label="Copy {label}">copy</button></span>\n```\n'
+    )
+
+
 def publication_item(pub, prev=None):
     authors = linkify(", ".join(pub["authors"]))
     if pub.get("venue"):
@@ -154,14 +163,22 @@ def publication_item(pub, prev=None):
         where = f'. *{pub["type"]}*'
     else:
         where = ""
+    # PDF: only the local copy in the assets, and only once it is there
+    pdf = pub.get("pdf")
+    pdf_link = [{"label": "PDF", "url": pdf}] if pdf and (ROOT / pdf.lstrip("/")).is_file() else []
     buttons = [
-        ("pdf", "PDF"), ("code", "Code"), ("slides", "Slides"),
-        ("video", "Video"), ("poster", "Poster"), ("project", "Supplementary"),
+        ("poster", "Poster"), ("code", "Code"), ("slides", "Slides"),
+        ("video", "Video"), ("project", "Supplementary"),
     ]
-    links = [{"label": lbl, "url": pub[k]} for k, lbl in buttons if pub.get(k)]
+    others = [{"label": lbl, "url": pub[k]} for k, lbl in buttons if pub.get(k)]
+    links_md = link_buttons(pdf_link, "publication-link")
+    # DOI (or the paper's page): a key that opens it, with a small tab that copies it
+    ref = ""
     if pub.get("doi"):
-        links.insert(1 if pub.get("pdf") else 0, {"label": "DOI", "url": f'https://doi.org/{pub["doi"]}'})
-    links_md = link_buttons(links, "publication-link")
+        ref = ref_key("DOI", f'https://doi.org/{pub["doi"]}', pub["doi"])
+    elif pub.get("url"):
+        ref = ref_key("URL", pub["url"], pub["url"])
+    links_md += ref + ("\n" + link_buttons(others, "publication-link") if others else "")
     bib_toggle = bib_panel = ""
     if pub.get("bibtex"):
         bib_toggle = (
