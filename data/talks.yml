@@ -1,3 +1,21 @@
+- title: "Coconstructions in Spoken Data: UD Annotation Guidelines and First Results"
+  year: 2026
+  description: "Talk given with Sylvain Kahane, Kaja Dobrovoljc, Elena Battaglia, Bruno Guillaume, Caterina Mauri and Eleonora Zucchini at the 4th UniDive General Meeting, Bucharest, Romania, with a short introduction to the work of WG1 on spoken data annotation."
+  links:
+    - label: "Slides"
+      url: "/assets/files/unidive_bucharest_2026_coconstructions.pdf"
+    - label: "Event"
+      url: "https://unidive.lisn.upsaclay.fr/doku.php?id=meetings:general_meetings:4th_unidive_general_meeting"
+
+- title: "Reuse by design: A pivot-based architecture for the KIParla corpus of Spoken Italian"
+  year: 2026
+  description: "Talk given with Caterina Mauri at the CLARIN Café on the Journal of Open Humanities Data Special Collection \"Language Data Reuse: Opportunities, Challenges and Best Practices\" (online)."
+  links:
+    - label: "Slides"
+      url: "/assets/files/clarin_cafe_2026_kiparla.pdf"
+    - label: "Event"
+      url: "https://www.clarin.eu/event/2026/clarin-cafe-johd-special-collection-language-data-reuse"
+
 - title: "Treebanking the KIParla corpus of Spoken Italian"
   year: 2025
   description: "Talk given at the Department of Computer Science, University of Turin, Italy."
