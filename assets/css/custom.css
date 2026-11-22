@@ -876,3 +876,7 @@ body.style-log #title-block-header { margin-bottom: 2rem !important; }
 /* ---- Smaller type everywhere (everything is sized in rem) ---- */
 :root { --bs-root-font-size: 15px; }
 html:root { font-size: 15px; }
+
+/* pages without the floor lamp (body class no-lamp): the lamp goes, the content takes its space */
+body.no-lamp .lamps { display: none !important; }
+@media (min-width: 821px) { body.no-lamp main.content { padding-right: 0 !important; } }

@@ -207,7 +207,7 @@ document.addEventListener('DOMContentLoaded', function () {
 document.addEventListener('DOMContentLoaded', function () {
   var h = document.querySelector('#title-block-header .quarto-title h1.title');
   var lamp = document.querySelector('.lamps .floor-lamp');
-  if (!h || !lamp || lamp.querySelector('.lamp-plate')) return;
+  if (!h || !lamp || lamp.querySelector('.lamp-plate') || document.body.classList.contains('no-lamp')) return;
   var plate = document.createElement('div');
   plate.className = 'lamp-plate';
   plate.setAttribute('aria-hidden', 'true');
