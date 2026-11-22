@@ -827,7 +827,7 @@ footer.footer em { font-style: italic; }
 /* back-to-top: a single console key, kept clear of the footer */
 /* both live in the empty bottom of the sidebar, never over the text */
 #quarto-back-to-top, .cab-arrow, .cab-arrow.show {
-  --line: #2b2e47; position: fixed; top: auto !important; bottom: 1.2rem !important; left: 1.2rem !important; right: auto !important; transform: none !important;
+  --line: #2b2e47; position: fixed; top: auto !important; bottom: 4rem !important; left: 1.2rem !important; right: auto !important; transform: none !important;
   display: flex; align-items: center; gap: 0.35rem; padding: 0.35rem 0.6rem !important;
   background: linear-gradient(var(--o-yellow) 0 5px, var(--bs-body-bg) 5px) !important; color: var(--line) !important;
   border: 1.5px solid var(--line) !important; border-radius: 2px !important; box-shadow: 2px 2px 0 var(--line) !important;
@@ -838,5 +838,5 @@ footer.footer em { font-style: italic; }
 .cab-arrow { display: flex !important; line-height: 1 !important; text-decoration: none; }
 .cab-arrow.show span { display: inline-block; animation: key-nudge 1.8s ease-in-out infinite; }
 @keyframes key-nudge { 0%,100% { transform: translateY(-1px); } 50% { transform: translateY(2px); } }
-@media (max-width: 991px) { #quarto-back-to-top, .cab-arrow, .cab-arrow.show { left: auto !important; right: 1rem !important; bottom: 1rem !important; } }
+@media (max-width: 991px) { #quarto-back-to-top, .cab-arrow, .cab-arrow.show { left: auto !important; right: 1rem !important; bottom: 5.5rem !important; } }
 @media (min-width: 821px) { footer.footer .nav-footer { padding-right: 210px !important; } }
