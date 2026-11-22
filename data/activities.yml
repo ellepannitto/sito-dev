@@ -5,7 +5,7 @@
 
 - date_start: 2026-11-15
   display: "15 Nov 2026"
-  text: "*KIParla Forest* is out in Universal Dependencies v2.19: spoken Italian finally gets its own UD treebank. The forest is officially open to visitors!"
+  text: "*KIParla Forest* is out in Universal Dependencies v2.19: spoken Italian finally gets its own UD treebank. The forest is officially open to explore!"
 
 - date_start: 2026-10-28
   date_end: 2026-10-29
@@ -14,7 +14,7 @@
 
 - date_start: 2026-10-01
   display: "AY 2026/27"
-  text: "New course, new city: I teach *Fondamenti Teorici e Programmazione* at the University of Pisa, together with Barbara Leporini and Salvatore Citraro. Back where I studied, this time on the other side of the desk."
+  text: "New course, old city: I teach *Fondamenti Teorici e Programmazione* at the University of Pisa, together with Barbara Leporini and Salvatore Citraro. Back where I studied, this time on the other side of the desk."
 
 - date_start: 2026-09-29
   date_end: 2026-10-01
@@ -28,7 +28,7 @@
 - date_start: 2026-09-14
   date_end: 2026-09-17
   display: "14–17 Sep 2026"
-  text: "Martin Klotz presents our paper *Complexity in Joint Corpus Representations, Under-specified Simultaneity, and the Case of KIParla* at KONVENS 2026 in Hamburg. Overlapping speech is hard, and we have a paper to prove it."
+  text: "Martin Klotz presents our paper *Complexity in Joint Corpus Representations, Under-specified Simultaneity, and the Case of KIParla* at KONVENS 2026 in Hamburg."
 
 - date_start: 2026-09-14
   date_end: 2026-09-16
@@ -51,7 +51,7 @@
 
 - date_start: 2026-06-30
   display: "2026"
-  text: "A guest lecture on Distributional Semantics in Eleonora Zucchini's course at Masaryk University, Brno: you shall know a word by the company it keeps, even in Czechia."
+  text: "A guest lecture on Distributional Semantics in Eleonora Zucchini's course at Masaryk University, Brno: you shall know a word by the company it keeps."
 
 - date_start: 2026-06-24
   display: "24 Jun 2026"
@@ -64,7 +64,7 @@
 - date_start: 2026-05-19
   date_end: 2026-05-22
   display: "19–22 May 2026"
-  text: "Lake Como, a villa and a lot of terminals: at the spring school [*Speech Matters*](https://spma.lakecomoschool.org/program/) I teach the lab *Hands-on Speech Corpus Processing*, on standardization, automation and GitOps for reproducible spoken corpora."
+  text: "Lake Como, a villa with a view: at the spring school [*Speech Matters*](https://spma.lakecomoschool.org/program/) I teach the lab *Hands-on Speech Corpus Processing*, on standardization, automation and GitOps for reproducible spoken corpora."
 
 - date_start: 2026-05-11
   date_end: 2026-05-16
@@ -73,7 +73,7 @@
 
 - date_start: 2026-03-01
   display: "AY 2025/26"
-  text: "As Adjunct Professor at the University of Salerno, I teach *Informatica di Base* to future diplomats: bits, bytes and a bit of Python."
+  text: "As Adjunct Professor at the University of Salerno, I teach *Informatica di Base* to future diplomats: bits, bytes and bites of Python."
 
 - date_start: 2026-01-01
   display: "2026"
@@ -98,7 +98,7 @@
 
 - date_start: 2025-06-01
   display: "2025"
-  text: "I serve on the Senior Program Committee of CLiC-it 2025 in Cagliari, reading lots of papers from the other side."
+  text: "I serve on the Senior Program Committee of CLiC-it 2025 in Cagliari."
 
 - date_start: 2025-06-01
   display: "2025"
@@ -136,7 +136,7 @@
 
 - date_start: 2025-03-01
   display: "2025"
-  text: "With Giorgia Troiani, I give the talk *Data annotation for AI-driven data analysis* at the III Data Analysis Appetiser of the Universidad Complutense de Madrid (online, appetisers not included)."
+  text: "With Giorgia Troiani, I give the talk *Data annotation for AI-driven data analysis* at the III Data Analysis Appetiser of the Universidad Complutense de Madrid (online, appetisers sadly not included)."
 
 - date_start: 2025-01-29
   date_end: 2025-01-30
@@ -156,7 +156,7 @@
 - date_start: 2024-09-19
   date_end: 2024-09-21
   display: "19–21 Sep 2024"
-  text: "With Caterina Mauri at the SLI congress in Catania, presenting *Valutazione temporale, aspettuale e modale del riferimento*."
+  text: "At the SLI congress in Catania, presenting *Valutazione temporale, aspettuale e modale del riferimento* (joint work with Caterina Mauri)."
 
 - date_start: 2024-08-26
   date_end: 2024-08-28
@@ -194,7 +194,7 @@
 
 - date_start: 2023-05-17
   display: "17 May 2023"
-  text: "I defend my PhD thesis and graduate from the University of Trento. Dr. Pannitto, at your service!"
+  text: "I defend my PhD thesis and graduate from the University of Trento. Dr. Pannitto, at last."
 
 - date_start: 2023-03-01
   display: "Mar 2023"
@@ -353,10 +353,6 @@
   display: "24–26 Nov 2016"
   text: "I attend [AISC 2016](http://www.aisc-net.org/home/2016/03/05/aisc-2016-torino/) in Turin."
 
-- date_start: 2015-12-03
-  date_end: 2015-12-04
-  display: "3–4 Dec 2015"
-  text: "CLiC-it 2015 in Trento: my second CLiC-it, and the start of a long tradition."
 
 - date_start: 2014-12-09
   date_end: 2014-12-10
