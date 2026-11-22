@@ -215,4 +215,18 @@ document.addEventListener('DOMContentLoaded', function () {
   lamp.appendChild(plate);
   document.body.classList.add('has-lamp-plate');
 });
+
+// every link in the page content, footer and sidebar keys opens in a new tab;
+// the sidebar menu (site navigation) stays in the same tab
+document.addEventListener('DOMContentLoaded', function () {
+  var scope = 'main a[href], footer a[href], .name-links a[href]';
+  document.querySelectorAll(scope).forEach(function (a) {
+    var h = a.getAttribute('href') || '';
+    if (!h || h.charAt(0) === '#' || /^(javascript|mailto):/i.test(h)) return;
+    if (a.closest('.drawer > summary')) return;
+    a.target = '_blank';
+    a.rel = 'noopener';
+  });
+});
 </script>
+
