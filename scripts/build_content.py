@@ -207,6 +207,26 @@ def build_activities():
     ) + ':::\n')
 
 
+def build_language():
+    # "Why Language?": quotes typed on sheets coming out of a Valentine typewriter;
+    # "Why Linguistics?": papers shelved on a Carlton bookcase (Sottsass, 1969 and 1981)
+    out = ['```{=html}\n<div class="valentine"><img src="/assets/img/valentine.svg" alt=""></div>\n```\n\n',
+           '### Why Language?\n\n_A repository of quotes or thoughts._\n\n::: {.typed-quotes}\n']
+    for i, q in enumerate(load("quotes")):
+        src = f', {q["source"]}' if q.get("source") else ""
+        out.append(f'::: {{.quote-sheet .tilt-{i % 4}}}\n\u201c{q["text"]}\u201d\n\n'
+                   f'::: {{.quote-by}}\n\u2014 **{q["by"]}**{src}\n:::\n:::\n\n')
+    out.append(':::\n\n### Why Linguistics?\n\n_A repository of papers that inspired me during the years._\n\n'
+               '::: {.carlton}\n::: {.carlton-top}\n:::\n\n')
+    for i, r in enumerate(load("readings")):
+        side = "left" if i % 2 == 0 else "right"
+        out.append(f'::: {{.carlton-cell .cc-{i % 4} .cc-{side}}}\n::: {{.book-year}}\n{r["year"]}\n:::\n\n'
+                   f'**{r["title"]}**\n\n{r["authors"]} *{r["venue"]}*\n\n'
+                   f'{link_buttons(r.get("links"), "book-link")}\n:::\n\n')
+    out.append('::: {.carlton-base}\n:::\n:::\n')
+    write("language.md", "".join(out))
+
+
 if __name__ == "__main__":
     build_prose()
     build_resources()
@@ -214,3 +234,4 @@ if __name__ == "__main__":
     build_simple_list("talks", "talk")
     build_publications()
     build_activities()
+    build_language()

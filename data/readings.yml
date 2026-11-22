@@ -1,0 +1,26 @@
+# "Why Linguistics?": papers that inspired me, shelved on the Carlton bookcase on the About Language page.
+- authors: "McClelland, J. L."
+  year: 1992
+  title: "Can connectionist models discover the structure of natural language?"
+  venue: "Minds, Brains and Computers, 168-189"
+  links:
+    - label: "PDF"
+      url: "https://stanford.edu/~jlmcc/papers/McClelland92.pdf"
+
+- authors: "Elman, J. L."
+  year: 2009
+  title: "On the meaning of words and dinosaur bones: Lexical knowledge without a lexicon"
+  venue: "Cognitive Science, 33(4), 547-582"
+  links:
+    - label: "PDF"
+      url: "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1551-6709.2009.01023.x"
+
+- authors: "Masakhane NLP"
+  year: 2020
+  title: "Participatory Research for Low-resourced Machine Translation: A Case Study in African Languages"
+  venue: "Findings of EMNLP 2020"
+  links:
+    - label: "PDF"
+      url: "https://www.aclweb.org/anthology/2020.findings-emnlp.195.pdf"
+    - label: "Video"
+      url: "https://www.youtube.com/watch?v=Xbc_g_OknqA"

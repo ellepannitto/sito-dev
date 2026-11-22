@@ -308,3 +308,88 @@ body.style-log .typed-sheet { font-size: 0.78rem; line-height: 1.3rem; padding: 
     repeating-linear-gradient(180deg, transparent 0 calc(15.6rem - 1px), #c9c8cc calc(15.6rem - 1px) 15.6rem),
     repeating-linear-gradient(180deg, #eef4ea 0 2.6rem, transparent 2.6rem 5.2rem); }
 body.style-log .typed-entry { grid-template-columns: 8.5rem minmax(0, 1fr); column-gap: 1rem; margin-bottom: 0.9rem; }
+
+/* ---- 5. About Language: quotes typed by an Olivetti Valentine, papers on a Carlton bookcase ---- */
+body.style-valentine main.content { max-width: 58rem; }
+body.style-valentine .valentine { display: flex; justify-content: center; margin: 0.5rem 0 -0.6rem; position: relative; z-index: 1; }
+body.style-valentine .valentine img { width: 230px; height: auto; display: block; }
+body.style-valentine main h3 {
+  font-family: var(--bs-font-monospace, monospace); font-size: 0.9rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .18em; margin: 1.6rem 0 0.1rem;
+}
+body.style-valentine main h3 + p { font-size: 0.78rem; color: var(--muted); margin-bottom: 0.9rem; }
+body.style-valentine .typed-quotes { columns: 2 16rem; column-gap: 1.4rem; padding: 0.4rem 0.4rem 0; }
+body.style-valentine .quote-sheet {
+  break-inside: avoid; display: inline-block; width: 100%; margin: 0 0 1.4rem; padding: 1.1rem 1.2rem 0.9rem 1.5rem;
+  background: #fffdf6; color: #23262f; border: 1px solid #d3d0c8; box-shadow: 3px 4px 0 rgba(43, 46, 71, .12);
+  font-family: var(--bs-font-monospace, monospace); font-size: 0.76rem; line-height: 1.45rem; position: relative;
+  background-image: linear-gradient(90deg, transparent 0.9rem, #f0b9ae 0.9rem, #f0b9ae calc(0.9rem + 1px), transparent calc(0.9rem + 1px));
+}
+body.style-valentine .quote-sheet p { margin: 0 0 0.5rem; }
+body.style-valentine .quote-sheet.tilt-0 { transform: rotate(-1deg); }
+body.style-valentine .quote-sheet.tilt-1 { transform: rotate(0.8deg); }
+body.style-valentine .quote-sheet.tilt-2 { transform: rotate(-0.4deg); }
+body.style-valentine .quote-sheet.tilt-3 { transform: rotate(1.2deg); }
+body.style-valentine .quote-by { font-size: 0.68rem; line-height: 1.2rem; color: #b8352a; text-align: right; }
+body.style-valentine .quote-by p { margin: 0; }
+body.style-valentine .quote-sheet a, body.style-valentine .quote-by a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* the Carlton: a dark spine, coloured shelves branching left and right on diagonal braces, a laminate plinth */
+body.style-valentine .carlton { position: relative; max-width: 40rem; margin: 2.6rem auto 0.5rem; padding: 0 0 0; }
+body.style-valentine .carlton::before { /* spine */
+  content: ""; position: absolute; left: calc(50% - 7px); top: 0; bottom: 34px; width: 14px; background: #2b2e47;
+}
+body.style-valentine .carlton-top { position: relative; height: 70px; margin-bottom: 0.4rem; }
+body.style-valentine .carlton-top::before { /* crown: two raised arms and a cap */
+  content: ""; position: absolute; left: calc(50% - 90px); width: 180px; top: 0; height: 70px;
+  background:
+    linear-gradient(#e2c565, #e2c565) 50% 0 / 40px 18px no-repeat,
+    linear-gradient(#d9784f, #d9784f) 0 24px / 14px 46px no-repeat,
+    linear-gradient(#4b5a9c, #4b5a9c) 100% 24px / 14px 46px no-repeat,
+    linear-gradient(#2b2e47, #2b2e47) 0 62px / 100% 8px no-repeat;
+}
+body.style-valentine .carlton-cell {
+  --c: #d9784f; position: relative; width: calc(50% - 22px); box-sizing: border-box; margin: 0 0 2.4rem;
+  padding: 0.6rem 0.8rem 0.7rem; background: #fffdf6; color: #23262f;
+  border: 2px solid #2b2e47; border-bottom: 10px solid var(--c); font-size: 0.8rem; line-height: 1.35;
+}
+body.style-valentine .carlton-cell.cc-1 { --c: #4b5a9c; }
+body.style-valentine .carlton-cell.cc-2 { --c: #6f9a66; }
+body.style-valentine .carlton-cell.cc-3 { --c: #e2c565; }
+body.style-valentine .carlton-cell.cc-left { margin-right: auto; }
+body.style-valentine .carlton-cell.cc-right { margin-left: auto; }
+body.style-valentine .carlton-cell::before { /* the shelf runs on to the spine */
+  content: ""; position: absolute; bottom: -10px; width: 17px; height: 10px; background: var(--c);
+}
+body.style-valentine .carlton-cell::after { /* diagonal brace under the shelf, back to the spine */
+  content: ""; position: absolute; bottom: -46px; width: 46px; height: 36px;
+  background: linear-gradient(to top right, transparent calc(50% - 3.5px), var(--c) calc(50% - 3.5px) calc(50% + 3.5px), transparent calc(50% + 3.5px));
+}
+body.style-valentine .carlton-cell.cc-left::before { right: -17px; }
+body.style-valentine .carlton-cell.cc-right::before { left: -17px; }
+body.style-valentine .carlton-cell.cc-left::after { right: -17px; }
+body.style-valentine .carlton-cell.cc-right::after { left: -17px; transform: scaleX(-1); }
+body.style-valentine .carlton-cell p { margin: 0 0 0.35rem; }
+body.style-valentine .book-year { font-family: var(--bs-font-monospace, monospace); font-weight: 700; font-size: 0.72rem; color: var(--c); letter-spacing: .08em; }
+body.style-valentine .book-year p { margin: 0 0 0.2rem; }
+body.style-valentine .book-link {
+  display: inline-block; padding: 0.12rem 0.45rem; margin-right: 0.3rem; border: 1.5px solid #2b2e47; border-radius: 2px;
+  background: #fffdf6; color: #2b2e47 !important; box-shadow: 2px 2px 0 #2b2e47; text-decoration: none;
+  font-family: var(--bs-font-monospace, monospace); font-size: 0.6rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+}
+body.style-valentine .book-link:hover { background: #ffe28a; transform: translate(2px, 2px); box-shadow: none; }
+body.style-valentine .carlton-base { /* plinth in a Bacterio-like laminate */
+  position: relative; height: 34px; border: 2px solid #2b2e47; background-color: #fffdf6;
+  background-image:
+    radial-gradient(circle at 20% 30%, #2b2e47 0 1.5px, transparent 2px),
+    radial-gradient(circle at 70% 60%, #2b2e47 0 1px, transparent 1.5px),
+    radial-gradient(ellipse 3px 1.2px at 45% 80%, #2b2e47 0 100%, transparent 100%),
+    radial-gradient(circle at 85% 20%, #2b2e47 0 1.2px, transparent 1.7px);
+  background-size: 14px 11px, 9px 13px, 17px 9px, 11px 15px;
+}
+@media (max-width: 640px) {
+  body.style-valentine .carlton::before, body.style-valentine .carlton-cell::after, body.style-valentine .carlton-cell::before { display: none; }
+  body.style-valentine .carlton-cell { width: 100%; }
+}
+body.quarto-dark.style-valentine .carlton::before, body.quarto-dark.style-valentine .carlton-top::before { filter: brightness(1.4); }
+body.quarto-dark.style-valentine .quote-sheet, body.quarto-dark.style-valentine .carlton-cell, body.quarto-dark.style-valentine .carlton-base { filter: brightness(.9); }
