@@ -134,7 +134,7 @@
     - "Jakob Lenardič"
   venue: "CLARIN Annual Conference 2026"
   pdf: "/assets/papers/clarin_resource_family.pdf"
-  pdf_source: "https://zenodo.org/records/22916661/files/CLARIN2026_ConferenceProceedings.pdf?download=1"  # whole volume: keep only the paper's pages
+  pdf_source: "https://zenodo.org/records/22916661/files/CLARIN2026_ConferenceProceedings.pdf?download=1"  # whole volume: the site keeps only pp. 76-80 (PDF pages 85-89)
   url: "https://zenodo.org/records/22916661"
   bibtex: "/assets/bib/clarin_resource_family.bib"
 
