@@ -21,7 +21,7 @@
   venue: "Proceedings of CMCL 2026 (15th Workshop on Cognitive Modeling and Computational Linguistics)"
   pdf: "/assets/papers/npn_bert.pdf"
   doi: "10.63317/532xoam2mj8s"
-  pdf_source: "http://www.lrec-conf.org/proceedings/lrec2026/workshops/cmcl/pdf/2026.cmcl-1.16.pdf"
+  pdf_source: "https://aclanthology.org/2026.cmcl-1.16.pdf"
   bibtex: "/assets/bib/npn_bert.bib"
 
 - title: "Analyzing Environmental Discourse through Construction-Based Pattern Extraction"
@@ -51,7 +51,7 @@
   venue: "Proceedings of SPEAKABLE (Speech Language Models in Low-Resource Settings - Workshop at LREC 2026)"
   pdf: "/assets/papers/whisper_kiparla.pdf"
   doi: "10.63317/2so5y449gb4w"
-  pdf_source: "http://www.lrec-conf.org/proceedings/lrec2026/workshops/speakable/pdf/2026.speakable-1.3.pdf"
+  pdf_source: "https://aclanthology.org/2026.speakable-1.3.pdf"
   bibtex: "/assets/bib/whisper_kiparla.bib"
 
 - title: "Coconstructions in spoken data: UD annotation guidelines and first results"
@@ -68,7 +68,7 @@
   venue: "Proceedings of the Ninth Workshop on Universal Dependencies (UDW 2026)"
   pdf: "/assets/papers/coconstructions.pdf"
   doi: "10.63317/3kcohrckgnkz"
-  pdf_source: "http://www.lrec-conf.org/proceedings/lrec2026/workshops/udw/pdf/2026.udw-1.4.pdf"
+  pdf_source: "https://aclanthology.org/2026.udw-1.4.pdf"
   bibtex: "/assets/bib/coconstructions.bib"
 
 - title: "Temporal, aspectual, and modal evaluation in nominal reference: the case of Italian"
@@ -96,7 +96,7 @@
   venue: "Proceedings of the Language Resources and Evaluation Conference (LREC 2026)"
   pdf: "/assets/papers/semiauto_transcription.pdf"
   doi: "10.63317/3gw6i7cbs5rc"
-  pdf_source: "http://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.520.pdf"
+  pdf_source: "https://aclanthology.org/2026.lrec-1.520.pdf"
   bibtex: "/assets/bib/semiauto_transcription.bib"
 
 - title: "When Does Whisper Hear a Question? Prosodic and Lexical Cues to Question-Mark Transcription in the KIParla Corpus"
@@ -149,7 +149,7 @@
   venue: "Proceedings of the Language Resources and Evaluation Conference (LREC 2026)"
   pdf: "/assets/papers/survey_annotation_tools.pdf"
   doi: "10.63317/4u4be6bbtj8e"
-  pdf_source: "http://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.905.pdf"
+  pdf_source: "https://aclanthology.org/2026.lrec-1.905.pdf"
   bibtex: "/assets/bib/survey_annotation_tools.bib"
 
 - title: "Shaping reference through temporality: The case of Italian nominals"
