@@ -872,3 +872,7 @@ body.quarto-dark #title-block-header .quarto-title h1.title, body.quarto-dark .l
 body.quarto-dark #title-block-header .quarto-title h1.title::before, body.quarto-dark .lamp-plate h1.title::before { background: #4b5a9c; }
 body.style-log #title-block-header { margin-bottom: 2rem !important; }
 #quarto-sidebar .cab-arrow:not(.show) { display: none !important; }
+
+/* ---- Smaller type everywhere (everything is sized in rem) ---- */
+:root { --bs-root-font-size: 15px; }
+html:root { font-size: 15px; }
